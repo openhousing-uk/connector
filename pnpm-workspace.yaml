@@ -1,0 +1,9 @@
+allowBuilds:
+  esbuild: true
+# pnpm won't install a package published in the last day, unless it's listed
+# here. These are Open Housing's own packages, at exact versions: add the new
+# versions when moving to a new release.
+minimumReleaseAgeExclude:
+  - '@openhousing/clocks@0.1.1'
+  - '@openhousing/legal-rules@0.1.1'
+  - '@openhousing/updates@0.1.1'

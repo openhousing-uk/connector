@@ -1,0 +1,58 @@
+{
+  "name": "@openhousing/mcp",
+  "version": "0.0.0",
+  "private": true,
+  "description": "The Open Housing connector: lets AI assistants look up Housing clocks, Housing updates and the Open Housing Operating Model while they answer.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "packageManager": "pnpm@11.25.0",
+  "engines": {
+    "node": ">=22"
+  },
+  "bin": {
+    "openhousing-mcp": "./dist/src/stdio.js"
+  },
+  "exports": {
+    ".": "./src/server.ts"
+  },
+  "files": [
+    "dist"
+  ],
+  "publishConfig": {
+    "exports": {
+      ".": {
+        "types": "./dist/src/server.d.ts",
+        "default": "./dist/src/server.js"
+      }
+    }
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "start": "node dist/src/stdio.js",
+    "inspect": "pnpm build && npx @modelcontextprotocol/inspector@latest node dist/src/stdio.js",
+    "golden:fetch": "tsx scripts/fetch-golden.ts",
+    "docs:tools": "tsx scripts/tools-doc.ts",
+    "typecheck": "tsc -p tsconfig.json",
+    "lint": "eslint .",
+    "test": "vitest run",
+    "test:golden": "vitest run -c vitest.golden.config.ts",
+    "check": "pnpm typecheck && pnpm lint && pnpm test && pnpm test:golden && tsx scripts/tools-doc.ts --check && tsx scripts/fetch-golden.ts --check"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/server": "^2.5.0",
+    "@openhousing/clocks": "0.1.1",
+    "@openhousing/legal-rules": "0.1.1",
+    "@openhousing/updates": "0.1.1",
+    "zod": "^4.2.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@modelcontextprotocol/client": "^2.5.0",
+    "@types/node": "^22.20.8",
+    "eslint": "^10.17.0",
+    "tsx": "^4.23.16",
+    "typescript": "~5.9.3",
+    "typescript-eslint": "^8.75.0",
+    "vitest": "^3.2.7"
+  }
+}
