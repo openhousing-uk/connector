@@ -7,7 +7,6 @@ This file records choices made where `SPEC.md` is silent, and questions for Rich
 ### Open
 
 1. **Which placeholders count as personal data.** `get_update_wording` refuses values for `resident_name`, `address`, `reference` and `staff_name`, which name or locate a person. Other placeholders are free text (`issue`, `findings`, `complaint_summary` and others) and could hold personal details if someone typed them in. The tool description says not to, but the tool can't tell. Is that the right line, or should the tool refuse to fill in free-text placeholders too?
-2. **Housing updates' "not legal advice" note.** The `@openhousing/updates` package doesn't export the note its page shows, so the connector copies it (`src/about.ts`). A future Housing updates release could export it, as Housing clocks does, so it can't drift. That would be a good, small 0.1.2.
 
 ### Answered, 14 December 2026
 
@@ -18,6 +17,9 @@ The six decisions in `SPEC.md`:
 4. **Licence:** Apache 2.0 for code. Bundled data keeps its own licences.
 5. **Operating model files:** a separate pull request there, if a tool needs data the model doesn't publish yet.
 6. **Agentic-Housing:** not included.
+
+And, from milestone 1:
+- **Housing updates' "not legal advice" note:** Housing updates 0.1.2 exports it, as Housing clocks does. The connector uses 0.1.2: `what_to_tell_residents` gives the answer's own notes, and `get_update_wording` the exported ones, so they can't drift from the page. The golden test cases are unchanged from 0.1.1.
 
 ## Milestone 1 decisions
 

@@ -6,4 +6,4 @@ allowBuilds:
 minimumReleaseAgeExclude:
   - '@openhousing/clocks@0.1.1'
   - '@openhousing/legal-rules@0.1.1'
-  - '@openhousing/updates@0.1.1'
+  - '@openhousing/updates@0.1.2'

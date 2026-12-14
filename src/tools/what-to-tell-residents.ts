@@ -5,7 +5,7 @@ import { answer as clocksAnswer, longDateTime } from "@openhousing/clocks";
 import { PlanInputError, answer, type AnswerJson, type AnsweredTemplate } from "@openhousing/updates";
 import * as z from "zod/v4";
 import type { McpServer } from "@modelcontextprotocol/server";
-import { UPDATES_NOTE, VERSIONS } from "../about.js";
+import { VERSIONS } from "../about.js";
 import { updatesLink, type LinkEvent } from "../links.js";
 import { NO_PERSONAL_DATA, READ_ONLY, answered, problem } from "../result.js";
 import { LINK_SHOWS_FIRST_TIME, inRepeatedHourSecondTime, parseTime } from "../time.js";
@@ -106,7 +106,6 @@ export function registerWhatToTellResidents(server: McpServer, now: () => Date) 
       }
 
       const resident = audience === "resident";
-      const reviewed = result.updates.length > 0 && result.updates.every((u) => u.reviewed);
       const link = updatesLink({ situation, startedAt: start.at, hazard: checked.hazard, landlord: checked.landlord, events: planEvents, audience });
       const shape = <U extends { label: string; resident_label: string; templates: AnsweredTemplate[] }>(u: U) => ({
         ...u,
@@ -121,8 +120,6 @@ export function registerWhatToTellResidents(server: McpServer, now: () => Date) 
         not_covered_explanation: explanation,
         audience,
         link,
-        not_legal_advice: UPDATES_NOTE.not_legal_advice,
-        not_reviewed: reviewed ? null : UPDATES_NOTE.not_reviewed,
         notes: [
           ...ignoredInputs(checked.situation, hazard, landlord),
           ...([start.at, ...planEvents.flatMap((e) => [e.at, e.appointmentAt ?? e.at])].some(inRepeatedHourSecondTime) ? [LINK_SHOWS_FIRST_TIME] : []),
@@ -144,7 +141,7 @@ export function registerWhatToTellResidents(server: McpServer, now: () => Date) 
         if (structured.waiting.length) lines.push(`Waiting for something to happen: ${structured.waiting.map((u) => u.label).join("; ")}.`);
       }
       lines.push(`Check it: ${link}`);
-      lines.push(`${UPDATES_NOTE.not_legal_advice}${reviewed ? "" : ` ${UPDATES_NOTE.not_reviewed}`}`);
+      lines.push([result.not_legal_advice, result.not_reviewed].filter(Boolean).join(" "));
       lines.push(...structured.notes);
       return answered(lines.join("\n"), structured);
     });

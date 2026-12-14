@@ -18,8 +18,8 @@ importers:
         specifier: 0.1.1
         version: 0.1.1
       '@openhousing/updates':
-        specifier: 0.1.1
-        version: 0.1.1
+        specifier: 0.1.2
+        version: 0.1.2
       zod:
         specifier: ^4.2.0
         version: 4.6.7
@@ -307,8 +307,8 @@ packages:
     resolution: {integrity: sha512-D1u8+paYPVhNsN1c8BwT+lNv/qDl1QVsAvnyOQoXzqpVGPLroZGYWjR25UKiXgsMkGfMvuPDkUw7GYwaGaH3iA==}
     engines: {node: '>=22'}
 
-  '@openhousing/updates@0.1.1':
-    resolution: {integrity: sha512-pZwRkZI+ukpSFtw5U3c0iz0DPVKjK0DuDXVLDg+gQYDcoIwWlXGGW/4UlrbzQWvQz1BZmQQy00nGURMtImkqyw==}
+  '@openhousing/updates@0.1.2':
+    resolution: {integrity: sha512-DyKUBB2cBq5j+9qchqTBHEFtbyJJGSnPt5xZGjKxRmtiKbgHfGiJ+2qXKZ/mcd6NaA4SEnUEF07tTiOBxPe0ZQ==}
     engines: {node: '>=22'}
 
   '@opentelemetry/api@1.9.1':
@@ -1225,7 +1225,7 @@ snapshots:
 
   '@openhousing/legal-rules@0.1.1': {}
 
-  '@openhousing/updates@0.1.1':
+  '@openhousing/updates@0.1.2':
     dependencies:
       '@openhousing/clocks': 0.1.1
       '@openhousing/legal-rules': 0.1.1
