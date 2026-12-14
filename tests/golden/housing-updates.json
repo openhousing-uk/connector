@@ -1,0 +1,980 @@
+{
+  "source": "https://github.com/openhousing-uk/housing-updates/releases/download/v0.1.2/golden-tests.json",
+  "version": "0.1.2",
+  "families": [
+    {
+      "family": "awaab",
+      "cases": [
+        {
+          "name": "Damp reported on a Friday afternoon before a bank holiday, investigation finishes the next Thursday",
+          "situation": "damp-and-mould",
+          "started": "2027-05-28T15:40:00+01:00",
+          "events": [
+            {
+              "event": "inspection_booked",
+              "at": "2027-06-01T09:10:00+01:00"
+            },
+            {
+              "event": "investigation_concluded",
+              "at": "2027-06-03T14:00:00+01:00"
+            }
+          ],
+          "expect": [
+            {
+              "update": "awaab.significant.acknowledge",
+              "send_by": "2027-05-28T16:00:00Z"
+            },
+            {
+              "update": "awaab.significant.inspection_booked",
+              "send_by": "2027-06-01T16:00:00Z"
+            },
+            {
+              "update": "awaab.significant.written_summary",
+              "send_by": "2027-06-08T22:59:59.999Z"
+            }
+          ],
+          "why": "Friday 28 May 2027 is a working day and 3:40pm is before 5pm, so the acknowledgement is due by 5pm BST that day (16:00Z). Monday 31 May is the spring bank holiday, so the inspection is booked on Tuesday 1 June at 9:10am; the update about it is due by 5pm that day. The investigation finished on Thursday 3 June. The written summary is due within 3 working days, starting the next day: Friday 4 (1), Monday 7 (2), Tuesday 8 June (3). So by the end of Tuesday 8 June, BST (22:59:59.999Z). The bank holiday was before the investigation finished, so it doesn't move the summary."
+        },
+        {
+          "name": "Damp reported on Monday 11 January, followed from report to finished work",
+          "situation": "damp-and-mould",
+          "started": "2027-01-11T10:15:00Z",
+          "events": [
+            {
+              "event": "inspection_booked",
+              "at": "2027-01-12T11:00:00Z"
+            },
+            {
+              "event": "investigation_concluded",
+              "at": "2027-01-21T15:00:00Z"
+            },
+            {
+              "event": "works_booked",
+              "at": "2027-01-22T10:00:00Z"
+            },
+            {
+              "event": "works_completed",
+              "at": "2027-01-27T16:30:00Z"
+            }
+          ],
+          "expect": [
+            {
+              "update": "awaab.significant.acknowledge",
+              "send_by": "2027-01-11T17:00:00Z"
+            },
+            {
+              "update": "awaab.significant.inspection_booked",
+              "send_by": "2027-01-12T17:00:00Z"
+            },
+            {
+              "update": "awaab.significant.safety_work_booked",
+              "send_by": "2027-01-22T17:00:00Z"
+            },
+            {
+              "update": "awaab.significant.written_summary",
+              "send_by": "2027-01-26T23:59:59.999Z"
+            },
+            {
+              "update": "awaab.significant.safety_work_done",
+              "send_by": "2027-01-28T17:00:00Z"
+            }
+          ],
+          "why": "The repairs manager's journey in the spec. Monday 11 January 2027 at 10:15am GMT: acknowledge by 5pm that day. The inspection is booked on Tuesday 12 January at 11am: tell them by 5pm that day. The investigation finished on Thursday 21 January, so the written summary is due by the end of the third working day after: Friday 22 (1), Monday 25 (2), Tuesday 26 January (3). The safety work is booked on Friday 22 January at 10am: tell them by 5pm that day, which is before the summary is due. The work was finished on Wednesday 27 January at 4:30pm: tell them by 5pm on the next working day, Thursday 28 January. (The investigation itself was due by Monday 25 January, the tenth working day from Tuesday 12 January, but that's a deadline for the landlord, not an update.)"
+        },
+        {
+          "name": "Damp reported at 9:30pm on a Monday",
+          "situation": "damp-and-mould",
+          "started": "2027-01-11T21:30:00Z",
+          "events": [],
+          "expect": [
+            {
+              "update": "awaab.significant.acknowledge",
+              "send_by": "2027-01-12T17:00:00Z"
+            }
+          ],
+          "why": "9:30pm is after 5pm, so \"the same working day\" has ended. The acknowledgement is due by 5pm on the next working day, Tuesday 12 January 2027 (GMT, so 17:00Z). No other trigger has happened yet."
+        },
+        {
+          "name": "Damp reported on Easter Saturday, the day before the clocks go forward",
+          "situation": "damp-and-mould",
+          "started": "2027-03-27T10:00:00Z",
+          "events": [
+            {
+              "event": "investigation_concluded",
+              "at": "2027-04-01T12:00:00+01:00"
+            }
+          ],
+          "expect": [
+            {
+              "update": "awaab.significant.acknowledge",
+              "send_by": "2027-03-30T16:00:00Z"
+            },
+            {
+              "update": "awaab.significant.written_summary",
+              "send_by": "2027-04-06T22:59:59.999Z"
+            }
+          ],
+          "why": "Saturday 27 March 2027 isn't a working day. Sunday 28 March isn't either, and Monday 29 March is Easter Monday, a bank holiday. So the acknowledgement is due by 5pm on Tuesday 30 March. The clocks went forward on Sunday 28 March, so 5pm is BST: 16:00Z. The investigation finished on Thursday 1 April, so the written summary is due by the end of Friday 2 (1), Monday 5 (2), Tuesday 6 April (3): 22:59:59.999Z."
+        },
+        {
+          "name": "Damp case where we couldn't get in twice, then expect to miss the investigation deadline",
+          "situation": "damp-and-mould",
+          "started": "2027-02-01T09:00:00Z",
+          "events": [
+            {
+              "event": "inspection_booked",
+              "at": "2027-02-01T14:00:00Z"
+            },
+            {
+              "event": "access_failed",
+              "at": "2027-02-04T12:30:00Z"
+            },
+            {
+              "event": "access_failed",
+              "at": "2027-02-09T18:15:00Z"
+            },
+            {
+              "event": "clock_at_risk",
+              "clock": "awaab.significant.investigate",
+              "at": "2027-02-11T10:00:00Z"
+            }
+          ],
+          "expect": [
+            {
+              "update": "awaab.significant.acknowledge",
+              "send_by": "2027-02-01T17:00:00Z"
+            },
+            {
+              "update": "awaab.significant.inspection_booked",
+              "send_by": "2027-02-01T17:00:00Z"
+            },
+            {
+              "update": "awaab.significant.access_failed",
+              "send_by": "2027-02-04T17:00:00Z"
+            },
+            {
+              "update": "awaab.significant.access_failed",
+              "send_by": "2027-02-10T17:00:00Z"
+            },
+            {
+              "update": "awaab.significant.running_late",
+              "send_by": "2027-02-11T17:00:00Z"
+            }
+          ],
+          "why": "Monday 1 February 2027: the report came in at 9am and the inspection was booked at 2pm, so both updates are due by 5pm that day. They're listed in the order their triggers happened. The first failed visit was on Thursday 4 February at 12:30pm: due by 5pm that day. The second was on Tuesday 9 February at 6:15pm, after 5pm, so due by 5pm on Wednesday 10 February. Each failed visit gets its own update. On Thursday 11 February at 10am, staff expect to miss the investigation deadline, so the \"running late\" update is due by 5pm that day."
+        },
+        {
+          "name": "Excess cold, with somewhere else to stay and supplementary work",
+          "situation": "significant-hazard",
+          "hazard": "excess_cold",
+          "started": "2027-01-04T11:00:00Z",
+          "events": [
+            {
+              "event": "investigation_concluded",
+              "at": "2027-01-08T15:00:00Z"
+            },
+            {
+              "event": "clock_at_risk",
+              "clock": "awaab.significant.safety_work",
+              "at": "2027-01-13T09:30:00Z"
+            },
+            {
+              "event": "supplementary_work_booked",
+              "at": "2027-01-20T10:00:00Z"
+            },
+            {
+              "event": "supplementary_work_completed",
+              "at": "2027-02-03T13:00:00Z"
+            }
+          ],
+          "expect": [
+            {
+              "update": "awaab.significant.acknowledge",
+              "send_by": "2027-01-04T17:00:00Z"
+            },
+            {
+              "update": "awaab.significant.written_summary",
+              "send_by": "2027-01-13T23:59:59.999Z"
+            },
+            {
+              "update": "awaab.significant.alternative_accommodation",
+              "send_by": "2027-01-15T23:59:59.999Z"
+            },
+            {
+              "update": "awaab.supplementary.work_booked",
+              "send_by": "2027-01-20T17:00:00Z"
+            },
+            {
+              "update": "awaab.supplementary.work_done",
+              "send_by": "2027-02-04T17:00:00Z"
+            }
+          ],
+          "why": "Excess cold is covered from 30 November 2026 (Phase 2). Monday 4 January 2027 at 11am: acknowledge by 5pm. The investigation finished on Friday 8 January, so the written summary is due by the end of Monday 11 (1), Tuesday 12 (2), Wednesday 13 January (3). The safety work is due within 5 working days from the day after: Monday 11 to Friday 15 January. On Wednesday 13 January staff expect to miss it, so the offer of somewhere else to stay, with advice on keeping safe, must go before the safety work deadline ends: the end of Friday 15 January. The supplementary work is booked on Wednesday 20 January at 10am: by 5pm that day. It's finished on Wednesday 3 February at 1pm: by 5pm on Thursday 4 February."
+        },
+        {
+          "name": "A hazard Awaab's Law doesn't cover yet",
+          "situation": "significant-hazard",
+          "hazard": "water_supply",
+          "started": "2027-01-04T11:00:00Z",
+          "events": [],
+          "expect_not_covered": "hazard_not_covered",
+          "why": "Water supply isn't one of the hazards Phase 2 added on 30 November 2026, so Housing clocks starts no clock and there's no plan to follow. The landlord's usual repairs process applies."
+        },
+        {
+          "name": "Damp reported before Awaab's Law began",
+          "situation": "damp-and-mould",
+          "started": "2025-10-24T10:00:00+01:00",
+          "events": [],
+          "expect_not_covered": "not_in_force",
+          "why": "Awaab's Law applies to hazards reported on or after 27 October 2025. Friday 24 October 2025 is before that, so no clock starts. (Housing clocks says it's covered if it's reported again.)"
+        },
+        {
+          "name": "Tenant asks for an inspection at 7:20pm, and it's booked the next morning",
+          "situation": "inspection-requested",
+          "hazard": "damp_mould",
+          "started": "2027-06-10T19:20:00+01:00",
+          "events": [
+            {
+              "event": "inspection_booked",
+              "at": "2027-06-11T09:00:00+01:00"
+            }
+          ],
+          "expect": [
+            {
+              "update": "awaab.inspection.request_acknowledged",
+              "send_by": "2027-06-11T16:00:00Z"
+            },
+            {
+              "update": "awaab.significant.inspection_booked",
+              "send_by": "2027-06-11T16:00:00Z"
+            }
+          ],
+          "why": "Thursday 10 June 2027 at 7:20pm is after 5pm, so the acknowledgement of the request is due by 5pm on Friday 11 June (BST, 16:00Z). The inspection is booked at 9am on Friday 11 June, so that update is due by 5pm the same day. Both are due at the same time; the request came first, so it's listed first."
+        },
+        {
+          "name": "Tenant asks for an inspection after an investigation without one, before the August bank holiday",
+          "situation": "inspection-after-investigation",
+          "started": "2027-08-27T12:00:00+01:00",
+          "events": [
+            {
+              "event": "investigation_concluded",
+              "at": "2027-09-08T10:00:00+01:00"
+            }
+          ],
+          "expect": [
+            {
+              "update": "awaab.renewed.request_acknowledged",
+              "send_by": "2027-08-27T16:00:00Z"
+            },
+            {
+              "update": "awaab.significant.written_summary",
+              "send_by": "2027-09-13T22:59:59.999Z"
+            }
+          ],
+          "why": "Friday 27 August 2027 at midday: acknowledge the request by 5pm BST that day (16:00Z). Monday 30 August is a bank holiday, but it doesn't matter here. The renewed investigation finished on Wednesday 8 September, so the written summary is due by the end of Thursday 9 (1), Friday 10 (2), Monday 13 September (3)."
+        },
+        {
+          "name": "Investigation finishes one minute before 5pm on the Friday before the May bank holiday",
+          "situation": "investigation-summary",
+          "started": "2027-04-30T16:59:00+01:00",
+          "events": [
+            {
+              "event": "works_booked",
+              "at": "2027-05-04T17:00:00+01:00"
+            }
+          ],
+          "expect": [
+            {
+              "update": "awaab.significant.safety_work_booked",
+              "send_by": "2027-05-05T16:00:00Z"
+            },
+            {
+              "update": "awaab.significant.written_summary",
+              "send_by": "2027-05-06T22:59:59.999Z"
+            }
+          ],
+          "why": "The investigation finished on Friday 30 April 2027. Day 1 is the next working day: Saturday, Sunday and Monday 3 May (a bank holiday) don't count, so Tuesday 4 (1), Wednesday 5 (2), Thursday 6 May (3). The summary is due by the end of Thursday 6 May, BST. The safety work was booked at exactly 5pm on Tuesday 4 May. That's not before 5pm, so the update is due by 5pm on Wednesday 5 May (16:00Z), before the summary."
+        },
+        {
+          "name": "Significant hazard needs safety work, we can't get in, and the work won't be done in time",
+          "situation": "significant-safety-work",
+          "started": "2027-11-19T10:00:00Z",
+          "events": [
+            {
+              "event": "access_failed",
+              "at": "2027-11-23T09:00:00Z"
+            },
+            {
+              "event": "clock_at_risk",
+              "clock": "awaab.significant.safety_work",
+              "at": "2027-11-24T12:00:00Z"
+            }
+          ],
+          "expect": [
+            {
+              "update": "awaab.significant.access_failed",
+              "send_by": "2027-11-23T17:00:00Z"
+            },
+            {
+              "update": "awaab.significant.written_summary",
+              "send_by": "2027-11-24T23:59:59.999Z"
+            },
+            {
+              "update": "awaab.significant.alternative_accommodation",
+              "send_by": "2027-11-26T23:59:59.999Z"
+            }
+          ],
+          "why": "The investigation finished on Friday 19 November 2027 (GMT). The written summary is due by the end of Monday 22 (1), Tuesday 23 (2), Wednesday 24 November (3). The safety work is due by the end of the fifth working day: Monday 22 to Friday 26 November. We couldn't get in on Tuesday 23 November at 9am: tell them by 5pm that day. On Wednesday 24 November staff expect the safety work won't be done in time, so the offer of somewhere else to stay must go by the end of Friday 26 November."
+        },
+        {
+          "name": "Supplementary work booked, then the 12-week limit is at risk",
+          "situation": "supplementary-work",
+          "started": "2027-07-01T09:00:00+01:00",
+          "events": [
+            {
+              "event": "supplementary_work_booked",
+              "at": "2027-07-05T10:00:00+01:00"
+            },
+            {
+              "event": "clock_at_risk",
+              "clock": "awaab.supplementary.start",
+              "at": "2027-09-20T09:00:00+01:00"
+            }
+          ],
+          "expect": [
+            {
+              "update": "awaab.supplementary.work_booked",
+              "send_by": "2027-07-05T16:00:00Z"
+            },
+            {
+              "update": "awaab.significant.running_late",
+              "send_by": "2027-09-20T16:00:00Z"
+            }
+          ],
+          "why": "The supplementary work was booked on Monday 5 July 2027 at 10am: tell them by 5pm BST that day (16:00Z). On Monday 20 September at 9am, staff expect to miss the 12-week limit to start it, so the \"running late\" update is due by 5pm that day."
+        },
+        {
+          "name": "Emergency hazard reported late on the night before the clocks go back",
+          "situation": "immediate-danger",
+          "hazard": "electrical",
+          "started": "2027-10-30T22:45:00+01:00",
+          "events": [
+            {
+              "event": "clock_at_risk",
+              "clock": "awaab.emergency",
+              "at": "2027-10-31T06:00:00Z"
+            },
+            {
+              "event": "investigation_concluded",
+              "at": "2027-10-31T09:00:00Z"
+            },
+            {
+              "event": "works_completed",
+              "at": "2027-11-01T10:00:00Z"
+            }
+          ],
+          "expect": [
+            {
+              "update": "awaab.emergency.acknowledge",
+              "send_by": "2027-10-30T22:45:00Z"
+            },
+            {
+              "update": "awaab.emergency.alternative_accommodation",
+              "send_by": "2027-10-31T21:45:00Z"
+            },
+            {
+              "update": "awaab.emergency.made_safe",
+              "send_by": "2027-11-01T17:00:00Z"
+            },
+            {
+              "update": "awaab.emergency.next_steps",
+              "send_by": "2027-11-03T23:59:59.999Z"
+            }
+          ],
+          "why": "Saturday 30 October 2027 at 10:45pm BST is 21:45Z. The emergency acknowledgement is due within 1 hour: 22:45Z. The 24-hour limit to make the home safe ends 24 real hours later, at 21:45Z on Sunday 31 October. The clocks went back at 2am that morning, so London shows 9:45pm. Staff expect to miss it, so the offer of somewhere else to stay must go by then. The investigation finished on Sunday 31 October, so the written summary is due by the end of Monday 1 (1), Tuesday 2 (2), Wednesday 3 November (3), GMT. The home was made safe on Monday 1 November at 10am: tell them by 5pm that day."
+        },
+        {
+          "name": "Investigation finds an emergency hazard on Christmas Eve",
+          "situation": "emergency-safety-work",
+          "started": "2027-12-24T16:30:00Z",
+          "events": [
+            {
+              "event": "clock_at_risk",
+              "clock": "awaab.emergency.safety_work",
+              "at": "2027-12-25T08:00:00Z"
+            },
+            {
+              "event": "works_completed",
+              "at": "2027-12-26T12:00:00Z"
+            }
+          ],
+          "expect": [
+            {
+              "update": "awaab.emergency.alternative_accommodation",
+              "send_by": "2027-12-25T16:30:00Z"
+            },
+            {
+              "update": "awaab.emergency.made_safe",
+              "send_by": "2027-12-29T17:00:00Z"
+            },
+            {
+              "update": "awaab.emergency.next_steps",
+              "send_by": "2027-12-31T23:59:59.999Z"
+            }
+          ],
+          "why": "The investigation finished on Friday 24 December 2027 at 4:30pm GMT. The emergency safety work is due 24 hours later, at 4:30pm on Christmas Day; staff expect to miss it, so the offer of somewhere else to stay must go by then. The work was finished on Sunday 26 December. Monday 27 and Tuesday 28 December are bank holidays (for Christmas Day and Boxing Day, which fall at the weekend), so \"the same working day\" is Wednesday 29 December: by 5pm. The written summary is due by the end of the third working day after the investigation: Wednesday 29 (1), Thursday 30 (2), Friday 31 December (3)."
+        },
+        {
+          "name": "Emergency hazard reported at 11:30pm, when quiet hours would normally stop a text",
+          "situation": "immediate-danger",
+          "hazard": "carbon_monoxide_fuel",
+          "started": "2027-02-14T23:30:00Z",
+          "events": [],
+          "preferences": {
+            "channels": [
+              "text",
+              "phone"
+            ]
+          },
+          "expect": [
+            {
+              "update": "awaab.emergency.acknowledge",
+              "send_by": "2027-02-15T00:30:00Z",
+              "deliver": {
+                "at": "2027-02-14T23:30:00Z",
+                "channel": "text"
+              }
+            }
+          ],
+          "why": "Sunday 14 February 2027 at 11:30pm GMT. The acknowledgement is due within 1 hour, by 00:30Z. Quiet hours (8pm to 8am) would normally hold back a text, but the emergency acknowledgement is marked urgent, so it goes straight away by the resident's preferred channel, a text."
+        },
+        {
+          "name": "Running late on a damp case, noticed at 9pm, for a resident who prefers texts",
+          "situation": "damp-and-mould",
+          "started": "2027-03-01T09:00:00Z",
+          "events": [
+            {
+              "event": "clock_at_risk",
+              "clock": "awaab.significant.investigate",
+              "at": "2027-03-10T21:00:00Z"
+            }
+          ],
+          "preferences": {
+            "channels": [
+              "text"
+            ]
+          },
+          "expect": [
+            {
+              "update": "awaab.significant.acknowledge",
+              "send_by": "2027-03-01T17:00:00Z"
+            },
+            {
+              "update": "awaab.significant.running_late",
+              "send_by": "2027-03-11T17:00:00Z",
+              "deliver": {
+                "at": "2027-03-11T08:00:00Z",
+                "channel": "text"
+              }
+            }
+          ],
+          "why": "Monday 1 March 2027 at 9am GMT: acknowledge by 5pm. On Wednesday 10 March at 9pm staff expect to miss the investigation deadline. That's after 5pm, so the \"running late\" update is due by 5pm on Thursday 11 March. It isn't urgent, so the text waits until quiet hours end at 8am on Thursday 11 March, well before it's due."
+        },
+        {
+          "name": "Inspection booked for Thursday morning, with a reminder text the day before",
+          "situation": "damp-and-mould",
+          "started": "2027-02-01T10:00:00Z",
+          "events": [
+            {
+              "event": "inspection_booked",
+              "at": "2027-02-02T11:00:00Z",
+              "appointment_at": "2027-02-04T09:00:00Z"
+            }
+          ],
+          "preferences": {
+            "channels": [
+              "text"
+            ]
+          },
+          "expect": [
+            {
+              "update": "awaab.significant.acknowledge",
+              "send_by": "2027-02-01T17:00:00Z",
+              "deliver": {
+                "at": "2027-02-01T10:00:00Z",
+                "channel": "text",
+                "notes": []
+              }
+            },
+            {
+              "update": "awaab.significant.inspection_booked",
+              "send_by": "2027-02-02T17:00:00Z",
+              "deliver": {
+                "at": "2027-02-02T11:00:00Z",
+                "channel": "text",
+                "notes": []
+              }
+            },
+            {
+              "update": "awaab.appointment.reminder",
+              "send_by": "2027-02-03T17:00:00Z",
+              "deliver": {
+                "at": "2027-02-03T08:00:00Z",
+                "channel": "text",
+                "notes": [
+                  "held_for_quiet_hours"
+                ]
+              }
+            }
+          ],
+          "why": "Monday 1 February 2027 at 10am GMT: acknowledge by 5pm that day, and a text can go straight away. The inspection is booked on Tuesday 2 February at 11am, for Thursday 4 February at 9am: tell them by 5pm on Tuesday. The reminder is due the day before the visit, Wednesday 3 February, from midnight, by 5pm. Midnight is in quiet hours (8pm to 8am), so the text waits until 8am on Wednesday, well before 5pm."
+        },
+        {
+          "name": "Supplementary work booked on a Friday for Monday, with a reminder on the Sunday in summer time",
+          "situation": "supplementary-work",
+          "started": "2027-06-07T09:00:00+01:00",
+          "events": [
+            {
+              "event": "supplementary_work_booked",
+              "at": "2027-06-11T15:00:00+01:00",
+              "appointment_at": "2027-06-14T08:00:00+01:00"
+            }
+          ],
+          "preferences": {
+            "channels": [
+              "text"
+            ]
+          },
+          "expect": [
+            {
+              "update": "awaab.supplementary.work_booked",
+              "send_by": "2027-06-11T16:00:00Z"
+            },
+            {
+              "update": "awaab.appointment.reminder",
+              "send_by": "2027-06-13T16:00:00Z",
+              "deliver": {
+                "at": "2027-06-13T07:00:00Z",
+                "channel": "text",
+                "notes": [
+                  "held_for_quiet_hours"
+                ]
+              }
+            }
+          ],
+          "why": "The work is booked on Friday 11 June 2027 at 3pm BST, for Monday 14 June at 8am: tell them by 5pm BST on Friday (16:00Z). The reminder is due the calendar day before the visit, Sunday 13 June, even though it isn't a working day: from midnight BST (23:00Z on Saturday 12 June) by 5pm BST (16:00Z). Midnight is in quiet hours, so the text waits until 8am BST (07:00Z) on Sunday."
+        },
+        {
+          "name": "Supplementary work rebooked for the next morning, so no reminder is due",
+          "situation": "supplementary-work",
+          "started": "2027-09-06T09:00:00+01:00",
+          "events": [
+            {
+              "event": "supplementary_work_booked",
+              "at": "2027-09-06T10:00:00+01:00",
+              "appointment_at": "2027-09-09T13:00:00+01:00"
+            },
+            {
+              "event": "supplementary_work_booked",
+              "at": "2027-09-07T14:00:00+01:00",
+              "appointment_at": "2027-09-08T08:00:00+01:00"
+            }
+          ],
+          "expect": [
+            {
+              "update": "awaab.supplementary.work_booked",
+              "send_by": "2027-09-06T16:00:00Z"
+            },
+            {
+              "update": "awaab.supplementary.work_booked",
+              "send_by": "2027-09-07T16:00:00Z"
+            }
+          ],
+          "why": "Monday 6 September 2027 at 10am BST: work booked for Thursday 9 September, so tell them by 5pm BST (16:00Z). Its reminder would be due from midnight on Wednesday 8 September, but on Tuesday 7 September at 2pm, before then, the same kind of visit is rebooked, so the new booking replaces it: tell them by 5pm BST on Tuesday. The new visit is on Wednesday 8 September at 8am. Its reminder would be due from midnight on Tuesday 7 September, but it was booked after that, so the booking update is the reminder and there's no separate one."
+        },
+        {
+          "name": "All the work is finished within 3 working days, so no written summary is needed (regulation 9(4))",
+          "situation": "damp-and-mould",
+          "started": "2027-01-04T09:00:00Z",
+          "events": [
+            {
+              "event": "investigation_concluded",
+              "at": "2027-01-05T15:00:00Z"
+            },
+            {
+              "event": "works_booked",
+              "at": "2027-01-05T15:30:00Z"
+            },
+            {
+              "event": "works_completed",
+              "at": "2027-01-07T11:00:00Z",
+              "all_work_done": true
+            }
+          ],
+          "expect": [
+            {
+              "update": "awaab.significant.acknowledge",
+              "send_by": "2027-01-04T17:00:00Z"
+            },
+            {
+              "update": "awaab.significant.safety_work_booked",
+              "send_by": "2027-01-05T17:00:00Z"
+            },
+            {
+              "update": "awaab.significant.safety_work_done",
+              "send_by": "2027-01-08T17:00:00Z"
+            }
+          ],
+          "expect_not_needed": [
+            "awaab.significant.written_summary"
+          ],
+          "why": "Monday 4 January 2027 at 9am GMT: acknowledge by 5pm. The investigation finishes on Tuesday 5 January, so the written summary would be due by the end of Wednesday 6 (1), Thursday 7 (2), Friday 8 January (3). The work is booked at 3:30pm on Tuesday: tell them by 5pm. All the work is finished on Thursday 7 January at 11am, before the summary is due, so regulation 9(4) means no summary is needed. Regulation 14(4) still means telling them the work is done: by 5pm on the next working day, Friday 8 January."
+        },
+        {
+          "name": "Work no longer needed, decided on a Friday evening, for a resident who prefers texts and needs large print",
+          "situation": "damp-and-mould",
+          "started": "2027-03-03T14:00:00Z",
+          "events": [
+            {
+              "event": "investigation_concluded",
+              "at": "2027-03-05T16:00:00Z"
+            },
+            {
+              "event": "work_no_longer_needed",
+              "at": "2027-03-12T18:30:00Z"
+            }
+          ],
+          "preferences": {
+            "channels": [
+              "text"
+            ],
+            "formats": [
+              "large_print"
+            ]
+          },
+          "expect": [
+            {
+              "update": "awaab.significant.acknowledge",
+              "send_by": "2027-03-03T17:00:00Z"
+            },
+            {
+              "update": "awaab.significant.written_summary",
+              "send_by": "2027-03-10T23:59:59.999Z"
+            },
+            {
+              "update": "awaab.significant.no_longer_needed",
+              "send_by": "2027-03-15T17:00:00Z",
+              "deliver": {
+                "at": "2027-03-12T18:30:00Z",
+                "channel": "letter",
+                "formats": [
+                  "large_print"
+                ],
+                "notes": [
+                  "preferred_channel_not_allowed",
+                  "accessible_formats"
+                ]
+              }
+            }
+          ],
+          "why": "Wednesday 3 March 2027 at 2pm GMT: acknowledge by 5pm. The investigation finishes on Friday 5 March, so the written summary is due by the end of Monday 8 (1), Tuesday 9 (2), Wednesday 10 March (3). On Friday 12 March at 6:30pm we decide the work is no longer needed. The law says \"as soon as reasonably practicable\"; Open Housing suggests by 5pm the next working day, Monday 15 March. It must be a document, so a text isn't allowed: it goes by letter, the first channel the plan allows, in large print. Quiet hours don't cover letters."
+        },
+        {
+          "name": "Safety work won't be done in time, noticed at 9pm on the last day, for a resident who prefers phone calls",
+          "situation": "significant-safety-work",
+          "started": "2027-02-05T10:00:00Z",
+          "events": [
+            {
+              "event": "clock_at_risk",
+              "clock": "awaab.significant.safety_work",
+              "at": "2027-02-12T21:00:00Z"
+            }
+          ],
+          "preferences": {
+            "channels": [
+              "phone",
+              "email"
+            ]
+          },
+          "expect": [
+            {
+              "update": "awaab.significant.written_summary",
+              "send_by": "2027-02-10T23:59:59.999Z"
+            },
+            {
+              "update": "awaab.significant.alternative_accommodation",
+              "send_by": "2027-02-12T23:59:59.999Z",
+              "deliver": {
+                "at": "2027-02-12T21:00:00Z",
+                "channel": "email",
+                "notes": [
+                  "switched_channel_for_deadline"
+                ]
+              }
+            }
+          ],
+          "why": "The investigation finishes on Friday 5 February 2027 (GMT). The written summary is due by the end of Monday 8 (1), Tuesday 9 (2), Wednesday 10 February (3). The safety work is due by the end of the fifth working day, Friday 12 February, and the offer of somewhere else to stay is due by then too. At 9pm that Friday staff expect to miss it. A phone call would have to wait until 8am on Saturday, after the deadline, so the offer goes now by the resident's next choice, email, which quiet hours don't cover. Email is in writing, so nothing else is needed."
+        },
+        {
+          "name": "Emergency hazard at 10pm, with an urgent call and somewhere else to stay offered at 10:40pm",
+          "situation": "immediate-danger",
+          "hazard": "carbon_monoxide_fuel",
+          "started": "2027-03-09T22:00:00Z",
+          "events": [
+            {
+              "event": "clock_at_risk",
+              "clock": "awaab.emergency",
+              "at": "2027-03-09T22:40:00Z"
+            }
+          ],
+          "preferences": {
+            "channels": [
+              "phone"
+            ]
+          },
+          "expect": [
+            {
+              "update": "awaab.emergency.acknowledge",
+              "send_by": "2027-03-09T23:00:00Z",
+              "deliver": {
+                "at": "2027-03-09T22:00:00Z",
+                "channel": "phone",
+                "notes": [
+                  "urgent"
+                ]
+              }
+            },
+            {
+              "update": "awaab.emergency.alternative_accommodation",
+              "send_by": "2027-03-10T22:00:00Z",
+              "deliver": {
+                "at": "2027-03-09T22:40:00Z",
+                "channel": "phone",
+                "also_in_writing": "letter",
+                "notes": [
+                  "urgent",
+                  "also_in_writing"
+                ]
+              }
+            }
+          ],
+          "why": "Tuesday 9 March 2027 at 10pm GMT. The acknowledgement is due within 1 hour, by 11pm, and it's urgent, so the call goes now despite quiet hours. The emergency deadline is 24 hours, by 10pm on Wednesday 10 March. At 10:40pm staff expect to miss it, so the offer of somewhere else to stay is due by then. It's urgent too, so the call goes now, but the offer must be in writing, so it goes by letter as well, the first written channel the plan allows."
+        }
+      ]
+    },
+    {
+      "family": "complaint",
+      "cases": [
+        {
+          "name": "Stage 1 complaint received on a Monday and acknowledged on the Wednesday",
+          "situation": "stage-1-complaint",
+          "started": "2027-01-11T10:00:00Z",
+          "events": [
+            {
+              "event": "complaint_acknowledged",
+              "at": "2027-01-13T11:00:00Z"
+            }
+          ],
+          "expect": [
+            {
+              "update": "complaint.stage1.acknowledge",
+              "send_by": "2027-01-18T23:59:59.999Z"
+            },
+            {
+              "update": "complaint.stage1.response",
+              "send_by": "2027-01-27T23:59:59.999Z"
+            }
+          ],
+          "why": "Received on Monday 11 January 2027. The acknowledgement is due within 5 working days, starting the next day: Tuesday 12 (1), Wednesday 13 (2), Thursday 14 (3), Friday 15 (4), Monday 18 January (5). It was acknowledged on Wednesday 13 January, so the response is due within 10 working days from Thursday 14: 14, 15, 18, 19, 20, 21, 22, 25, 26 and Wednesday 27 January (10). Both end at the end of the London day, GMT."
+        },
+        {
+          "name": "Stage 1 response needs more time over Easter and the clocks going forward",
+          "situation": "stage-1-acknowledged",
+          "started": "2027-03-01T09:30:00Z",
+          "events": [
+            {
+              "event": "extension_agreed",
+              "clock": "complaint.stage1.respond",
+              "at": "2027-03-10T15:00:00Z",
+              "until": "2027-03-31"
+            }
+          ],
+          "expect": [
+            {
+              "update": "complaint.stage1.extension",
+              "send_by": "2027-03-10T17:00:00Z"
+            },
+            {
+              "update": "complaint.stage1.response",
+              "send_by": "2027-03-31T22:59:59.999Z"
+            }
+          ],
+          "why": "The complaints officer's journey in the spec. Acknowledged on Monday 1 March 2027, so the response was due by the end of Monday 15 March (10 working days from Tuesday 2 March). On Wednesday 10 March at 3pm the landlord decides it needs more time and sets a new date of Wednesday 31 March. That's 10 working days after 15 March, skipping Good Friday (26 March) and Easter Monday (29 March), so it's within the Code's usual limit. The extension update is due by 5pm that day (GMT, 17:00Z), and the response by the end of Wednesday 31 March. The clocks went forward on 28 March, so that's 22:59:59.999Z."
+        },
+        {
+          "name": "Request to escalate received just before Christmas, with bank holidays and New Year",
+          "situation": "stage-2-complaint",
+          "started": "2027-12-23T16:00:00Z",
+          "events": [
+            {
+              "event": "escalation_acknowledged",
+              "at": "2027-12-29T10:00:00Z"
+            }
+          ],
+          "expect": [
+            {
+              "update": "complaint.stage2.acknowledge",
+              "send_by": "2028-01-04T23:59:59.999Z"
+            },
+            {
+              "update": "complaint.stage2.response",
+              "send_by": "2028-01-27T23:59:59.999Z"
+            }
+          ],
+          "why": "Received on Thursday 23 December 2027. Acknowledgement within 5 working days from Friday 24: Friday 24 (1); Monday 27 and Tuesday 28 are bank holidays; Wednesday 29 (2), Thursday 30 (3), Friday 31 (4); Monday 3 January 2028 is the New Year bank holiday; Tuesday 4 January (5). Acknowledged on Wednesday 29 December, so the stage 2 response is due within 20 working days from Thursday 30: 30 and 31 December (2), then 4 to 7 January (6), 10 to 14 (11), 17 to 21 (16), and 24, 25, 26 and Thursday 27 January (20)."
+        },
+        {
+          "name": "Stage 2 extension decided at 6:30pm on a summer evening",
+          "situation": "stage-2-acknowledged",
+          "started": "2027-06-14T12:00:00+01:00",
+          "events": [
+            {
+              "event": "extension_agreed",
+              "clock": "complaint.stage2.respond",
+              "at": "2027-07-07T18:30:00+01:00",
+              "until": "2027-08-04"
+            }
+          ],
+          "expect": [
+            {
+              "update": "complaint.stage2.extension",
+              "send_by": "2027-07-08T16:00:00Z"
+            },
+            {
+              "update": "complaint.stage2.response",
+              "send_by": "2027-08-04T22:59:59.999Z"
+            }
+          ],
+          "why": "Acknowledged on Monday 14 June 2027, so the response was due by the end of Monday 12 July (20 working days from Tuesday 15 June). On Wednesday 7 July at 6:30pm the landlord sets a new date of Wednesday 4 August, within the usual 20 extra working days. 6:30pm is after 5pm, so the extension update is due by 5pm BST on Thursday 8 July (16:00Z). The response is due by the end of Wednesday 4 August, BST."
+        }
+      ]
+    },
+    {
+      "family": "stairs",
+      "cases": [
+        {
+          "name": "Information request received on the first day STAIRs requests apply",
+          "situation": "stairs-information-request",
+          "landlord": "private_registered_providers",
+          "started": "2027-04-01T09:00:00+01:00",
+          "events": [],
+          "expect": [
+            {
+              "update": "stairs.request.acknowledge",
+              "send_by": "2027-04-02T16:00:00Z"
+            },
+            {
+              "update": "stairs.request.response",
+              "send_by": "2027-05-01T22:59:59.999Z"
+            }
+          ],
+          "why": "Thursday 1 April 2027. The acknowledgement is due by 5pm on the next working day, Friday 2 April (BST, 16:00Z). The response is due within 30 calendar days, starting Friday 2 April, so day 30 is Saturday 1 May. It isn't moved to a working day, so it's due by the end of Saturday 1 May, BST."
+        },
+        {
+          "name": "Information request the day before STAIRs requests apply",
+          "situation": "stairs-information-request",
+          "landlord": "private_registered_providers",
+          "started": "2027-03-31T12:00:00+01:00",
+          "events": [],
+          "expect_not_covered": "not_in_force",
+          "why": "Information requests under STAIRs apply from 1 April 2027. A request on Wednesday 31 March 2027 starts no clock."
+        },
+        {
+          "name": "Information request to a council landlord",
+          "situation": "stairs-information-request",
+          "landlord": "local_authorities",
+          "started": "2027-06-01T10:00:00+01:00",
+          "events": [],
+          "expect_not_covered": "landlord_not_covered",
+          "why": "STAIRs applies to housing associations (private registered providers), not councils, so there's no plan to follow."
+        },
+        {
+          "name": "Information request that needs more time",
+          "situation": "stairs-information-request",
+          "landlord": "private_registered_providers",
+          "started": "2027-09-15T14:00:00+01:00",
+          "events": [
+            {
+              "event": "extension_agreed",
+              "clock": "stairs.request.respond",
+              "at": "2027-10-08T11:00:00+01:00",
+              "until": "2027-10-29"
+            }
+          ],
+          "expect": [
+            {
+              "update": "stairs.request.acknowledge",
+              "send_by": "2027-09-16T16:00:00Z"
+            },
+            {
+              "update": "stairs.request.more_time",
+              "send_by": "2027-10-08T16:00:00Z"
+            },
+            {
+              "update": "stairs.request.response",
+              "send_by": "2027-10-29T22:59:59.999Z"
+            }
+          ],
+          "why": "Received on Wednesday 15 September 2027: acknowledge by 5pm on Thursday 16 September (16:00Z). The response was due on day 30 counting from Thursday 16 September: Friday 15 October. On Friday 8 October at 11am the landlord decides it needs more time to get information from a managing agent, and sets Friday 29 October. Tell the tenant by 5pm that day. The response is then due by the end of Friday 29 October, still BST (the clocks go back on 31 October)."
+        },
+        {
+          "name": "Review requested on Christmas Eve, then more time needed",
+          "situation": "stairs-review-request",
+          "landlord": "private_registered_providers",
+          "started": "2027-12-24T15:00:00Z",
+          "events": [
+            {
+              "event": "extension_agreed",
+              "clock": "stairs.review.respond",
+              "at": "2028-01-20T16:59:00Z",
+              "until": "2028-02-04"
+            }
+          ],
+          "expect": [
+            {
+              "update": "stairs.review.acknowledge",
+              "send_by": "2027-12-29T17:00:00Z"
+            },
+            {
+              "update": "stairs.review.more_time",
+              "send_by": "2028-01-20T17:00:00Z"
+            },
+            {
+              "update": "stairs.review.outcome",
+              "send_by": "2028-02-04T23:59:59.999Z"
+            }
+          ],
+          "why": "Received on Friday 24 December 2027. The next working day is Wednesday 29 December, because 27 and 28 December are bank holidays, so acknowledge by 5pm then. The review would normally be due on day 30 counting from Saturday 25 December: Sunday 23 January 2028. On Thursday 20 January at 4:59pm, one minute before 5pm, the landlord decides it needs more time and sets Friday 4 February; tell the tenant by 5pm that day. The outcome is due by the end of Friday 4 February, GMT."
+        },
+        {
+          "name": "Publication scheme complaint at the first moment the publication scheme applies",
+          "situation": "stairs-publication-complaint",
+          "landlord": "private_registered_providers",
+          "started": "2026-10-01T00:00:00+01:00",
+          "events": [],
+          "expect": [
+            {
+              "update": "stairs.publication.acknowledge",
+              "send_by": "2026-10-02T16:00:00Z"
+            },
+            {
+              "update": "stairs.publication.outcome",
+              "send_by": "2026-10-31T23:59:59.999Z"
+            }
+          ],
+          "why": "Midnight at the start of Thursday 1 October 2026, BST. Acknowledge by 5pm on Friday 2 October (16:00Z). The review is normally due on day 30 counting from Friday 2 October: Saturday 31 October. The clocks went back on Sunday 25 October, so the end of that day is 23:59:59.999Z."
+        }
+      ]
+    }
+  ]
+}
