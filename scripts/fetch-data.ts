@@ -98,6 +98,7 @@ if (args.includes("--check")) {
     }
     const model = JSON.parse(readFileSync(join(OUT, savedAs(FILES[0])), "utf8")) as { meta: { version: string } };
     if (model.meta.version !== v.version) problems.push(`data/versions.json says ${v.version}, but the model file is ${model.meta.version}`);
+    if (v.tag && v.tag !== `v${model.meta.version}`) problems.push(`The data came from release ${v.tag}, but the model file says ${model.meta.version}`);
   }
   if (problems.length) {
     console.error(problems.join("\n"));
@@ -145,6 +146,10 @@ for (const file of FILES) {
 if (work) rmSync(work, { recursive: true, force: true });
 
 const meta = (JSON.parse(readFileSync(join(OUT, savedAs(FILES[0])), "utf8")) as { meta: { version: string; released: string; licence: string } }).meta;
+if (tag && tag !== `v${meta.version}`) {
+  rmSync(OUT, { recursive: true, force: true });
+  throw new Error(`The ${tag} release's files say they're version ${meta.version}. A release's files must give the same version as its tag, so this one can't be used. Ask the operating model's stewards to fix the release.`);
+}
 const versions: Versions = {
   operating_model: { version: meta.version, released: meta.released, tag: tag ?? null, source, licence: meta.licence, files },
 };
