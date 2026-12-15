@@ -8,6 +8,8 @@ This file records choices made where `SPEC.md` is silent, and questions for Rich
 
 1. **Which placeholders count as personal data.** `get_update_wording` refuses values for `resident_name`, `address`, `reference` and `staff_name`, which name or locate a person. Other placeholders are free text (`issue`, `findings`, `complaint_summary` and others) and could hold personal details if someone typed them in. The tool description says not to, but the tool can't tell. Is that the right line, or should the tool refuse to fill in free-text placeholders too?
 
+2. **Peer comparison in `tsm_results`.** It gives the median for landlords of the same type and size in the published data, so journey 2 can answer "how do we compare with similar landlords?". The connector works this out itself, from the same data. Is that the right comparison, or would you rather it gave only the landlord's own results?
+
 ### Answered, 14 December 2026
 
 The six decisions in `SPEC.md`:
@@ -20,6 +22,37 @@ The six decisions in `SPEC.md`:
 
 And, from milestone 1:
 - **Housing updates' "not legal advice" note:** Housing updates 0.1.2 exports it, as Housing clocks does. The connector uses 0.1.2: `what_to_tell_residents` gives the answer's own notes, and `get_update_wording` the exported ones, so they can't drift from the page. The golden test cases are unchanged from 0.1.1.
+
+## Milestone 2 decisions
+
+### The operating model's files
+
+- **A release didn't have them all.** Each operating model release attached only the four core CSV and JSON files. The tools also need the layers, the information model, the TSM results and `model-for-ai.md`, which the model's build already makes. As agreed (SPEC.md, decision 5), a pull request there (openhousing-uk/open-housing-operating-model#41) attaches everything in `dist/` to each release as `open-housing-operating-model-dist.zip`. It also makes the TSM results file say where its figures come from, under what licence, and what its packed fields mean (each result's part, such as "Stage one", and unit, and each tenure).
+- **`pnpm data:fetch --tag <release>`** saves the files the tools use into `data/operating-model/`, and records the release and each file's checksum in `data/versions.json`. `pnpm check` fails if a file has changed, or if the data didn't come from a release. `--from <folder>` reads a local build instead, for trying out a change before it's released.
+- **Markdown and CSV are saved as JSON** (the text, or the rows), so every file is imported the same way. Nothing is read from disk or fetched when answering, and the same imports will work on Cloudflare Workers in milestone 3.
+- **Start-up** builds every index in about a fifth of a second. A test checks it stays under one.
+
+### The tools
+
+- **Codes are the model's own:** S08, S08.4, 11, 11.2, 11.2.3. Components and records (entities) have ids, not codes, and one id (`case`) is both, so the tools write them as `component:<id>` and `entity:<id>`. A bare id works when only one has it.
+- **"Not found" never returns an item.** It gives up to five real codes: the nearest parent, codes a character or two different, and, for words, the best search matches.
+- **`search_model`** matches words in names and descriptions, with simple endings taken off ("repairs" finds "repair"). The model has no synonyms yet, and activities have names but no descriptions, so search can only be as good as those. No AI search, as the spec says.
+- **`get_model_item`** gives a function's or area's layer values as counts across its activities (for example, how many it marks "automate"), because layers apply to activities. Each value has its field's name and the layer's caveat.
+- **`what_drives_tsm`** lists activities, grouped by function. The model doesn't link TP01 to particular work, and the answer says so, in the model's words.
+- **`regulation`**: "changing" means a change dated today or later, in London, worked out when asked, rather than on the date the bundled copy was built, so it doesn't go stale between releases. A change dated only to a month or a year counts until that month or year is over. Each answer says it isn't legal advice.
+- **`tsm_results`** finds a landlord by registration number, exact name, or words only one landlord's name has (and says so, to check). Otherwise it lists close matches and never guesses. Tenure is labelled as the Regulator's data has it.
+- **`tsm_results` also gives a peer median:** the median for landlords of the same type and size in the same published data, worked out by the connector. Journey 2 asks "how do we compare with similar landlords?", and the spec's tool returns only one landlord's results. Each answer says the median is the connector's own calculation, and repeats the Regulator's cautions about comparing. Is a median of landlords of the same type and size the right comparison? See "Questions for Richard".
+- **Links to the atlas** open a service at its own entry (`#S08`), a layer (`?layer=tsm`) or a landlord's results (`?layer=tsm&landlord=L4240`). The atlas can't yet open at a function or activity, so those link to the atlas itself.
+
+### Resources and prompts
+
+- **The four resources** come from the same bundled data as the tools: `model-for-ai.md`; Housing clocks' rules, from `@openhousing/legal-rules`; Housing updates' plans, from `@openhousing/updates`; and about the connector. The clocks and updates resources are the packages' data (as on the sites' `/v1/` pages), with the version and the "not legal advice" notes.
+- **The six prompts** are the operating model's "Ask your AI" prompts, adapted to call the tools. Their arguments are the gaps a person fills in, such as a measure or a part of the organisation, never personal data.
+
+### Journeys
+
+- **Journeys 2, 3 and 5 are tests** (`tests/journeys.test.ts`), step by step, as an assistant would call the tools.
+- **Not yet run in an assistant.** Claude Code on this computer needs signing in again before the journeys can run in it. The spec's "done when" needs at least one.
 
 ## Milestone 1 decisions
 

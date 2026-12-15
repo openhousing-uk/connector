@@ -11,7 +11,7 @@ it("starts over stdio, lists its tools and answers a call", async () => {
   await client.connect(transport);
   try {
     const { tools } = await client.listTools();
-    expect(tools).toHaveLength(4);
+    expect(tools).toHaveLength(10);
     const r = await client.callTool({ name: "when_is_it_due", arguments: { situation: "stage-1-complaint", started_at: "2027-01-11T10:15" } });
     expect(r.isError).toBeFalsy();
     expect((r.structuredContent as { status: string }).status).toBe("due");

@@ -1,0 +1,7056 @@
+{
+ "id": "tsm",
+ "name": "Tenant Satisfaction Measures",
+ "version": "2026.11",
+ "kind": "measures",
+ "applies_to": "activities",
+ "measures": [
+  {
+   "id": "TP01",
+   "name": "Overall satisfaction",
+   "kind": "perception",
+   "theme": "overall",
+   "unit": "% satisfied"
+  },
+  {
+   "id": "TP02",
+   "name": "Satisfaction with repairs",
+   "kind": "perception",
+   "theme": "repairs",
+   "unit": "% satisfied",
+   "note": "Asked of tenants who had a repair in the last 12 months"
+  },
+  {
+   "id": "TP03",
+   "name": "Satisfaction with time taken to complete most recent repair",
+   "kind": "perception",
+   "theme": "repairs",
+   "unit": "% satisfied",
+   "note": "Asked of tenants who had a repair in the last 12 months"
+  },
+  {
+   "id": "TP04",
+   "name": "Satisfaction that the home is well maintained",
+   "kind": "perception",
+   "theme": "repairs",
+   "unit": "% satisfied",
+   "note": "Not asked of shared owners"
+  },
+  {
+   "id": "TP05",
+   "name": "Satisfaction that the home is safe",
+   "kind": "perception",
+   "theme": "safety",
+   "unit": "% satisfied"
+  },
+  {
+   "id": "TP06",
+   "name": "Satisfaction that the landlord listens to tenant views and acts upon them",
+   "kind": "perception",
+   "theme": "engagement",
+   "unit": "% satisfied"
+  },
+  {
+   "id": "TP07",
+   "name": "Satisfaction that the landlord keeps tenants informed about things that matter to them",
+   "kind": "perception",
+   "theme": "engagement",
+   "unit": "% satisfied"
+  },
+  {
+   "id": "TP08",
+   "name": "Agreement that the landlord treats tenants fairly and with respect",
+   "kind": "perception",
+   "theme": "engagement",
+   "unit": "% agree"
+  },
+  {
+   "id": "TP09",
+   "name": "Satisfaction with the landlord's approach to handling complaints",
+   "kind": "perception",
+   "theme": "complaints",
+   "unit": "% satisfied",
+   "note": "Asked of tenants who made a complaint in the last 12 months"
+  },
+  {
+   "id": "TP10",
+   "name": "Satisfaction that the landlord keeps communal areas clean and well maintained",
+   "kind": "perception",
+   "theme": "neighbourhood",
+   "unit": "% satisfied",
+   "note": "Asked of tenants who live in a building with communal areas"
+  },
+  {
+   "id": "TP11",
+   "name": "Satisfaction that the landlord makes a positive contribution to neighbourhoods",
+   "kind": "perception",
+   "theme": "neighbourhood",
+   "unit": "% satisfied"
+  },
+  {
+   "id": "TP12",
+   "name": "Satisfaction with the landlord's approach to handling anti-social behaviour",
+   "kind": "perception",
+   "theme": "neighbourhood",
+   "unit": "% satisfied"
+  },
+  {
+   "id": "CH01",
+   "name": "Complaints relative to the size of the landlord",
+   "kind": "management",
+   "theme": "complaints",
+   "unit": "per 1,000 homes",
+   "note": "Stage one and stage two reported separately"
+  },
+  {
+   "id": "CH02",
+   "name": "Complaints responded to within Complaint Handling Code timescales",
+   "kind": "management",
+   "theme": "complaints",
+   "unit": "%"
+  },
+  {
+   "id": "NM01",
+   "name": "Anti-social behaviour cases relative to the size of the landlord",
+   "kind": "management",
+   "theme": "neighbourhood",
+   "unit": "per 1,000 homes"
+  },
+  {
+   "id": "RP01",
+   "name": "Homes that do not meet the Decent Homes Standard",
+   "kind": "management",
+   "theme": "repairs",
+   "unit": "% of homes"
+  },
+  {
+   "id": "RP02",
+   "name": "Repairs completed within target timescale",
+   "kind": "management",
+   "theme": "repairs",
+   "unit": "%"
+  },
+  {
+   "id": "BS01",
+   "name": "Gas safety checks",
+   "kind": "management",
+   "theme": "safety",
+   "unit": "% of homes"
+  },
+  {
+   "id": "BS02",
+   "name": "Fire safety checks",
+   "kind": "management",
+   "theme": "safety",
+   "unit": "% of homes"
+  },
+  {
+   "id": "BS03",
+   "name": "Asbestos safety checks",
+   "kind": "management",
+   "theme": "safety",
+   "unit": "% of homes"
+  },
+  {
+   "id": "BS04",
+   "name": "Water safety checks",
+   "kind": "management",
+   "theme": "safety",
+   "unit": "% of homes"
+  },
+  {
+   "id": "BS05",
+   "name": "Lift safety checks",
+   "kind": "management",
+   "theme": "safety",
+   "unit": "% of homes"
+  }
+ ],
+ "links": "links.csv",
+ "results": "data/tsm",
+ "summary": "Which work drives or influences each of the 22 Tenant Satisfaction Measures that landlords in England report every year. Overall satisfaction (TP01) reflects everything, so it isn't linked to particular work.",
+ "caveat": "A judgement about which work most affects each measure, not a formula. Results are shaped by many things, including tenant mix and how the survey was carried out, so a measure is never a score for one team. Links are mostly at function level.",
+ "sources": [
+  {
+   "name": "Regulator of Social Housing, Tenant Satisfaction Measures: technical requirements",
+   "url": "https://www.gov.uk/government/publications/tenant-satisfaction-measures-technical-requirements"
+  },
+  {
+   "name": "Regulator of Social Housing, Transparency, influence and accountability (including TSMs)",
+   "url": "https://www.gov.uk/government/collections/transparency-influence-and-accountability-including-tenant-satisfaction-measures"
+  },
+  {
+   "name": "Regulator of Social Housing, Tenant Satisfaction Measures 2025/26 (statistics and full dataset)",
+   "url": "https://www.gov.uk/government/statistics/tenant-satisfaction-measures-202526"
+  }
+ ],
+ "fields": {
+  "theme": {
+   "name": "TSM theme",
+   "values": [
+    {
+     "id": "repairs",
+     "name": "Keeping properties in good repair",
+     "description": "Drives TP02, TP03, TP04, RP01 or RP02"
+    },
+    {
+     "id": "safety",
+     "name": "Maintaining building safety",
+     "description": "Drives TP05 or the building safety checks BS01 to BS05"
+    },
+    {
+     "id": "engagement",
+     "name": "Respectful and helpful engagement",
+     "description": "Drives TP06, TP07 or TP08"
+    },
+    {
+     "id": "complaints",
+     "name": "Effective handling of complaints",
+     "description": "Drives TP09, CH01 or CH02"
+    },
+    {
+     "id": "neighbourhood",
+     "name": "Responsible neighbourhood management",
+     "description": "Drives TP10, TP11, TP12 or NM01"
+    },
+    {
+     "id": "several",
+     "name": "More than one theme",
+     "description": "Drives measures in two or more themes"
+    },
+    {
+     "id": "none",
+     "name": "No direct link",
+     "description": "Doesn't directly drive a measure, though it may influence one"
+    }
+   ]
+  },
+  "strength": {
+   "name": "Link to the measures",
+   "values": [
+    {
+     "id": "drives",
+     "name": "Drives a measure",
+     "description": "The work directly produces a result that's measured"
+    },
+    {
+     "id": "influences",
+     "name": "Influences a measure",
+     "description": "The work affects a measured result, but less directly"
+    },
+    {
+     "id": "none",
+     "name": "Not linked",
+     "description": "Not linked to a specific measure (overall satisfaction still reflects it)"
+    }
+   ]
+  },
+  "source": {
+   "name": "How it's measured",
+   "values": [
+    {
+     "id": "perception",
+     "name": "Tenant survey only",
+     "description": "Linked only to perception measures from the tenant survey (TP)"
+    },
+    {
+     "id": "management",
+     "name": "Landlord records only",
+     "description": "Linked only to management information measures (CH, NM, RP, BS)"
+    },
+    {
+     "id": "both",
+     "name": "Both",
+     "description": "Linked to survey and management information measures"
+    },
+    {
+     "id": "none",
+     "name": "Not linked",
+     "description": "Not linked to a specific measure"
+    }
+   ]
+  }
+ },
+ "activities": [
+  {
+   "code": "01.1.1",
+   "activity": "Answer and triage inbound calls",
+   "theme": "engagement",
+   "strength": "drives",
+   "source": "perception",
+   "drives": [
+    "TP08"
+   ],
+   "influences": [
+    "TP02"
+   ]
+  },
+  {
+   "code": "01.1.2",
+   "activity": "Log and route service requests",
+   "theme": "engagement",
+   "strength": "drives",
+   "source": "perception",
+   "drives": [
+    "TP08"
+   ],
+   "influences": [
+    "TP02"
+   ]
+  },
+  {
+   "code": "01.1.3",
+   "activity": "Resolve enquiries at first point of contact",
+   "theme": "engagement",
+   "strength": "drives",
+   "source": "perception",
+   "drives": [
+    "TP08"
+   ],
+   "influences": [
+    "TP02"
+   ]
+  },
+  {
+   "code": "01.1.4",
+   "activity": "Manage call-back and missed contact queues",
+   "theme": "engagement",
+   "strength": "drives",
+   "source": "perception",
+   "drives": [
+    "TP08"
+   ],
+   "influences": [
+    "TP02"
+   ]
+  },
+  {
+   "code": "01.1.5",
+   "activity": "Forecast call volumes and staffing",
+   "theme": "engagement",
+   "strength": "drives",
+   "source": "perception",
+   "drives": [
+    "TP08"
+   ],
+   "influences": [
+    "TP02"
+   ]
+  },
+  {
+   "code": "01.2.1",
+   "activity": "Manage customer portal registration and verification",
+   "theme": "none",
+   "strength": "influences",
+   "source": "perception",
+   "drives": [],
+   "influences": [
+    "TP07"
+   ]
+  },
+  {
+   "code": "01.2.2",
+   "activity": "Monitor and respond to web chat and messaging",
+   "theme": "none",
+   "strength": "influences",
+   "source": "perception",
+   "drives": [],
+   "influences": [
+    "TP07"
+   ]
+  },
+  {
+   "code": "01.2.3",
+   "activity": "Maintain online forms and self-service content",
+   "theme": "none",
+   "strength": "influences",
+   "source": "perception",
+   "drives": [],
+   "influences": [
+    "TP07"
+   ]
+  },
+  {
+   "code": "01.2.4",
+   "activity": "Analyse portal usage and drop-off",
+   "theme": "none",
+   "strength": "influences",
+   "source": "perception",
+   "drives": [],
+   "influences": [
+    "TP07"
+   ]
+  },
+  {
+   "code": "01.3.1",
+   "activity": "Triage the shared mailbox",
+   "theme": "engagement",
+   "strength": "drives",
+   "source": "perception",
+   "drives": [
+    "TP07"
+   ],
+   "influences": []
+  },
+  {
+   "code": "01.3.2",
+   "activity": "Draft and send responses to written enquiries",
+   "theme": "engagement",
+   "strength": "drives",
+   "source": "perception",
+   "drives": [
+    "TP07"
+   ],
+   "influences": []
+  },
+  {
+   "code": "01.3.3",
+   "activity": "Track correspondence against response targets",
+   "theme": "engagement",
+   "strength": "drives",
+   "source": "perception",
+   "drives": [
+    "TP07"
+   ],
+   "influences": []
+  },
+  {
+   "code": "01.3.4",
+   "activity": "Scan and index incoming documents",
+   "theme": "engagement",
+   "strength": "drives",
+   "source": "perception",
+   "drives": [
+    "TP07"
+   ],
+   "influences": []
+  },
+  {
+   "code": "01.4.1",
+   "activity": "Verify identity of customers and representatives",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "01.4.2",
+   "activity": "Maintain household and contact records",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "01.4.3",
+   "activity": "Record vulnerabilities and reasonable adjustments",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "01.4.4",
+   "activity": "Manage consent and communication preferences",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "01.5.1",
+   "activity": "Run reception and drop-in sessions",
+   "theme": "engagement",
+   "strength": "drives",
+   "source": "perception",
+   "drives": [
+    "TP08"
+   ],
+   "influences": []
+  },
+  {
+   "code": "01.5.2",
+   "activity": "Book appointments with specialist officers",
+   "theme": "engagement",
+   "strength": "drives",
+   "source": "perception",
+   "drives": [
+    "TP08"
+   ],
+   "influences": []
+  },
+  {
+   "code": "01.5.3",
+   "activity": "Process post and documents received",
+   "theme": "engagement",
+   "strength": "drives",
+   "source": "perception",
+   "drives": [
+    "TP08"
+   ],
+   "influences": []
+  },
+  {
+   "code": "01.5.4",
+   "activity": "Visit customers unable to use other channels",
+   "theme": "engagement",
+   "strength": "drives",
+   "source": "perception",
+   "drives": [
+    "TP08"
+   ],
+   "influences": []
+  },
+  {
+   "code": "01.6.1",
+   "activity": "Triage out-of-hours emergencies",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "01.6.2",
+   "activity": "Dispatch emergency contractors",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "01.6.3",
+   "activity": "Hand over overnight incidents to day teams",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "01.7.1",
+   "activity": "Arrange interpreters and translation",
+   "theme": "none",
+   "strength": "influences",
+   "source": "perception",
+   "drives": [],
+   "influences": [
+    "TP08"
+   ]
+  },
+  {
+   "code": "01.7.2",
+   "activity": "Provide information in accessible formats",
+   "theme": "none",
+   "strength": "influences",
+   "source": "perception",
+   "drives": [],
+   "influences": [
+    "TP08"
+   ]
+  },
+  {
+   "code": "01.7.3",
+   "activity": "Maintain accessible communication standards",
+   "theme": "none",
+   "strength": "influences",
+   "source": "perception",
+   "drives": [],
+   "influences": [
+    "TP08"
+   ]
+  },
+  {
+   "code": "01.8.1",
+   "activity": "Run transactional satisfaction surveys",
+   "theme": "none",
+   "strength": "influences",
+   "source": "perception",
+   "drives": [],
+   "influences": [
+    "TP06"
+   ]
+  },
+  {
+   "code": "01.8.2",
+   "activity": "Analyse contact drivers and failure demand",
+   "theme": "none",
+   "strength": "influences",
+   "source": "perception",
+   "drives": [],
+   "influences": [
+    "TP06"
+   ]
+  },
+  {
+   "code": "01.8.3",
+   "activity": "Report customer service performance",
+   "theme": "none",
+   "strength": "influences",
+   "source": "perception",
+   "drives": [],
+   "influences": [
+    "TP06"
+   ]
+  },
+  {
+   "code": "01.8.4",
+   "activity": "Record and share compliments and feedback",
+   "theme": "none",
+   "strength": "influences",
+   "source": "perception",
+   "drives": [],
+   "influences": [
+    "TP06"
+   ]
+  },
+  {
+   "code": "02.1.1",
+   "activity": "Receive and process local authority nominations",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "02.1.2",
+   "activity": "Assess housing applications and eligibility",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "02.1.3",
+   "activity": "Maintain the housing register",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "02.1.4",
+   "activity": "Review and close inactive applications",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "02.2.1",
+   "activity": "Prepare property adverts",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "02.2.2",
+   "activity": "Publish properties on choice-based lettings schemes",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "02.2.3",
+   "activity": "Shortlist applicants against the allocations policy",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "02.2.4",
+   "activity": "Verify bidder priority and banding",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "02.3.1",
+   "activity": "Verify applicant identity and right to rent",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "02.3.2",
+   "activity": "Carry out affordability and income checks",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "02.3.3",
+   "activity": "Assess support needs and tenancy readiness",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "02.3.4",
+   "activity": "Obtain references and previous landlord history",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "02.4.1",
+   "activity": "Arrange accompanied viewings",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "02.4.2",
+   "activity": "Make and record formal offers",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "02.4.3",
+   "activity": "Manage refusals and re-offers",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "02.4.4",
+   "activity": "Handle offer appeals and reviews",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "02.5.1",
+   "activity": "Prepare tenancy agreement and welcome pack",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "02.5.2",
+   "activity": "Conduct sign-up meeting",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "02.5.3",
+   "activity": "Set up rent account and payment method",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "02.5.4",
+   "activity": "Notify utilities and council tax of new tenancy",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "02.6.1",
+   "activity": "Carry out new tenancy visit",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "02.6.2",
+   "activity": "Resolve early tenancy issues",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "02.6.3",
+   "activity": "Check new tenant satisfaction after six weeks",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "02.7.1",
+   "activity": "Process mutual exchange applications",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "02.7.2",
+   "activity": "Inspect properties for mutual exchange",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "02.7.3",
+   "activity": "Manage internal transfer and management move requests",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "02.7.4",
+   "activity": "Carry out exchange checks with other landlords",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "02.8.1",
+   "activity": "Maintain allocations and lettings policy",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "02.8.2",
+   "activity": "Monitor relet times and lettings outcomes",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "02.8.3",
+   "activity": "Agree and review local lettings plans",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "03.1.1",
+   "activity": "Receive and acknowledge notice to end tenancy",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "03.1.2",
+   "activity": "Carry out pre-termination inspection",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "03.1.3",
+   "activity": "Agree recharges and clearance with outgoing tenant",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "03.1.4",
+   "activity": "Collect keys and confirm end of tenancy",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "03.2.1",
+   "activity": "Inspect empty property",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "03.2.2",
+   "activity": "Specify works against the lettable standard",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "03.2.3",
+   "activity": "Estimate void works cost",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "03.3.1",
+   "activity": "Raise and issue void works orders",
+   "theme": "none",
+   "strength": "influences",
+   "source": "both",
+   "drives": [],
+   "influences": [
+    "RP01",
+    "TP04"
+   ]
+  },
+  {
+   "code": "03.3.2",
+   "activity": "Monitor contractor progress on voids",
+   "theme": "none",
+   "strength": "influences",
+   "source": "both",
+   "drives": [],
+   "influences": [
+    "RP01",
+    "TP04"
+   ]
+  },
+  {
+   "code": "03.3.3",
+   "activity": "Manage major void works",
+   "theme": "none",
+   "strength": "influences",
+   "source": "both",
+   "drives": [],
+   "influences": [
+    "RP01",
+    "TP04"
+   ]
+  },
+  {
+   "code": "03.3.4",
+   "activity": "Agree variations to void works",
+   "theme": "none",
+   "strength": "influences",
+   "source": "both",
+   "drives": [],
+   "influences": [
+    "RP01",
+    "TP04"
+   ]
+  },
+  {
+   "code": "03.4.1",
+   "activity": "Complete void gas and electrical safety checks",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "03.4.2",
+   "activity": "Commission asbestos surveys for void works",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "03.4.3",
+   "activity": "Secure empty properties",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "03.4.4",
+   "activity": "Clear items left in empty homes",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "03.5.1",
+   "activity": "Carry out post-works void inspection",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "03.5.2",
+   "activity": "Confirm lettable standard and hand over to lettings",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "03.5.3",
+   "activity": "Update property attributes and EPC data",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "03.5.4",
+   "activity": "Manage void utility accounts and meter readings",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "03.5.5",
+   "activity": "Notify council tax of empty periods",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "03.6.1",
+   "activity": "Track void durations and costs",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "03.6.2",
+   "activity": "Analyse void causes and recurring defects",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "03.6.3",
+   "activity": "Report rent loss from voids",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "03.6.4",
+   "activity": "Agree void targets with contractors",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "04.1.1",
+   "activity": "Manage starter tenancy reviews",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "04.1.2",
+   "activity": "Manage fixed-term tenancy reviews",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "04.1.3",
+   "activity": "Extend or end probationary tenancies",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "04.1.4",
+   "activity": "Maintain tenancy agreement templates",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "04.2.1",
+   "activity": "Process succession requests",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "04.2.2",
+   "activity": "Process assignments and joint-to-sole changes",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "04.2.3",
+   "activity": "Update household composition",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "04.2.4",
+   "activity": "Approve lodgers and subletting of rooms",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "04.3.1",
+   "activity": "Investigate tenancy breaches",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "04.3.2",
+   "activity": "Issue warnings and agreements",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "04.3.3",
+   "activity": "Serve notices for breach",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "04.3.4",
+   "activity": "Prepare breach cases for court",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "04.4.1",
+   "activity": "Investigate subletting and fraud referrals",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "04.4.2",
+   "activity": "Carry out tenancy audits",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "04.4.3",
+   "activity": "Recover unlawfully occupied properties",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "04.4.4",
+   "activity": "Run data-matching exercises",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "04.5.1",
+   "activity": "Process requests for tenant alterations",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "04.5.2",
+   "activity": "Process pet and parking permissions",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "04.5.3",
+   "activity": "Inspect completed tenant alterations",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "04.5.4",
+   "activity": "Remove unauthorised alterations",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "04.6.1",
+   "activity": "Investigate suspected abandonment",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "04.6.2",
+   "activity": "End tenancies following a death",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "04.6.3",
+   "activity": "Liaise with next of kin and executors",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "04.6.4",
+   "activity": "Clear and secure the property",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "04.7.1",
+   "activity": "Plan patch officer caseloads",
+   "theme": "engagement",
+   "strength": "drives",
+   "source": "perception",
+   "drives": [
+    "TP08"
+   ],
+   "influences": []
+  },
+  {
+   "code": "04.7.2",
+   "activity": "Carry out tenancy visits",
+   "theme": "engagement",
+   "strength": "drives",
+   "source": "perception",
+   "drives": [
+    "TP08"
+   ],
+   "influences": []
+  },
+  {
+   "code": "04.7.3",
+   "activity": "Record visit outcomes and household data",
+   "theme": "engagement",
+   "strength": "drives",
+   "source": "perception",
+   "drives": [
+    "TP08"
+   ],
+   "influences": []
+  },
+  {
+   "code": "04.7.4",
+   "activity": "Provide tenancy advice and information",
+   "theme": "engagement",
+   "strength": "drives",
+   "source": "perception",
+   "drives": [
+    "TP08"
+   ],
+   "influences": []
+  },
+  {
+   "code": "04.8.1",
+   "activity": "Obtain possession orders",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "04.8.2",
+   "activity": "Apply for bailiff warrants",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "04.8.3",
+   "activity": "Carry out eviction and secure the property",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "05.1.1",
+   "activity": "Carry out scheduled estate inspections",
+   "theme": "none",
+   "strength": "influences",
+   "source": "perception",
+   "drives": [],
+   "influences": [
+    "TP10",
+    "TP11"
+   ]
+  },
+  {
+   "code": "05.1.2",
+   "activity": "Record and action estate defects",
+   "theme": "none",
+   "strength": "influences",
+   "source": "perception",
+   "drives": [],
+   "influences": [
+    "TP10",
+    "TP11"
+   ]
+  },
+  {
+   "code": "05.1.3",
+   "activity": "Run resident estate walkabouts",
+   "theme": "none",
+   "strength": "influences",
+   "source": "perception",
+   "drives": [],
+   "influences": [
+    "TP10",
+    "TP11"
+   ]
+  },
+  {
+   "code": "05.1.4",
+   "activity": "Publish estate inspection results to residents",
+   "theme": "none",
+   "strength": "influences",
+   "source": "perception",
+   "drives": [],
+   "influences": [
+    "TP10",
+    "TP11"
+   ]
+  },
+  {
+   "code": "05.2.1",
+   "activity": "Schedule communal cleaning",
+   "theme": "neighbourhood",
+   "strength": "drives",
+   "source": "perception",
+   "drives": [
+    "TP10"
+   ],
+   "influences": []
+  },
+  {
+   "code": "05.2.2",
+   "activity": "Monitor cleaning quality",
+   "theme": "neighbourhood",
+   "strength": "drives",
+   "source": "perception",
+   "drives": [
+    "TP10"
+   ],
+   "influences": []
+  },
+  {
+   "code": "05.2.3",
+   "activity": "Manage caretaking rotas",
+   "theme": "neighbourhood",
+   "strength": "drives",
+   "source": "perception",
+   "drives": [
+    "TP10"
+   ],
+   "influences": []
+  },
+  {
+   "code": "05.2.4",
+   "activity": "Arrange deep cleans and graffiti removal",
+   "theme": "neighbourhood",
+   "strength": "drives",
+   "source": "perception",
+   "drives": [
+    "TP10"
+   ],
+   "influences": []
+  },
+  {
+   "code": "05.3.1",
+   "activity": "Schedule grounds maintenance",
+   "theme": "neighbourhood",
+   "strength": "drives",
+   "source": "perception",
+   "drives": [
+    "TP10"
+   ],
+   "influences": []
+  },
+  {
+   "code": "05.3.2",
+   "activity": "Monitor grounds contractor quality",
+   "theme": "neighbourhood",
+   "strength": "drives",
+   "source": "perception",
+   "drives": [
+    "TP10"
+   ],
+   "influences": []
+  },
+  {
+   "code": "05.3.3",
+   "activity": "Manage tree surveys and works",
+   "theme": "neighbourhood",
+   "strength": "drives",
+   "source": "perception",
+   "drives": [
+    "TP10"
+   ],
+   "influences": []
+  },
+  {
+   "code": "05.4.1",
+   "activity": "Manage bin stores and waste contracts",
+   "theme": "none",
+   "strength": "influences",
+   "source": "perception",
+   "drives": [],
+   "influences": [
+    "TP10",
+    "TP11"
+   ]
+  },
+  {
+   "code": "05.4.2",
+   "activity": "Remove fly-tipping and bulky items",
+   "theme": "none",
+   "strength": "influences",
+   "source": "perception",
+   "drives": [],
+   "influences": [
+    "TP10",
+    "TP11"
+   ]
+  },
+  {
+   "code": "05.4.3",
+   "activity": "Recharge waste removal costs",
+   "theme": "none",
+   "strength": "influences",
+   "source": "perception",
+   "drives": [],
+   "influences": [
+    "TP10",
+    "TP11"
+   ]
+  },
+  {
+   "code": "05.5.1",
+   "activity": "Manage community room bookings",
+   "theme": "neighbourhood",
+   "strength": "drives",
+   "source": "perception",
+   "drives": [
+    "TP10"
+   ],
+   "influences": []
+  },
+  {
+   "code": "05.5.2",
+   "activity": "Maintain communal facilities",
+   "theme": "neighbourhood",
+   "strength": "drives",
+   "source": "perception",
+   "drives": [
+    "TP10"
+   ],
+   "influences": []
+  },
+  {
+   "code": "05.5.3",
+   "activity": "Manage door entry and fob access",
+   "theme": "neighbourhood",
+   "strength": "drives",
+   "source": "perception",
+   "drives": [
+    "TP10"
+   ],
+   "influences": []
+  },
+  {
+   "code": "05.5.4",
+   "activity": "Inspect play areas",
+   "theme": "neighbourhood",
+   "strength": "drives",
+   "source": "perception",
+   "drives": [
+    "TP10"
+   ],
+   "influences": []
+  },
+  {
+   "code": "05.6.1",
+   "activity": "Manage garage lettings",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "05.6.2",
+   "activity": "Manage parking permits and enforcement",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "05.6.3",
+   "activity": "Remove abandoned vehicles",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "05.6.4",
+   "activity": "Manage visitor parking",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "05.7.1",
+   "activity": "Log pest control requests",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "05.7.2",
+   "activity": "Arrange pest treatments",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "05.7.3",
+   "activity": "Prevent recurring infestations",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "05.8.1",
+   "activity": "Identify community needs",
+   "theme": "neighbourhood",
+   "strength": "drives",
+   "source": "perception",
+   "drives": [
+    "TP11"
+   ],
+   "influences": []
+  },
+  {
+   "code": "05.8.2",
+   "activity": "Deliver community projects and grants",
+   "theme": "neighbourhood",
+   "strength": "drives",
+   "source": "perception",
+   "drives": [
+    "TP11"
+   ],
+   "influences": []
+  },
+  {
+   "code": "05.8.3",
+   "activity": "Manage local partnerships",
+   "theme": "neighbourhood",
+   "strength": "drives",
+   "source": "perception",
+   "drives": [
+    "TP11"
+   ],
+   "influences": []
+  },
+  {
+   "code": "05.8.4",
+   "activity": "Measure social value",
+   "theme": "neighbourhood",
+   "strength": "drives",
+   "source": "perception",
+   "drives": [
+    "TP11"
+   ],
+   "influences": []
+  },
+  {
+   "code": "05.8.5",
+   "activity": "Apply for external community funding",
+   "theme": "neighbourhood",
+   "strength": "drives",
+   "source": "perception",
+   "drives": [
+    "TP11"
+   ],
+   "influences": []
+  },
+  {
+   "code": "06.1.1",
+   "activity": "Receive and log ASB reports",
+   "theme": "neighbourhood",
+   "strength": "drives",
+   "source": "both",
+   "drives": [
+    "NM01",
+    "TP12"
+   ],
+   "influences": []
+  },
+  {
+   "code": "06.1.2",
+   "activity": "Risk-assess victims and cases",
+   "theme": "neighbourhood",
+   "strength": "drives",
+   "source": "both",
+   "drives": [
+    "NM01",
+    "TP12"
+   ],
+   "influences": []
+  },
+  {
+   "code": "06.1.3",
+   "activity": "Categorise cases and set response targets",
+   "theme": "neighbourhood",
+   "strength": "drives",
+   "source": "both",
+   "drives": [
+    "NM01",
+    "TP12"
+   ],
+   "influences": []
+  },
+  {
+   "code": "06.1.4",
+   "activity": "Close cases and record outcomes",
+   "theme": "neighbourhood",
+   "strength": "drives",
+   "source": "both",
+   "drives": [
+    "NM01",
+    "TP12"
+   ],
+   "influences": []
+  },
+  {
+   "code": "06.2.1",
+   "activity": "Gather evidence and witness statements",
+   "theme": "neighbourhood",
+   "strength": "drives",
+   "source": "perception",
+   "drives": [
+    "TP12"
+   ],
+   "influences": []
+  },
+  {
+   "code": "06.2.2",
+   "activity": "Interview alleged perpetrators",
+   "theme": "neighbourhood",
+   "strength": "drives",
+   "source": "perception",
+   "drives": [
+    "TP12"
+   ],
+   "influences": []
+  },
+  {
+   "code": "06.2.3",
+   "activity": "Review noise monitoring and CCTV evidence",
+   "theme": "neighbourhood",
+   "strength": "drives",
+   "source": "perception",
+   "drives": [
+    "TP12"
+   ],
+   "influences": []
+  },
+  {
+   "code": "06.2.4",
+   "activity": "Maintain case action plans",
+   "theme": "neighbourhood",
+   "strength": "drives",
+   "source": "perception",
+   "drives": [
+    "TP12"
+   ],
+   "influences": []
+  },
+  {
+   "code": "06.3.1",
+   "activity": "Agree support plans with victims",
+   "theme": "neighbourhood",
+   "strength": "drives",
+   "source": "perception",
+   "drives": [
+    "TP12"
+   ],
+   "influences": [
+    "TP08"
+   ]
+  },
+  {
+   "code": "06.3.2",
+   "activity": "Keep complainants updated",
+   "theme": "neighbourhood",
+   "strength": "drives",
+   "source": "perception",
+   "drives": [
+    "TP12"
+   ],
+   "influences": [
+    "TP08"
+   ]
+  },
+  {
+   "code": "06.3.3",
+   "activity": "Refer to victim support services",
+   "theme": "neighbourhood",
+   "strength": "drives",
+   "source": "perception",
+   "drives": [
+    "TP12"
+   ],
+   "influences": [
+    "TP08"
+   ]
+  },
+  {
+   "code": "06.3.4",
+   "activity": "Survey complainant satisfaction",
+   "theme": "neighbourhood",
+   "strength": "drives",
+   "source": "perception",
+   "drives": [
+    "TP12"
+   ],
+   "influences": [
+    "TP08"
+   ]
+  },
+  {
+   "code": "06.4.1",
+   "activity": "Issue warning letters",
+   "theme": "neighbourhood",
+   "strength": "drives",
+   "source": "perception",
+   "drives": [
+    "TP12"
+   ],
+   "influences": []
+  },
+  {
+   "code": "06.4.2",
+   "activity": "Agree acceptable behaviour contracts",
+   "theme": "neighbourhood",
+   "strength": "drives",
+   "source": "perception",
+   "drives": [
+    "TP12"
+   ],
+   "influences": []
+  },
+  {
+   "code": "06.4.3",
+   "activity": "Arrange mediation",
+   "theme": "neighbourhood",
+   "strength": "drives",
+   "source": "perception",
+   "drives": [
+    "TP12"
+   ],
+   "influences": []
+  },
+  {
+   "code": "06.4.4",
+   "activity": "Carry out joint visits with police",
+   "theme": "neighbourhood",
+   "strength": "drives",
+   "source": "perception",
+   "drives": [
+    "TP12"
+   ],
+   "influences": []
+  },
+  {
+   "code": "06.5.1",
+   "activity": "Apply for injunctions",
+   "theme": "none",
+   "strength": "influences",
+   "source": "perception",
+   "drives": [],
+   "influences": [
+    "TP12"
+   ]
+  },
+  {
+   "code": "06.5.2",
+   "activity": "Seek closure orders",
+   "theme": "none",
+   "strength": "influences",
+   "source": "perception",
+   "drives": [],
+   "influences": [
+    "TP12"
+   ]
+  },
+  {
+   "code": "06.5.3",
+   "activity": "Pursue possession on ASB grounds",
+   "theme": "none",
+   "strength": "influences",
+   "source": "perception",
+   "drives": [],
+   "influences": [
+    "TP12"
+   ]
+  },
+  {
+   "code": "06.5.4",
+   "activity": "Monitor and enforce court orders",
+   "theme": "none",
+   "strength": "influences",
+   "source": "perception",
+   "drives": [],
+   "influences": [
+    "TP12"
+   ]
+  },
+  {
+   "code": "06.6.1",
+   "activity": "Attend community safety partnership meetings",
+   "theme": "none",
+   "strength": "influences",
+   "source": "perception",
+   "drives": [],
+   "influences": [
+    "TP12"
+   ]
+  },
+  {
+   "code": "06.6.2",
+   "activity": "Share information with police and council",
+   "theme": "none",
+   "strength": "influences",
+   "source": "perception",
+   "drives": [],
+   "influences": [
+    "TP12"
+   ]
+  },
+  {
+   "code": "06.6.3",
+   "activity": "Manage ASB case reviews",
+   "theme": "none",
+   "strength": "influences",
+   "source": "perception",
+   "drives": [],
+   "influences": [
+    "TP12"
+   ]
+  },
+  {
+   "code": "06.6.4",
+   "activity": "Coordinate with youth services and community groups",
+   "theme": "none",
+   "strength": "influences",
+   "source": "perception",
+   "drives": [],
+   "influences": [
+    "TP12"
+   ]
+  },
+  {
+   "code": "06.7.1",
+   "activity": "Respond to hate crime reports",
+   "theme": "neighbourhood",
+   "strength": "drives",
+   "source": "both",
+   "drives": [
+    "NM01"
+   ],
+   "influences": [
+    "TP12"
+   ]
+  },
+  {
+   "code": "06.7.2",
+   "activity": "Respond to domestic abuse disclosures",
+   "theme": "neighbourhood",
+   "strength": "drives",
+   "source": "both",
+   "drives": [
+    "NM01"
+   ],
+   "influences": [
+    "TP12"
+   ]
+  },
+  {
+   "code": "06.7.3",
+   "activity": "Arrange management transfers and sanctuary measures",
+   "theme": "neighbourhood",
+   "strength": "drives",
+   "source": "both",
+   "drives": [
+    "NM01"
+   ],
+   "influences": [
+    "TP12"
+   ]
+  },
+  {
+   "code": "06.7.4",
+   "activity": "Refer high-risk cases to MARAC",
+   "theme": "neighbourhood",
+   "strength": "drives",
+   "source": "both",
+   "drives": [
+    "NM01"
+   ],
+   "influences": [
+    "TP12"
+   ]
+  },
+  {
+   "code": "07.1.1",
+   "activity": "Post rent and service charge debits",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "07.1.2",
+   "activity": "Allocate payments to accounts",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "07.1.3",
+   "activity": "Process adjustments and refunds",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "07.1.4",
+   "activity": "Reconcile rent accounts",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "07.2.1",
+   "activity": "Set up direct debits",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "07.2.2",
+   "activity": "Manage payment cards and channels",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "07.2.3",
+   "activity": "Process failed payments",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "07.2.4",
+   "activity": "Monitor payment channel costs",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "07.3.1",
+   "activity": "Identify tenants at risk before arrears build",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "07.3.2",
+   "activity": "Contact new tenants at risk",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "07.3.3",
+   "activity": "Run predictive arrears analysis",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "07.3.4",
+   "activity": "Support residents moving onto Universal Credit",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "07.4.1",
+   "activity": "Contact tenants in arrears",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "07.4.2",
+   "activity": "Agree repayment arrangements",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "07.4.3",
+   "activity": "Monitor arrangements",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "07.4.4",
+   "activity": "Escalate arrears cases",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "07.4.5",
+   "activity": "Segment arrears caseloads and prioritise contact",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "07.5.1",
+   "activity": "Verify Universal Credit housing costs",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "07.5.2",
+   "activity": "Apply for managed payments to landlord",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "07.5.3",
+   "activity": "Reconcile Housing Benefit schedules",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "07.5.4",
+   "activity": "Process third-party deductions",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "07.5.5",
+   "activity": "Challenge Housing Benefit overpayments",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "07.6.1",
+   "activity": "Serve notices for arrears",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "07.6.2",
+   "activity": "Prepare possession claims",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "07.6.3",
+   "activity": "Attend court hearings",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "07.6.4",
+   "activity": "Enforce suspended possession orders",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "07.7.1",
+   "activity": "Pursue former tenant arrears",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "07.7.2",
+   "activity": "Raise and collect recharges",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "07.7.3",
+   "activity": "Write off irrecoverable debt",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "07.7.4",
+   "activity": "Instruct debt collection agencies",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "07.8.1",
+   "activity": "Calculate annual rent increase",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "07.8.2",
+   "activity": "Apply rent standard and caps",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "07.8.3",
+   "activity": "Issue rent increase notices",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "07.8.4",
+   "activity": "Set rents for new lettings",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "07.9.1",
+   "activity": "Calculate service charge estimates",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "07.9.2",
+   "activity": "Reconcile estimates with actuals",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "07.9.3",
+   "activity": "Issue service charge statements and credits",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "07.9.4",
+   "activity": "Identify service charges eligible for Housing Benefit",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "08.1.1",
+   "activity": "Carry out benefit checks",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "08.1.2",
+   "activity": "Support benefit applications",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "08.1.3",
+   "activity": "Provide budgeting advice",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "08.1.4",
+   "activity": "Refer to debt advice services",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "08.1.5",
+   "activity": "Administer hardship funds",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "08.1.6",
+   "activity": "Provide fuel vouchers",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "08.1.7",
+   "activity": "Advise on energy use",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "08.1.8",
+   "activity": "Run financial inclusion campaigns",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "08.1.9",
+   "activity": "Promote home contents insurance",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "08.2.1",
+   "activity": "Identify and raise safeguarding concerns",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "08.2.2",
+   "activity": "Make safeguarding referrals",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "08.2.3",
+   "activity": "Manage safeguarding cases",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "08.2.4",
+   "activity": "Train colleagues on safeguarding",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "08.3.1",
+   "activity": "Assess support needs",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "08.3.2",
+   "activity": "Maintain support plans",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "08.3.3",
+   "activity": "Coordinate with health and social care",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "08.3.4",
+   "activity": "Review vulnerability records",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "08.4.1",
+   "activity": "Deliver employment support",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "08.4.2",
+   "activity": "Run training and digital inclusion programmes",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "08.4.3",
+   "activity": "Manage resident apprenticeships",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "08.4.4",
+   "activity": "Track employment outcomes",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "08.5.1",
+   "activity": "Respond to mental health crises",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "08.5.2",
+   "activity": "Coordinate multi-agency support",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "08.5.3",
+   "activity": "Refer to specialist services",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "08.5.4",
+   "activity": "Hold multi-agency case conferences",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "08.6.1",
+   "activity": "Identify hoarding cases",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "08.6.2",
+   "activity": "Agree hoarding intervention plans",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "08.6.3",
+   "activity": "Coordinate clearance and support",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "08.7.1",
+   "activity": "Receive adaptation requests and OT assessments",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "08.7.2",
+   "activity": "Approve and order adaptations",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "08.7.3",
+   "activity": "Install minor adaptations",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "08.7.4",
+   "activity": "Manage Disabled Facilities Grant cases",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "08.7.5",
+   "activity": "Inspect completed adaptations",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "09.1.1",
+   "activity": "Carry out wellbeing checks",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "09.1.2",
+   "activity": "Manage scheme communal facilities",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "09.1.3",
+   "activity": "Run social activities",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "09.1.4",
+   "activity": "Carry out scheme health and safety checks",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "09.2.1",
+   "activity": "Manage referrals to supported schemes",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "09.2.2",
+   "activity": "Deliver key working and support plans",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "09.2.3",
+   "activity": "Plan move-on",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "09.2.4",
+   "activity": "Assess referral risk and suitability",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "09.3.1",
+   "activity": "Manage commissioned support contracts",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "09.3.2",
+   "activity": "Report outcomes to commissioners",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "09.3.3",
+   "activity": "Bid for support contracts",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "09.4.1",
+   "activity": "Monitor alarm calls",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "09.4.2",
+   "activity": "Install and maintain telecare equipment",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "09.4.3",
+   "activity": "Respond to alarm activations",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "09.4.4",
+   "activity": "Migrate alarm equipment to digital lines",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "09.5.1",
+   "activity": "Coordinate with care providers",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "09.5.2",
+   "activity": "Manage extra care allocations",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "09.5.3",
+   "activity": "Manage care and support charges",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "09.5.4",
+   "activity": "Review care quality with providers",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "09.6.1",
+   "activity": "Oversee managing agents",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "09.6.2",
+   "activity": "Audit managing agent compliance",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "09.6.3",
+   "activity": "Manage leases with support providers",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "09.7.1",
+   "activity": "Evidence enhanced Housing Benefit claims",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "09.7.2",
+   "activity": "Maintain exempt accommodation standards",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "09.7.3",
+   "activity": "Report to local authorities",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "09.7.4",
+   "activity": "Evidence the support provided",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "10.1.1",
+   "activity": "Market shared ownership homes",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "10.1.2",
+   "activity": "Assess purchaser eligibility",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "10.1.3",
+   "activity": "Progress sales",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "10.1.4",
+   "activity": "Complete sales",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "10.1.5",
+   "activity": "Respond to sales enquiries",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "10.2.1",
+   "activity": "Process staircasing applications",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "10.2.2",
+   "activity": "Arrange valuations",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "10.2.3",
+   "activity": "Complete staircasing transactions",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "10.2.4",
+   "activity": "Calculate staircasing premiums",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "10.3.1",
+   "activity": "Manage resales and nominations",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "10.3.2",
+   "activity": "Process lease extensions",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "10.3.3",
+   "activity": "Respond to enfranchisement claims",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "10.4.1",
+   "activity": "Respond to leasehold enquiries",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "10.4.2",
+   "activity": "Issue pre-sale information packs",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "10.4.3",
+   "activity": "Process leaseholder consents",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "10.4.4",
+   "activity": "Investigate lease breaches",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "10.5.1",
+   "activity": "Issue notices of intention",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "10.5.2",
+   "activity": "Consider leaseholder observations",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "10.5.3",
+   "activity": "Issue estimates and award notices",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "10.5.4",
+   "activity": "Consult on long-term agreements",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "10.6.1",
+   "activity": "Prepare leasehold service charge budgets",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "10.6.2",
+   "activity": "Issue service charge demands",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "10.6.3",
+   "activity": "Respond to service charge challenges",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "10.6.4",
+   "activity": "Collect ground rent",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "10.6.5",
+   "activity": "Pursue leasehold arrears",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "10.6.6",
+   "activity": "Pursue forfeiture",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "10.6.7",
+   "activity": "Prepare year-end service charge accounts",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "10.7.1",
+   "activity": "Recover remediation costs",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "10.7.2",
+   "activity": "Issue building safety information",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "10.7.3",
+   "activity": "Apply leaseholder protections",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "10.7.4",
+   "activity": "Respond to leaseholder building safety queries",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "10.8.1",
+   "activity": "Receive and acknowledge Right to Buy and Right to Acquire applications",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "10.8.2",
+   "activity": "Check eligibility and calculate discount",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "10.8.3",
+   "activity": "Arrange valuations for Right to Buy sales",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "10.8.4",
+   "activity": "Issue offer notices",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "10.8.5",
+   "activity": "Complete Right to Buy and Right to Acquire sales",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "10.8.6",
+   "activity": "Recover discount on early resale",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "10.9.1",
+   "activity": "Market homes for outright sale",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "10.9.2",
+   "activity": "Progress outright sales",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "10.9.3",
+   "activity": "Let Rent to Buy homes",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "10.9.4",
+   "activity": "Manage Rent to Buy purchase options",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "11.1.1",
+   "activity": "Take repair reports",
+   "theme": "repairs",
+   "strength": "drives",
+   "source": "both",
+   "drives": [
+    "TP02"
+   ],
+   "influences": [
+    "RP02"
+   ]
+  },
+  {
+   "code": "11.1.2",
+   "activity": "Diagnose repair and determine trade",
+   "theme": "repairs",
+   "strength": "drives",
+   "source": "both",
+   "drives": [
+    "TP02"
+   ],
+   "influences": [
+    "RP02"
+   ]
+  },
+  {
+   "code": "11.1.3",
+   "activity": "Assign priority and target time",
+   "theme": "repairs",
+   "strength": "drives",
+   "source": "both",
+   "drives": [
+    "TP02"
+   ],
+   "influences": [
+    "RP02"
+   ]
+  },
+  {
+   "code": "11.1.4",
+   "activity": "Confirm landlord or tenant responsibility",
+   "theme": "repairs",
+   "strength": "drives",
+   "source": "both",
+   "drives": [
+    "TP02"
+   ],
+   "influences": [
+    "RP02"
+   ]
+  },
+  {
+   "code": "11.1.5",
+   "activity": "Capture photos and video of reported repairs",
+   "theme": "repairs",
+   "strength": "drives",
+   "source": "both",
+   "drives": [
+    "TP02"
+   ],
+   "influences": [
+    "RP02"
+   ]
+  },
+  {
+   "code": "11.2.1",
+   "activity": "Book repair appointments",
+   "theme": "repairs",
+   "strength": "drives",
+   "source": "both",
+   "drives": [
+    "RP02",
+    "TP02",
+    "TP03"
+   ],
+   "influences": [
+    "TP07"
+   ]
+  },
+  {
+   "code": "11.2.2",
+   "activity": "Optimise operative schedules",
+   "theme": "repairs",
+   "strength": "drives",
+   "source": "both",
+   "drives": [
+    "RP02",
+    "TP02",
+    "TP03"
+   ],
+   "influences": [
+    "TP07"
+   ]
+  },
+  {
+   "code": "11.2.3",
+   "activity": "Send appointment reminders",
+   "theme": "repairs",
+   "strength": "drives",
+   "source": "both",
+   "drives": [
+    "RP02",
+    "TP02",
+    "TP03"
+   ],
+   "influences": [
+    "TP07"
+   ]
+  },
+  {
+   "code": "11.2.4",
+   "activity": "Rearrange missed appointments",
+   "theme": "repairs",
+   "strength": "drives",
+   "source": "both",
+   "drives": [
+    "RP02",
+    "TP02",
+    "TP03"
+   ],
+   "influences": [
+    "TP07"
+   ]
+  },
+  {
+   "code": "11.3.1",
+   "activity": "Attend and complete repairs",
+   "theme": "repairs",
+   "strength": "drives",
+   "source": "both",
+   "drives": [
+    "RP02",
+    "TP02",
+    "TP03"
+   ],
+   "influences": [
+    "TP04"
+   ]
+  },
+  {
+   "code": "11.3.2",
+   "activity": "Order materials and manage van stock",
+   "theme": "repairs",
+   "strength": "drives",
+   "source": "both",
+   "drives": [
+    "RP02",
+    "TP02",
+    "TP03"
+   ],
+   "influences": [
+    "TP04"
+   ]
+  },
+  {
+   "code": "11.3.3",
+   "activity": "Raise follow-on works",
+   "theme": "repairs",
+   "strength": "drives",
+   "source": "both",
+   "drives": [
+    "RP02",
+    "TP02",
+    "TP03"
+   ],
+   "influences": [
+    "TP04"
+   ]
+  },
+  {
+   "code": "11.3.4",
+   "activity": "Record job completion",
+   "theme": "repairs",
+   "strength": "drives",
+   "source": "both",
+   "drives": [
+    "RP02",
+    "TP02",
+    "TP03"
+   ],
+   "influences": [
+    "TP04"
+   ]
+  },
+  {
+   "code": "11.3.5",
+   "activity": "Monitor operative productivity",
+   "theme": "repairs",
+   "strength": "drives",
+   "source": "both",
+   "drives": [
+    "RP02",
+    "TP02",
+    "TP03"
+   ],
+   "influences": [
+    "TP04"
+   ]
+  },
+  {
+   "code": "11.4.1",
+   "activity": "Make safe emergency repairs",
+   "theme": "repairs",
+   "strength": "drives",
+   "source": "both",
+   "drives": [
+    "RP02",
+    "TP02"
+   ],
+   "influences": [
+    "TP03"
+   ]
+  },
+  {
+   "code": "11.4.2",
+   "activity": "Monitor emergency response times",
+   "theme": "repairs",
+   "strength": "drives",
+   "source": "both",
+   "drives": [
+    "RP02",
+    "TP02"
+   ],
+   "influences": [
+    "TP03"
+   ]
+  },
+  {
+   "code": "11.4.3",
+   "activity": "Manage major incidents such as floods and fires",
+   "theme": "repairs",
+   "strength": "drives",
+   "source": "both",
+   "drives": [
+    "RP02",
+    "TP02"
+   ],
+   "influences": [
+    "TP03"
+   ]
+  },
+  {
+   "code": "11.4.4",
+   "activity": "Arrange temporary accommodation during major incidents",
+   "theme": "repairs",
+   "strength": "drives",
+   "source": "both",
+   "drives": [
+    "RP02",
+    "TP02"
+   ],
+   "influences": [
+    "TP03"
+   ]
+  },
+  {
+   "code": "11.5.1",
+   "activity": "Triage damp and mould reports",
+   "theme": "several",
+   "strength": "drives",
+   "source": "perception",
+   "drives": [
+    "TP04",
+    "TP05"
+   ],
+   "influences": [
+    "TP02"
+   ]
+  },
+  {
+   "code": "11.5.2",
+   "activity": "Inspect and diagnose cause",
+   "theme": "several",
+   "strength": "drives",
+   "source": "perception",
+   "drives": [
+    "TP04",
+    "TP05"
+   ],
+   "influences": [
+    "TP02"
+   ]
+  },
+  {
+   "code": "11.5.3",
+   "activity": "Complete remedial works",
+   "theme": "several",
+   "strength": "drives",
+   "source": "perception",
+   "drives": [
+    "TP04",
+    "TP05"
+   ],
+   "influences": [
+    "TP02"
+   ]
+  },
+  {
+   "code": "11.5.4",
+   "activity": "Monitor against Awaab's Law timescales",
+   "theme": "several",
+   "strength": "drives",
+   "source": "perception",
+   "drives": [
+    "TP04",
+    "TP05"
+   ],
+   "influences": [
+    "TP02"
+   ]
+  },
+  {
+   "code": "11.5.5",
+   "activity": "Keep residents updated throughout damp cases",
+   "theme": "several",
+   "strength": "drives",
+   "source": "perception",
+   "drives": [
+    "TP04",
+    "TP05"
+   ],
+   "influences": [
+    "TP02"
+   ]
+  },
+  {
+   "code": "11.5.6",
+   "activity": "Refer homes for a retrofit assessment when damp has a fabric, heating or ventilation cause",
+   "theme": "several",
+   "strength": "drives",
+   "source": "perception",
+   "drives": [
+    "TP04",
+    "TP05"
+   ],
+   "influences": [
+    "TP02"
+   ]
+  },
+  {
+   "code": "11.6.1",
+   "activity": "Receive pre-action protocol letters",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "11.6.2",
+   "activity": "Inspect and schedule disrepair works",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "11.6.3",
+   "activity": "Manage claims to settlement",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "11.6.4",
+   "activity": "Analyse root causes of disrepair claims",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "11.7.1",
+   "activity": "Issue works orders to contractors",
+   "theme": "none",
+   "strength": "influences",
+   "source": "both",
+   "drives": [],
+   "influences": [
+    "RP02",
+    "TP02",
+    "TP03"
+   ]
+  },
+  {
+   "code": "11.7.2",
+   "activity": "Validate contractor invoices against schedule of rates",
+   "theme": "none",
+   "strength": "influences",
+   "source": "both",
+   "drives": [],
+   "influences": [
+    "RP02",
+    "TP02",
+    "TP03"
+   ]
+  },
+  {
+   "code": "11.7.3",
+   "activity": "Monitor contractor KPIs",
+   "theme": "none",
+   "strength": "influences",
+   "source": "both",
+   "drives": [],
+   "influences": [
+    "RP02",
+    "TP02",
+    "TP03"
+   ]
+  },
+  {
+   "code": "11.7.4",
+   "activity": "Approve subcontractors",
+   "theme": "none",
+   "strength": "influences",
+   "source": "both",
+   "drives": [],
+   "influences": [
+    "RP02",
+    "TP02",
+    "TP03"
+   ]
+  },
+  {
+   "code": "11.8.1",
+   "activity": "Carry out post-inspections",
+   "theme": "repairs",
+   "strength": "drives",
+   "source": "perception",
+   "drives": [
+    "TP02"
+   ],
+   "influences": []
+  },
+  {
+   "code": "11.8.2",
+   "activity": "Manage recalls and right-first-time",
+   "theme": "repairs",
+   "strength": "drives",
+   "source": "perception",
+   "drives": [
+    "TP02"
+   ],
+   "influences": []
+  },
+  {
+   "code": "11.8.3",
+   "activity": "Collect repairs satisfaction",
+   "theme": "repairs",
+   "strength": "drives",
+   "source": "perception",
+   "drives": [
+    "TP02"
+   ],
+   "influences": []
+  },
+  {
+   "code": "11.8.4",
+   "activity": "Analyse repeat repairs",
+   "theme": "repairs",
+   "strength": "drives",
+   "source": "perception",
+   "drives": [
+    "TP02"
+   ],
+   "influences": []
+  },
+  {
+   "code": "11.9.1",
+   "activity": "Identify rechargeable repairs",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "11.9.2",
+   "activity": "Calculate and raise recharges",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "11.9.3",
+   "activity": "Recover recharge debts",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "12.1.1",
+   "activity": "Schedule annual gas safety checks",
+   "theme": "safety",
+   "strength": "drives",
+   "source": "both",
+   "drives": [
+    "BS01",
+    "TP05"
+   ],
+   "influences": []
+  },
+  {
+   "code": "12.1.2",
+   "activity": "Manage access and no-access process",
+   "theme": "safety",
+   "strength": "drives",
+   "source": "both",
+   "drives": [
+    "BS01",
+    "TP05"
+   ],
+   "influences": []
+  },
+  {
+   "code": "12.1.3",
+   "activity": "Record gas safety certificates",
+   "theme": "safety",
+   "strength": "drives",
+   "source": "both",
+   "drives": [
+    "BS01",
+    "TP05"
+   ],
+   "influences": []
+  },
+  {
+   "code": "12.1.4",
+   "activity": "Manage gas servicing contractor",
+   "theme": "safety",
+   "strength": "drives",
+   "source": "both",
+   "drives": [
+    "BS01",
+    "TP05"
+   ],
+   "influences": []
+  },
+  {
+   "code": "12.1.5",
+   "activity": "Carry out gas cappings and uncappings",
+   "theme": "safety",
+   "strength": "drives",
+   "source": "both",
+   "drives": [
+    "BS01",
+    "TP05"
+   ],
+   "influences": []
+  },
+  {
+   "code": "12.2.1",
+   "activity": "Schedule electrical installation testing",
+   "theme": "safety",
+   "strength": "drives",
+   "source": "perception",
+   "drives": [
+    "TP05"
+   ],
+   "influences": []
+  },
+  {
+   "code": "12.2.2",
+   "activity": "Action electrical remedial works",
+   "theme": "safety",
+   "strength": "drives",
+   "source": "perception",
+   "drives": [
+    "TP05"
+   ],
+   "influences": []
+  },
+  {
+   "code": "12.2.3",
+   "activity": "Test communal electrics",
+   "theme": "safety",
+   "strength": "drives",
+   "source": "perception",
+   "drives": [
+    "TP05"
+   ],
+   "influences": []
+  },
+  {
+   "code": "12.2.4",
+   "activity": "Record electrical certificates",
+   "theme": "safety",
+   "strength": "drives",
+   "source": "perception",
+   "drives": [
+    "TP05"
+   ],
+   "influences": []
+  },
+  {
+   "code": "12.3.1",
+   "activity": "Commission fire risk assessments",
+   "theme": "safety",
+   "strength": "drives",
+   "source": "both",
+   "drives": [
+    "BS02",
+    "TP05"
+   ],
+   "influences": []
+  },
+  {
+   "code": "12.3.2",
+   "activity": "Action fire risk assessment recommendations",
+   "theme": "safety",
+   "strength": "drives",
+   "source": "both",
+   "drives": [
+    "BS02",
+    "TP05"
+   ],
+   "influences": []
+  },
+  {
+   "code": "12.3.3",
+   "activity": "Inspect fire doors",
+   "theme": "safety",
+   "strength": "drives",
+   "source": "both",
+   "drives": [
+    "BS02",
+    "TP05"
+   ],
+   "influences": []
+  },
+  {
+   "code": "12.3.4",
+   "activity": "Maintain fire alarms and emergency lighting",
+   "theme": "safety",
+   "strength": "drives",
+   "source": "both",
+   "drives": [
+    "BS02",
+    "TP05"
+   ],
+   "influences": []
+  },
+  {
+   "code": "12.3.5",
+   "activity": "Maintain fire-stopping and compartmentation",
+   "theme": "safety",
+   "strength": "drives",
+   "source": "both",
+   "drives": [
+    "BS02",
+    "TP05"
+   ],
+   "influences": []
+  },
+  {
+   "code": "12.4.1",
+   "activity": "Maintain asbestos register",
+   "theme": "safety",
+   "strength": "drives",
+   "source": "management",
+   "drives": [
+    "BS03"
+   ],
+   "influences": []
+  },
+  {
+   "code": "12.4.2",
+   "activity": "Commission asbestos surveys",
+   "theme": "safety",
+   "strength": "drives",
+   "source": "management",
+   "drives": [
+    "BS03"
+   ],
+   "influences": []
+  },
+  {
+   "code": "12.4.3",
+   "activity": "Manage asbestos removal",
+   "theme": "safety",
+   "strength": "drives",
+   "source": "management",
+   "drives": [
+    "BS03"
+   ],
+   "influences": []
+  },
+  {
+   "code": "12.4.4",
+   "activity": "Re-inspect asbestos-containing materials",
+   "theme": "safety",
+   "strength": "drives",
+   "source": "management",
+   "drives": [
+    "BS03"
+   ],
+   "influences": []
+  },
+  {
+   "code": "12.5.1",
+   "activity": "Commission legionella risk assessments",
+   "theme": "safety",
+   "strength": "drives",
+   "source": "management",
+   "drives": [
+    "BS04"
+   ],
+   "influences": []
+  },
+  {
+   "code": "12.5.2",
+   "activity": "Carry out water temperature monitoring",
+   "theme": "safety",
+   "strength": "drives",
+   "source": "management",
+   "drives": [
+    "BS04"
+   ],
+   "influences": []
+  },
+  {
+   "code": "12.5.3",
+   "activity": "Manage water hygiene remedial actions",
+   "theme": "safety",
+   "strength": "drives",
+   "source": "management",
+   "drives": [
+    "BS04"
+   ],
+   "influences": []
+  },
+  {
+   "code": "12.5.4",
+   "activity": "Inspect and clean water tanks",
+   "theme": "safety",
+   "strength": "drives",
+   "source": "management",
+   "drives": [
+    "BS04"
+   ],
+   "influences": []
+  },
+  {
+   "code": "12.6.1",
+   "activity": "Schedule LOLER inspections",
+   "theme": "safety",
+   "strength": "drives",
+   "source": "management",
+   "drives": [
+    "BS05"
+   ],
+   "influences": []
+  },
+  {
+   "code": "12.6.2",
+   "activity": "Manage lift servicing and breakdowns",
+   "theme": "safety",
+   "strength": "drives",
+   "source": "management",
+   "drives": [
+    "BS05"
+   ],
+   "influences": []
+  },
+  {
+   "code": "12.6.3",
+   "activity": "Action lift inspection findings",
+   "theme": "safety",
+   "strength": "drives",
+   "source": "management",
+   "drives": [
+    "BS05"
+   ],
+   "influences": []
+  },
+  {
+   "code": "12.6.4",
+   "activity": "Service stairlifts and hoists",
+   "theme": "safety",
+   "strength": "drives",
+   "source": "management",
+   "drives": [
+    "BS05"
+   ],
+   "influences": []
+  },
+  {
+   "code": "12.7.1",
+   "activity": "Register higher-risk buildings",
+   "theme": "none",
+   "strength": "influences",
+   "source": "perception",
+   "drives": [],
+   "influences": [
+    "TP05"
+   ]
+  },
+  {
+   "code": "12.7.2",
+   "activity": "Maintain safety case reports",
+   "theme": "none",
+   "strength": "influences",
+   "source": "perception",
+   "drives": [],
+   "influences": [
+    "TP05"
+   ]
+  },
+  {
+   "code": "12.7.3",
+   "activity": "Maintain golden thread information",
+   "theme": "none",
+   "strength": "influences",
+   "source": "perception",
+   "drives": [],
+   "influences": [
+    "TP05"
+   ]
+  },
+  {
+   "code": "12.7.4",
+   "activity": "Run resident engagement for higher-risk buildings",
+   "theme": "none",
+   "strength": "influences",
+   "source": "perception",
+   "drives": [],
+   "influences": [
+    "TP05"
+   ]
+  },
+  {
+   "code": "12.7.5",
+   "activity": "Submit mandatory occurrence reports",
+   "theme": "none",
+   "strength": "influences",
+   "source": "perception",
+   "drives": [],
+   "influences": [
+    "TP05"
+   ]
+  },
+  {
+   "code": "12.8.1",
+   "activity": "Install and test smoke and carbon monoxide alarms",
+   "theme": "safety",
+   "strength": "drives",
+   "source": "perception",
+   "drives": [
+    "TP05"
+   ],
+   "influences": []
+  },
+  {
+   "code": "12.8.2",
+   "activity": "Record alarm compliance",
+   "theme": "safety",
+   "strength": "drives",
+   "source": "perception",
+   "drives": [
+    "TP05"
+   ],
+   "influences": []
+  },
+  {
+   "code": "12.8.3",
+   "activity": "Fit alarms in empty homes before letting",
+   "theme": "safety",
+   "strength": "drives",
+   "source": "perception",
+   "drives": [
+    "TP05"
+   ],
+   "influences": []
+  },
+  {
+   "code": "12.9.1",
+   "activity": "Carry out HHSRS assessments",
+   "theme": "safety",
+   "strength": "drives",
+   "source": "perception",
+   "drives": [
+    "TP05"
+   ],
+   "influences": []
+  },
+  {
+   "code": "12.9.2",
+   "activity": "Remedy category 1 hazards",
+   "theme": "safety",
+   "strength": "drives",
+   "source": "perception",
+   "drives": [
+    "TP05"
+   ],
+   "influences": []
+  },
+  {
+   "code": "12.9.3",
+   "activity": "Train colleagues on hazard identification",
+   "theme": "safety",
+   "strength": "drives",
+   "source": "perception",
+   "drives": [
+    "TP05"
+   ],
+   "influences": []
+  },
+  {
+   "code": "12.10.1",
+   "activity": "Maintain compliance data and certificates",
+   "theme": "none",
+   "strength": "influences",
+   "source": "both",
+   "drives": [],
+   "influences": [
+    "BS01",
+    "BS02",
+    "BS03",
+    "BS04",
+    "BS05",
+    "TP05"
+   ]
+  },
+  {
+   "code": "12.10.2",
+   "activity": "Report compliance to board",
+   "theme": "none",
+   "strength": "influences",
+   "source": "both",
+   "drives": [],
+   "influences": [
+    "BS01",
+    "BS02",
+    "BS03",
+    "BS04",
+    "BS05",
+    "TP05"
+   ]
+  },
+  {
+   "code": "12.10.3",
+   "activity": "Audit compliance contractors",
+   "theme": "none",
+   "strength": "influences",
+   "source": "both",
+   "drives": [],
+   "influences": [
+    "BS01",
+    "BS02",
+    "BS03",
+    "BS04",
+    "BS05",
+    "TP05"
+   ]
+  },
+  {
+   "code": "12.10.4",
+   "activity": "Investigate compliance failures",
+   "theme": "none",
+   "strength": "influences",
+   "source": "both",
+   "drives": [],
+   "influences": [
+    "BS01",
+    "BS02",
+    "BS03",
+    "BS04",
+    "BS05",
+    "TP05"
+   ]
+  },
+  {
+   "code": "13.1.1",
+   "activity": "Plan stock condition surveys",
+   "theme": "repairs",
+   "strength": "drives",
+   "source": "both",
+   "drives": [
+    "RP01"
+   ],
+   "influences": [
+    "TP04"
+   ]
+  },
+  {
+   "code": "13.1.2",
+   "activity": "Carry out stock condition surveys",
+   "theme": "repairs",
+   "strength": "drives",
+   "source": "both",
+   "drives": [
+    "RP01"
+   ],
+   "influences": [
+    "TP04"
+   ]
+  },
+  {
+   "code": "13.1.3",
+   "activity": "Validate and load survey data",
+   "theme": "repairs",
+   "strength": "drives",
+   "source": "both",
+   "drives": [
+    "RP01"
+   ],
+   "influences": [
+    "TP04"
+   ]
+  },
+  {
+   "code": "13.1.4",
+   "activity": "Commission specialist structural surveys",
+   "theme": "repairs",
+   "strength": "drives",
+   "source": "both",
+   "drives": [
+    "RP01"
+   ],
+   "influences": [
+    "TP04"
+   ]
+  },
+  {
+   "code": "13.2.1",
+   "activity": "Maintain asset register and attributes",
+   "theme": "none",
+   "strength": "influences",
+   "source": "management",
+   "drives": [],
+   "influences": [
+    "BS01",
+    "BS02",
+    "BS03",
+    "BS04",
+    "BS05",
+    "RP01"
+   ]
+  },
+  {
+   "code": "13.2.2",
+   "activity": "Maintain component lifecycle data",
+   "theme": "none",
+   "strength": "influences",
+   "source": "management",
+   "drives": [],
+   "influences": [
+    "BS01",
+    "BS02",
+    "BS03",
+    "BS04",
+    "BS05",
+    "RP01"
+   ]
+  },
+  {
+   "code": "13.2.3",
+   "activity": "Maintain property hierarchy",
+   "theme": "none",
+   "strength": "influences",
+   "source": "management",
+   "drives": [],
+   "influences": [
+    "BS01",
+    "BS02",
+    "BS03",
+    "BS04",
+    "BS05",
+    "RP01"
+   ]
+  },
+  {
+   "code": "13.2.4",
+   "activity": "Monitor property data quality",
+   "theme": "none",
+   "strength": "influences",
+   "source": "management",
+   "drives": [],
+   "influences": [
+    "BS01",
+    "BS02",
+    "BS03",
+    "BS04",
+    "BS05",
+    "RP01"
+   ]
+  },
+  {
+   "code": "13.3.1",
+   "activity": "Develop 30-year investment plan",
+   "theme": "repairs",
+   "strength": "drives",
+   "source": "both",
+   "drives": [
+    "RP01"
+   ],
+   "influences": [
+    "TP04"
+   ]
+  },
+  {
+   "code": "13.3.2",
+   "activity": "Prioritise investment programmes",
+   "theme": "repairs",
+   "strength": "drives",
+   "source": "both",
+   "drives": [
+    "RP01"
+   ],
+   "influences": [
+    "TP04"
+   ]
+  },
+  {
+   "code": "13.3.3",
+   "activity": "Model investment scenarios",
+   "theme": "repairs",
+   "strength": "drives",
+   "source": "both",
+   "drives": [
+    "RP01"
+   ],
+   "influences": [
+    "TP04"
+   ]
+  },
+  {
+   "code": "13.3.4",
+   "activity": "Align investment plan with financial plan",
+   "theme": "repairs",
+   "strength": "drives",
+   "source": "both",
+   "drives": [
+    "RP01"
+   ],
+   "influences": [
+    "TP04"
+   ]
+  },
+  {
+   "code": "13.4.1",
+   "activity": "Programme planned component replacements",
+   "theme": "repairs",
+   "strength": "drives",
+   "source": "both",
+   "drives": [
+    "RP01",
+    "TP04"
+   ],
+   "influences": [
+    "TP07"
+   ]
+  },
+  {
+   "code": "13.4.2",
+   "activity": "Consult residents on planned works",
+   "theme": "repairs",
+   "strength": "drives",
+   "source": "both",
+   "drives": [
+    "RP01",
+    "TP04"
+   ],
+   "influences": [
+    "TP07"
+   ]
+  },
+  {
+   "code": "13.4.3",
+   "activity": "Manage planned works contractors",
+   "theme": "repairs",
+   "strength": "drives",
+   "source": "both",
+   "drives": [
+    "RP01",
+    "TP04"
+   ],
+   "influences": [
+    "TP07"
+   ]
+  },
+  {
+   "code": "13.4.4",
+   "activity": "Hand over completed planned works",
+   "theme": "repairs",
+   "strength": "drives",
+   "source": "both",
+   "drives": [
+    "RP01",
+    "TP04"
+   ],
+   "influences": [
+    "TP07"
+   ]
+  },
+  {
+   "code": "13.4.5",
+   "activity": "Carry out pre-works surveys",
+   "theme": "repairs",
+   "strength": "drives",
+   "source": "both",
+   "drives": [
+    "RP01",
+    "TP04"
+   ],
+   "influences": [
+    "TP07"
+   ]
+  },
+  {
+   "code": "13.5.1",
+   "activity": "Schedule cyclical decorations",
+   "theme": "repairs",
+   "strength": "drives",
+   "source": "perception",
+   "drives": [
+    "TP04"
+   ],
+   "influences": []
+  },
+  {
+   "code": "13.5.2",
+   "activity": "Schedule gutter clearance and roof inspections",
+   "theme": "repairs",
+   "strength": "drives",
+   "source": "perception",
+   "drives": [
+    "TP04"
+   ],
+   "influences": []
+  },
+  {
+   "code": "13.6.1",
+   "activity": "Assess energy performance",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "13.6.2",
+   "activity": "Plan retrofit programmes",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "13.6.3",
+   "activity": "Bid for decarbonisation funding",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "13.6.4",
+   "activity": "Monitor post-retrofit performance",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "13.6.5",
+   "activity": "Engage residents on retrofit",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "13.6.6",
+   "activity": "Commission retrofit assessment, coordination and design (PAS 2035)",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "13.6.7",
+   "activity": "Manage retrofit installers and their compliance evidence (PAS 2030)",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "13.6.8",
+   "activity": "Deliver and report on grant-funded retrofit",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "13.6.9",
+   "activity": "Monitor homes with sensors for temperature, humidity and air quality",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "13.7.1",
+   "activity": "Evaluate asset performance",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "13.7.2",
+   "activity": "Identify homes for disposal or regeneration",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "13.7.3",
+   "activity": "Maintain asset management strategy",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "13.7.4",
+   "activity": "Carry out option appraisals for poor-performing homes",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "13.8.1",
+   "activity": "Develop regeneration masterplans",
+   "theme": "none",
+   "strength": "influences",
+   "source": "perception",
+   "drives": [],
+   "influences": [
+    "TP11"
+   ]
+  },
+  {
+   "code": "13.8.2",
+   "activity": "Consult residents on regeneration",
+   "theme": "none",
+   "strength": "influences",
+   "source": "perception",
+   "drives": [],
+   "influences": [
+    "TP11"
+   ]
+  },
+  {
+   "code": "13.8.3",
+   "activity": "Manage decanting and rehousing",
+   "theme": "none",
+   "strength": "influences",
+   "source": "perception",
+   "drives": [],
+   "influences": [
+    "TP11"
+   ]
+  },
+  {
+   "code": "13.8.4",
+   "activity": "Manage leaseholder buybacks",
+   "theme": "none",
+   "strength": "influences",
+   "source": "perception",
+   "drives": [],
+   "influences": [
+    "TP11"
+   ]
+  },
+  {
+   "code": "13.9.1",
+   "activity": "Appraise stock acquisitions",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "13.9.2",
+   "activity": "Manage property disposals",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "13.9.3",
+   "activity": "Manage stock transfers",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "13.10.1",
+   "activity": "Let commercial units",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "13.10.2",
+   "activity": "Manage commercial leases",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "13.10.3",
+   "activity": "Collect commercial rent and charges",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "13.10.4",
+   "activity": "Arrange repairs to commercial property",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "14.1.1",
+   "activity": "Receive and log complaints",
+   "theme": "complaints",
+   "strength": "drives",
+   "source": "both",
+   "drives": [
+    "CH01",
+    "CH02",
+    "TP09"
+   ],
+   "influences": [
+    "TP08"
+   ]
+  },
+  {
+   "code": "14.1.2",
+   "activity": "Acknowledge and assess complaints",
+   "theme": "complaints",
+   "strength": "drives",
+   "source": "both",
+   "drives": [
+    "CH01",
+    "CH02",
+    "TP09"
+   ],
+   "influences": [
+    "TP08"
+   ]
+  },
+  {
+   "code": "14.1.3",
+   "activity": "Investigate stage 1 complaints",
+   "theme": "complaints",
+   "strength": "drives",
+   "source": "both",
+   "drives": [
+    "CH01",
+    "CH02",
+    "TP09"
+   ],
+   "influences": [
+    "TP08"
+   ]
+  },
+  {
+   "code": "14.1.4",
+   "activity": "Issue stage 1 responses",
+   "theme": "complaints",
+   "strength": "drives",
+   "source": "both",
+   "drives": [
+    "CH01",
+    "CH02",
+    "TP09"
+   ],
+   "influences": [
+    "TP08"
+   ]
+  },
+  {
+   "code": "14.1.5",
+   "activity": "Agree complaint extensions with residents",
+   "theme": "complaints",
+   "strength": "drives",
+   "source": "both",
+   "drives": [
+    "CH01",
+    "CH02",
+    "TP09"
+   ],
+   "influences": [
+    "TP08"
+   ]
+  },
+  {
+   "code": "14.2.1",
+   "activity": "Review escalation requests",
+   "theme": "complaints",
+   "strength": "drives",
+   "source": "both",
+   "drives": [
+    "CH01",
+    "CH02",
+    "TP09"
+   ],
+   "influences": []
+  },
+  {
+   "code": "14.2.2",
+   "activity": "Investigate stage 2 complaints",
+   "theme": "complaints",
+   "strength": "drives",
+   "source": "both",
+   "drives": [
+    "CH01",
+    "CH02",
+    "TP09"
+   ],
+   "influences": []
+  },
+  {
+   "code": "14.2.3",
+   "activity": "Issue final responses",
+   "theme": "complaints",
+   "strength": "drives",
+   "source": "both",
+   "drives": [
+    "CH01",
+    "CH02",
+    "TP09"
+   ],
+   "influences": []
+  },
+  {
+   "code": "14.3.1",
+   "activity": "Respond to Ombudsman information requests",
+   "theme": "none",
+   "strength": "influences",
+   "source": "perception",
+   "drives": [],
+   "influences": [
+    "TP09"
+   ]
+  },
+  {
+   "code": "14.3.2",
+   "activity": "Implement Ombudsman determinations",
+   "theme": "none",
+   "strength": "influences",
+   "source": "perception",
+   "drives": [],
+   "influences": [
+    "TP09"
+   ]
+  },
+  {
+   "code": "14.3.3",
+   "activity": "Publish self-assessment against the Complaint Handling Code",
+   "theme": "none",
+   "strength": "influences",
+   "source": "perception",
+   "drives": [],
+   "influences": [
+    "TP09"
+   ]
+  },
+  {
+   "code": "14.4.1",
+   "activity": "Calculate compensation",
+   "theme": "complaints",
+   "strength": "drives",
+   "source": "perception",
+   "drives": [
+    "TP09"
+   ],
+   "influences": []
+  },
+  {
+   "code": "14.4.2",
+   "activity": "Approve and pay remedies",
+   "theme": "complaints",
+   "strength": "drives",
+   "source": "perception",
+   "drives": [
+    "TP09"
+   ],
+   "influences": []
+  },
+  {
+   "code": "14.4.3",
+   "activity": "Track remedy actions",
+   "theme": "complaints",
+   "strength": "drives",
+   "source": "perception",
+   "drives": [
+    "TP09"
+   ],
+   "influences": []
+  },
+  {
+   "code": "14.4.4",
+   "activity": "Record goodwill payments",
+   "theme": "complaints",
+   "strength": "drives",
+   "source": "perception",
+   "drives": [
+    "TP09"
+   ],
+   "influences": []
+  },
+  {
+   "code": "14.5.1",
+   "activity": "Analyse complaint themes",
+   "theme": "engagement",
+   "strength": "drives",
+   "source": "both",
+   "drives": [
+    "TP06"
+   ],
+   "influences": [
+    "CH01",
+    "TP09"
+   ]
+  },
+  {
+   "code": "14.5.2",
+   "activity": "Implement service improvements",
+   "theme": "engagement",
+   "strength": "drives",
+   "source": "both",
+   "drives": [
+    "TP06"
+   ],
+   "influences": [
+    "CH01",
+    "TP09"
+   ]
+  },
+  {
+   "code": "14.5.3",
+   "activity": "Report learning to board",
+   "theme": "engagement",
+   "strength": "drives",
+   "source": "both",
+   "drives": [
+    "TP06"
+   ],
+   "influences": [
+    "CH01",
+    "TP09"
+   ]
+  },
+  {
+   "code": "14.5.4",
+   "activity": "Track improvement actions to completion",
+   "theme": "engagement",
+   "strength": "drives",
+   "source": "both",
+   "drives": [
+    "TP06"
+   ],
+   "influences": [
+    "CH01",
+    "TP09"
+   ]
+  },
+  {
+   "code": "14.6.1",
+   "activity": "Recruit involved residents",
+   "theme": "engagement",
+   "strength": "drives",
+   "source": "perception",
+   "drives": [
+    "TP06"
+   ],
+   "influences": []
+  },
+  {
+   "code": "14.6.2",
+   "activity": "Support resident panels and scrutiny groups",
+   "theme": "engagement",
+   "strength": "drives",
+   "source": "perception",
+   "drives": [
+    "TP06"
+   ],
+   "influences": []
+  },
+  {
+   "code": "14.6.3",
+   "activity": "Run resident consultations",
+   "theme": "engagement",
+   "strength": "drives",
+   "source": "perception",
+   "drives": [
+    "TP06"
+   ],
+   "influences": []
+  },
+  {
+   "code": "14.6.4",
+   "activity": "Respond to scrutiny recommendations",
+   "theme": "engagement",
+   "strength": "drives",
+   "source": "perception",
+   "drives": [
+    "TP06"
+   ],
+   "influences": []
+  },
+  {
+   "code": "14.6.5",
+   "activity": "Report the impact of resident involvement",
+   "theme": "engagement",
+   "strength": "drives",
+   "source": "perception",
+   "drives": [
+    "TP06"
+   ],
+   "influences": []
+  },
+  {
+   "code": "14.7.1",
+   "activity": "Run TSM perception survey",
+   "theme": "none",
+   "strength": "influences",
+   "source": "perception",
+   "drives": [],
+   "influences": [
+    "TP06"
+   ]
+  },
+  {
+   "code": "14.7.2",
+   "activity": "Calculate TSM results",
+   "theme": "none",
+   "strength": "influences",
+   "source": "perception",
+   "drives": [],
+   "influences": [
+    "TP06"
+   ]
+  },
+  {
+   "code": "14.7.3",
+   "activity": "Publish TSM results",
+   "theme": "none",
+   "strength": "influences",
+   "source": "perception",
+   "drives": [],
+   "influences": [
+    "TP06"
+   ]
+  },
+  {
+   "code": "14.7.4",
+   "activity": "Analyse drivers of satisfaction",
+   "theme": "none",
+   "strength": "influences",
+   "source": "perception",
+   "drives": [],
+   "influences": [
+    "TP06"
+   ]
+  },
+  {
+   "code": "14.8.1",
+   "activity": "Log MP and councillor enquiries",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "14.8.2",
+   "activity": "Respond to member enquiries",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "14.9.1",
+   "activity": "Maintain and publish the information publication scheme",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "14.9.2",
+   "activity": "Receive, log and acknowledge tenant information requests",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "14.9.3",
+   "activity": "Locate and collate requested information",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "14.9.4",
+   "activity": "Assess requests against refusal grounds",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "14.9.5",
+   "activity": "Redact and issue responses within 30 days",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "14.9.6",
+   "activity": "Review challenges to information decisions",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "14.9.7",
+   "activity": "Report information request volumes and timeliness",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "15.1.1",
+   "activity": "Identify development sites",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "15.1.2",
+   "activity": "Carry out site due diligence",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "15.1.3",
+   "activity": "Negotiate land acquisitions",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "15.2.1",
+   "activity": "Build financial appraisals",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "15.2.2",
+   "activity": "Seek investment committee approval",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "15.2.3",
+   "activity": "Manage scheme budgets",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "15.3.1",
+   "activity": "Appoint design teams",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "15.3.2",
+   "activity": "Submit planning applications",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "15.3.3",
+   "activity": "Develop employer's requirements",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "15.4.1",
+   "activity": "Bid for grant funding",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "15.4.2",
+   "activity": "Manage grant claims and milestones",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "15.4.3",
+   "activity": "Prepare for grant compliance audits",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "15.5.1",
+   "activity": "Procure build contractors",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "15.5.2",
+   "activity": "Manage construction contracts",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "15.5.3",
+   "activity": "Monitor build quality through clerk of works",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "15.6.1",
+   "activity": "Negotiate Section 106 package deals",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "15.6.2",
+   "activity": "Manage joint ventures",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "15.7.1",
+   "activity": "Manage practical completion and handover",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "15.7.2",
+   "activity": "Manage defects liability period",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "15.7.3",
+   "activity": "Manage new home warranty claims",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "15.7.4",
+   "activity": "Prepare new homes for first let",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "15.8.1",
+   "activity": "Report development pipeline",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "15.8.2",
+   "activity": "Carry out post-occupancy evaluation",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "16.1.1",
+   "activity": "Plan board and committee cycles",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "16.1.2",
+   "activity": "Prepare and circulate board papers",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "16.1.3",
+   "activity": "Minute meetings and track actions",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "16.1.4",
+   "activity": "Recruit and appraise board members",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "16.2.1",
+   "activity": "Self-assess against regulatory standards",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "16.2.2",
+   "activity": "Prepare for regulatory inspection",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "16.2.3",
+   "activity": "Submit regulatory returns",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "16.2.4",
+   "activity": "Maintain regulatory compliance register",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "16.3.1",
+   "activity": "Maintain strategic and operational risk registers",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "16.3.2",
+   "activity": "Run risk workshops",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "16.3.3",
+   "activity": "Report risk to audit committee",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "16.4.1",
+   "activity": "Agree internal audit plan",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "16.4.2",
+   "activity": "Coordinate audits",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "16.4.3",
+   "activity": "Track audit actions",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "16.5.1",
+   "activity": "Map assurance across the three lines",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "16.5.2",
+   "activity": "Report assurance to board",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "16.6.1",
+   "activity": "Assess against the code of governance",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "16.6.2",
+   "activity": "Maintain standing orders and delegations",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "16.6.3",
+   "activity": "Manage declarations of interest",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "16.7.1",
+   "activity": "Maintain statutory registers",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "16.7.2",
+   "activity": "File statutory returns",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "16.7.3",
+   "activity": "Manage group structure and subsidiaries",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "16.8.1",
+   "activity": "Investigate whistleblowing concerns",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "16.8.2",
+   "activity": "Maintain fraud register",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "16.8.3",
+   "activity": "Report fraud to the regulator",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "17.1.1",
+   "activity": "Develop corporate strategy",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "17.1.2",
+   "activity": "Prepare annual business plan",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "17.1.3",
+   "activity": "Develop directorate service plans",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "17.2.1",
+   "activity": "Define KPIs",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "17.2.2",
+   "activity": "Produce performance reports",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "17.2.3",
+   "activity": "Run performance reviews",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "17.2.4",
+   "activity": "Benchmark against peers",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "17.3.1",
+   "activity": "Maintain reporting dashboards",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "17.3.2",
+   "activity": "Analyse customer and stock data",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "17.3.3",
+   "activity": "Produce insight reports",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "17.4.1",
+   "activity": "Produce VfM metrics",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "17.4.2",
+   "activity": "Prepare VfM statement",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "17.4.3",
+   "activity": "Identify efficiency opportunities",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "17.5.1",
+   "activity": "Manage transformation portfolio",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "17.5.2",
+   "activity": "Run business case process",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "17.5.3",
+   "activity": "Track benefits realisation",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "17.6.1",
+   "activity": "Produce resident newsletters and communications",
+   "theme": "engagement",
+   "strength": "drives",
+   "source": "perception",
+   "drives": [
+    "TP07"
+   ],
+   "influences": []
+  },
+  {
+   "code": "17.6.2",
+   "activity": "Manage website content",
+   "theme": "engagement",
+   "strength": "drives",
+   "source": "perception",
+   "drives": [
+    "TP07"
+   ],
+   "influences": []
+  },
+  {
+   "code": "17.6.3",
+   "activity": "Manage social media",
+   "theme": "engagement",
+   "strength": "drives",
+   "source": "perception",
+   "drives": [
+    "TP07"
+   ],
+   "influences": []
+  },
+  {
+   "code": "17.6.4",
+   "activity": "Run internal communications",
+   "theme": "engagement",
+   "strength": "drives",
+   "source": "perception",
+   "drives": [
+    "TP07"
+   ],
+   "influences": []
+  },
+  {
+   "code": "17.6.5",
+   "activity": "Plan communications for service changes and rent increases",
+   "theme": "engagement",
+   "strength": "drives",
+   "source": "perception",
+   "drives": [
+    "TP07"
+   ],
+   "influences": []
+  },
+  {
+   "code": "17.6.6",
+   "activity": "Write and review resident letters, notices and templates",
+   "theme": "engagement",
+   "strength": "drives",
+   "source": "perception",
+   "drives": [
+    "TP07"
+   ],
+   "influences": []
+  },
+  {
+   "code": "17.6.7",
+   "activity": "Run resident awareness campaigns",
+   "theme": "engagement",
+   "strength": "drives",
+   "source": "perception",
+   "drives": [
+    "TP07"
+   ],
+   "influences": []
+  },
+  {
+   "code": "17.6.8",
+   "activity": "Communicate with residents during major incidents",
+   "theme": "engagement",
+   "strength": "drives",
+   "source": "perception",
+   "drives": [
+    "TP07"
+   ],
+   "influences": []
+  },
+  {
+   "code": "17.6.9",
+   "activity": "Measure whether communications reached and were understood",
+   "theme": "engagement",
+   "strength": "drives",
+   "source": "perception",
+   "drives": [
+    "TP07"
+   ],
+   "influences": []
+  },
+  {
+   "code": "17.6.10",
+   "activity": "Manage brand and visual identity",
+   "theme": "engagement",
+   "strength": "drives",
+   "source": "perception",
+   "drives": [
+    "TP07"
+   ],
+   "influences": []
+  },
+  {
+   "code": "17.7.1",
+   "activity": "Respond to media enquiries",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "17.7.2",
+   "activity": "Manage reputational incidents",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "17.7.3",
+   "activity": "Engage stakeholders and politicians",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "18.1.1",
+   "activity": "Maintain long-term financial plan",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "18.1.2",
+   "activity": "Run stress testing and mitigation plans",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "18.1.3",
+   "activity": "Prepare annual budget",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "18.1.4",
+   "activity": "Monitor golden rules and covenants",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "18.2.1",
+   "activity": "Produce monthly management accounts",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "18.2.2",
+   "activity": "Run budget monitoring with managers",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "18.2.3",
+   "activity": "Forecast outturn",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "18.3.1",
+   "activity": "Close month-end ledgers",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "18.3.2",
+   "activity": "Prepare statutory accounts",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "18.3.3",
+   "activity": "Coordinate external audit",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "18.3.4",
+   "activity": "Prepare SORP disclosures",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "18.4.1",
+   "activity": "Process supplier invoices",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "18.4.2",
+   "activity": "Match invoices to purchase orders",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "18.4.3",
+   "activity": "Run supplier payment runs",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "18.4.4",
+   "activity": "Maintain supplier records",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "18.5.1",
+   "activity": "Raise sundry invoices",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "18.5.2",
+   "activity": "Chase sundry debtors",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "18.5.3",
+   "activity": "Reconcile receivables",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "18.6.1",
+   "activity": "Manage cash flow forecasts",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "18.6.2",
+   "activity": "Monitor loan covenants",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "18.6.3",
+   "activity": "Arrange funding and refinancing",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "18.6.4",
+   "activity": "Manage property security and charging",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "18.7.1",
+   "activity": "Prepare VAT returns",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "18.7.2",
+   "activity": "Manage corporation tax",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "18.7.3",
+   "activity": "Calculate partial exemption",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "18.8.1",
+   "activity": "Process monthly payroll",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "18.8.2",
+   "activity": "Manage pension contributions",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "18.8.3",
+   "activity": "Process expenses",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "18.9.1",
+   "activity": "Maintain fixed asset register",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "18.9.2",
+   "activity": "Apply componentisation",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "18.9.3",
+   "activity": "Calculate depreciation and impairment",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "19.1.1",
+   "activity": "Approve and raise vacancies",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "19.1.2",
+   "activity": "Advertise roles",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "19.1.3",
+   "activity": "Shortlist and interview",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "19.1.4",
+   "activity": "Issue offers and pre-employment checks",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "19.2.1",
+   "activity": "Prepare starter contracts",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "19.2.2",
+   "activity": "Run inductions",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "19.2.3",
+   "activity": "Complete probation reviews",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "19.3.1",
+   "activity": "Identify training needs",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "19.3.2",
+   "activity": "Deliver mandatory training",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "19.3.3",
+   "activity": "Support professional qualifications",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "19.3.4",
+   "activity": "Track training compliance",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "19.4.1",
+   "activity": "Run appraisals",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "19.4.2",
+   "activity": "Manage pay and grading",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "19.4.3",
+   "activity": "Benchmark reward",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "19.5.1",
+   "activity": "Manage absence",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "19.5.2",
+   "activity": "Handle grievances",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "19.5.3",
+   "activity": "Handle disciplinaries",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "19.5.4",
+   "activity": "Consult unions and staff forums",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "19.6.1",
+   "activity": "Maintain establishment and structure",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "19.6.2",
+   "activity": "Plan workforce needs",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "19.6.3",
+   "activity": "Manage restructures and TUPE",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "19.7.1",
+   "activity": "Run wellbeing programmes",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "19.7.2",
+   "activity": "Monitor equality, diversity and inclusion data",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "19.7.3",
+   "activity": "Run colleague engagement surveys",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "19.8.1",
+   "activity": "Maintain HR records",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "19.8.2",
+   "activity": "Process contract changes",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "19.8.3",
+   "activity": "Process leavers and exit interviews",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "20.1.1",
+   "activity": "Log and resolve IT tickets",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "20.1.2",
+   "activity": "Manage user accounts and access",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "20.1.3",
+   "activity": "Manage devices and equipment",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "20.2.1",
+   "activity": "Manage networks and hosting",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "20.2.2",
+   "activity": "Manage backups and disaster recovery",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "20.2.3",
+   "activity": "Monitor system availability",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "20.3.1",
+   "activity": "Monitor security threats",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "20.3.2",
+   "activity": "Run security awareness training",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "20.3.3",
+   "activity": "Manage patching and vulnerabilities",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "20.3.4",
+   "activity": "Respond to cyber incidents",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "20.4.1",
+   "activity": "Administer the housing management system",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "20.4.2",
+   "activity": "Manage system configuration and upgrades",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "20.4.3",
+   "activity": "Manage application suppliers",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "20.5.1",
+   "activity": "Maintain data standards",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "20.5.2",
+   "activity": "Cleanse and validate data",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "20.5.3",
+   "activity": "Manage master data for properties and people",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "20.6.1",
+   "activity": "Maintain system integrations",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "20.6.2",
+   "activity": "Maintain enterprise architecture",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "20.6.3",
+   "activity": "Assess new technology",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "20.7.1",
+   "activity": "Gather digital requirements",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "20.7.2",
+   "activity": "Design and build digital services",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "20.7.3",
+   "activity": "Test and release changes",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "20.8.1",
+   "activity": "Maintain IT roadmap",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "20.8.2",
+   "activity": "Manage software licences",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "20.8.3",
+   "activity": "Manage IT budget",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "21.1.1",
+   "activity": "Maintain procurement pipeline",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "21.1.2",
+   "activity": "Develop procurement strategies",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "21.1.3",
+   "activity": "Engage the market",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "21.2.1",
+   "activity": "Prepare tender documents",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "21.2.2",
+   "activity": "Run compliant tender processes",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "21.2.3",
+   "activity": "Evaluate bids",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "21.2.4",
+   "activity": "Award contracts and manage standstill",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "21.3.1",
+   "activity": "Maintain contract register",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "21.3.2",
+   "activity": "Run contract performance reviews",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "21.3.3",
+   "activity": "Manage contract variations",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "21.3.4",
+   "activity": "Manage contract renewals and exits",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "21.4.1",
+   "activity": "Onboard suppliers",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "21.4.2",
+   "activity": "Carry out supplier due diligence",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "21.4.3",
+   "activity": "Monitor supplier risk",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "21.5.1",
+   "activity": "Value works against contracts",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "21.5.2",
+   "activity": "Agree final accounts",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "21.5.3",
+   "activity": "Resolve commercial disputes",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "21.6.1",
+   "activity": "Set social value requirements",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "21.6.2",
+   "activity": "Monitor social value delivery",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "21.7.1",
+   "activity": "Raise purchase orders",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "21.7.2",
+   "activity": "Manage framework call-offs",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "21.7.3",
+   "activity": "Monitor spend compliance",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "22.1.1",
+   "activity": "Provide legal advice",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "22.1.2",
+   "activity": "Manage external solicitors",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "22.1.3",
+   "activity": "Manage litigation",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "22.1.4",
+   "activity": "Manage property legal work",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "22.2.1",
+   "activity": "Arrange insurance cover",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "22.2.2",
+   "activity": "Manage insurance claims",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "22.2.3",
+   "activity": "Handle liability claims",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "22.2.4",
+   "activity": "Handle residents' claims for damage to their belongings",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "22.3.1",
+   "activity": "Respond to subject access requests",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "22.3.2",
+   "activity": "Manage data breaches",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "22.3.3",
+   "activity": "Maintain records retention",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "22.3.4",
+   "activity": "Carry out data protection impact assessments",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "22.4.1",
+   "activity": "Maintain health and safety risk assessments",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "22.4.2",
+   "activity": "Investigate accidents and near misses",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "22.4.3",
+   "activity": "Manage lone working",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "22.5.1",
+   "activity": "Manage office premises",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "22.5.2",
+   "activity": "Manage fleet vehicles",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "22.5.3",
+   "activity": "Manage office services",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "22.6.1",
+   "activity": "Maintain business continuity plans",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "22.6.2",
+   "activity": "Test business continuity arrangements",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "22.6.3",
+   "activity": "Coordinate major incident response",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "22.7.1",
+   "activity": "Maintain policy library",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "22.7.2",
+   "activity": "Schedule policy reviews",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  },
+  {
+   "code": "22.7.3",
+   "activity": "Run equality impact assessments",
+   "theme": "none",
+   "strength": "none",
+   "source": "none",
+   "drives": [],
+   "influences": []
+  }
+ ]
+}

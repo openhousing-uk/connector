@@ -1,0 +1,4146 @@
+{
+ "id": "communications",
+ "name": "Communications",
+ "version": "2026.11",
+ "applies_to": "activities",
+ "summary": "Where communications leads the work, shapes the messages other teams send, or needs to plan how a change is explained, and who the audience is.",
+ "caveat": "A first draft for review, not a measurement. Who owns each message varies between landlords: in some, comms writes every resident letter; in others, it sets standards and services write their own.",
+ "sources": [
+  {
+   "name": "Suggested by a brand and communications manager in issue",
+   "url": "https://github.com/openhousing-uk/open-housing-operating-model/issues/2",
+   "note": "Comms as the glue between services, and the idea of an overlay"
+  },
+  {
+   "name": "Regulator of Social Housing, Transparency, Influence and Accountability Standard",
+   "url": "https://www.gov.uk/government/collections/regulatory-standards-for-landlords",
+   "note": "Requires landlords to give tenants accessible information about their landlord and services"
+  },
+  {
+   "name": "Tenant Satisfaction Measure TP07",
+   "note": "Satisfaction that the landlord keeps tenants informed about things that matter to them"
+  }
+ ],
+ "fields": {
+  "role": {
+   "name": "Role of communications",
+   "values": [
+    {
+     "id": "leads",
+     "name": "Comms leads",
+     "description": "The communications team does this work"
+    },
+    {
+     "id": "shapes",
+     "name": "Comms shapes the message",
+     "description": "Another team sends it, but the output is a message, letter, notice or published content that comms should help shape for clarity, tone and accessibility"
+    },
+    {
+     "id": "informs",
+     "name": "Needs explaining",
+     "description": "A decision or change people will notice, so comms should plan how it's explained"
+    },
+    {
+     "id": "none",
+     "name": "No direct role",
+     "description": "No message goes out as a direct result of this activity"
+    }
+   ]
+  },
+  "audience": {
+   "name": "Audience",
+   "values": [
+    {
+     "id": "residents",
+     "name": "Residents and applicants"
+    },
+    {
+     "id": "colleagues",
+     "name": "Colleagues"
+    },
+    {
+     "id": "public",
+     "name": "Public, partners and media"
+    },
+    {
+     "id": "several",
+     "name": "Several audiences"
+    },
+    {
+     "id": "none",
+     "name": "No audience"
+    }
+   ]
+  }
+ },
+ "activities": [
+  {
+   "code": "01.1.1",
+   "activity": "Answer and triage inbound calls",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "01.1.2",
+   "activity": "Log and route service requests",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "01.1.3",
+   "activity": "Resolve enquiries at first point of contact",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "01.1.4",
+   "activity": "Manage call-back and missed contact queues",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "01.1.5",
+   "activity": "Forecast call volumes and staffing",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "01.2.1",
+   "activity": "Manage customer portal registration and verification",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "01.2.2",
+   "activity": "Monitor and respond to web chat and messaging",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "01.2.3",
+   "activity": "Maintain online forms and self-service content",
+   "role": "shapes",
+   "audience": "residents"
+  },
+  {
+   "code": "01.2.4",
+   "activity": "Analyse portal usage and drop-off",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "01.3.1",
+   "activity": "Triage the shared mailbox",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "01.3.2",
+   "activity": "Draft and send responses to written enquiries",
+   "role": "shapes",
+   "audience": "residents"
+  },
+  {
+   "code": "01.3.3",
+   "activity": "Track correspondence against response targets",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "01.3.4",
+   "activity": "Scan and index incoming documents",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "01.4.1",
+   "activity": "Verify identity of customers and representatives",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "01.4.2",
+   "activity": "Maintain household and contact records",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "01.4.3",
+   "activity": "Record vulnerabilities and reasonable adjustments",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "01.4.4",
+   "activity": "Manage consent and communication preferences",
+   "role": "shapes",
+   "audience": "residents"
+  },
+  {
+   "code": "01.5.1",
+   "activity": "Run reception and drop-in sessions",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "01.5.2",
+   "activity": "Book appointments with specialist officers",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "01.5.3",
+   "activity": "Process post and documents received",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "01.5.4",
+   "activity": "Visit customers unable to use other channels",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "01.6.1",
+   "activity": "Triage out-of-hours emergencies",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "01.6.2",
+   "activity": "Dispatch emergency contractors",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "01.6.3",
+   "activity": "Hand over overnight incidents to day teams",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "01.7.1",
+   "activity": "Arrange interpreters and translation",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "01.7.2",
+   "activity": "Provide information in accessible formats",
+   "role": "shapes",
+   "audience": "residents"
+  },
+  {
+   "code": "01.7.3",
+   "activity": "Maintain accessible communication standards",
+   "role": "shapes",
+   "audience": "residents"
+  },
+  {
+   "code": "01.8.1",
+   "activity": "Run transactional satisfaction surveys",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "01.8.2",
+   "activity": "Analyse contact drivers and failure demand",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "01.8.3",
+   "activity": "Report customer service performance",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "01.8.4",
+   "activity": "Record and share compliments and feedback",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "02.1.1",
+   "activity": "Receive and process local authority nominations",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "02.1.2",
+   "activity": "Assess housing applications and eligibility",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "02.1.3",
+   "activity": "Maintain the housing register",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "02.1.4",
+   "activity": "Review and close inactive applications",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "02.2.1",
+   "activity": "Prepare property adverts",
+   "role": "shapes",
+   "audience": "residents"
+  },
+  {
+   "code": "02.2.2",
+   "activity": "Publish properties on choice-based lettings schemes",
+   "role": "shapes",
+   "audience": "residents"
+  },
+  {
+   "code": "02.2.3",
+   "activity": "Shortlist applicants against the allocations policy",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "02.2.4",
+   "activity": "Verify bidder priority and banding",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "02.3.1",
+   "activity": "Verify applicant identity and right to rent",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "02.3.2",
+   "activity": "Carry out affordability and income checks",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "02.3.3",
+   "activity": "Assess support needs and tenancy readiness",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "02.3.4",
+   "activity": "Obtain references and previous landlord history",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "02.4.1",
+   "activity": "Arrange accompanied viewings",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "02.4.2",
+   "activity": "Make and record formal offers",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "02.4.3",
+   "activity": "Manage refusals and re-offers",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "02.4.4",
+   "activity": "Handle offer appeals and reviews",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "02.5.1",
+   "activity": "Prepare tenancy agreement and welcome pack",
+   "role": "shapes",
+   "audience": "residents"
+  },
+  {
+   "code": "02.5.2",
+   "activity": "Conduct sign-up meeting",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "02.5.3",
+   "activity": "Set up rent account and payment method",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "02.5.4",
+   "activity": "Notify utilities and council tax of new tenancy",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "02.6.1",
+   "activity": "Carry out new tenancy visit",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "02.6.2",
+   "activity": "Resolve early tenancy issues",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "02.6.3",
+   "activity": "Check new tenant satisfaction after six weeks",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "02.7.1",
+   "activity": "Process mutual exchange applications",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "02.7.2",
+   "activity": "Inspect properties for mutual exchange",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "02.7.3",
+   "activity": "Manage internal transfer and management move requests",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "02.7.4",
+   "activity": "Carry out exchange checks with other landlords",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "02.8.1",
+   "activity": "Maintain allocations and lettings policy",
+   "role": "informs",
+   "audience": "residents"
+  },
+  {
+   "code": "02.8.2",
+   "activity": "Monitor relet times and lettings outcomes",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "02.8.3",
+   "activity": "Agree and review local lettings plans",
+   "role": "informs",
+   "audience": "residents"
+  },
+  {
+   "code": "03.1.1",
+   "activity": "Receive and acknowledge notice to end tenancy",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "03.1.2",
+   "activity": "Carry out pre-termination inspection",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "03.1.3",
+   "activity": "Agree recharges and clearance with outgoing tenant",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "03.1.4",
+   "activity": "Collect keys and confirm end of tenancy",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "03.2.1",
+   "activity": "Inspect empty property",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "03.2.2",
+   "activity": "Specify works against the lettable standard",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "03.2.3",
+   "activity": "Estimate void works cost",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "03.3.1",
+   "activity": "Raise and issue void works orders",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "03.3.2",
+   "activity": "Monitor contractor progress on voids",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "03.3.3",
+   "activity": "Manage major void works",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "03.3.4",
+   "activity": "Agree variations to void works",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "03.4.1",
+   "activity": "Complete void gas and electrical safety checks",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "03.4.2",
+   "activity": "Commission asbestos surveys for void works",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "03.4.3",
+   "activity": "Secure empty properties",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "03.4.4",
+   "activity": "Clear items left in empty homes",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "03.5.1",
+   "activity": "Carry out post-works void inspection",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "03.5.2",
+   "activity": "Confirm lettable standard and hand over to lettings",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "03.5.3",
+   "activity": "Update property attributes and EPC data",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "03.5.4",
+   "activity": "Manage void utility accounts and meter readings",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "03.5.5",
+   "activity": "Notify council tax of empty periods",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "03.6.1",
+   "activity": "Track void durations and costs",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "03.6.2",
+   "activity": "Analyse void causes and recurring defects",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "03.6.3",
+   "activity": "Report rent loss from voids",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "03.6.4",
+   "activity": "Agree void targets with contractors",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "04.1.1",
+   "activity": "Manage starter tenancy reviews",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "04.1.2",
+   "activity": "Manage fixed-term tenancy reviews",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "04.1.3",
+   "activity": "Extend or end probationary tenancies",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "04.1.4",
+   "activity": "Maintain tenancy agreement templates",
+   "role": "shapes",
+   "audience": "residents"
+  },
+  {
+   "code": "04.2.1",
+   "activity": "Process succession requests",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "04.2.2",
+   "activity": "Process assignments and joint-to-sole changes",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "04.2.3",
+   "activity": "Update household composition",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "04.2.4",
+   "activity": "Approve lodgers and subletting of rooms",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "04.3.1",
+   "activity": "Investigate tenancy breaches",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "04.3.2",
+   "activity": "Issue warnings and agreements",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "04.3.3",
+   "activity": "Serve notices for breach",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "04.3.4",
+   "activity": "Prepare breach cases for court",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "04.4.1",
+   "activity": "Investigate subletting and fraud referrals",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "04.4.2",
+   "activity": "Carry out tenancy audits",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "04.4.3",
+   "activity": "Recover unlawfully occupied properties",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "04.4.4",
+   "activity": "Run data-matching exercises",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "04.5.1",
+   "activity": "Process requests for tenant alterations",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "04.5.2",
+   "activity": "Process pet and parking permissions",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "04.5.3",
+   "activity": "Inspect completed tenant alterations",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "04.5.4",
+   "activity": "Remove unauthorised alterations",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "04.6.1",
+   "activity": "Investigate suspected abandonment",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "04.6.2",
+   "activity": "End tenancies following a death",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "04.6.3",
+   "activity": "Liaise with next of kin and executors",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "04.6.4",
+   "activity": "Clear and secure the property",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "04.7.1",
+   "activity": "Plan patch officer caseloads",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "04.7.2",
+   "activity": "Carry out tenancy visits",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "04.7.3",
+   "activity": "Record visit outcomes and household data",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "04.7.4",
+   "activity": "Provide tenancy advice and information",
+   "role": "shapes",
+   "audience": "residents"
+  },
+  {
+   "code": "04.8.1",
+   "activity": "Obtain possession orders",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "04.8.2",
+   "activity": "Apply for bailiff warrants",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "04.8.3",
+   "activity": "Carry out eviction and secure the property",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "05.1.1",
+   "activity": "Carry out scheduled estate inspections",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "05.1.2",
+   "activity": "Record and action estate defects",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "05.1.3",
+   "activity": "Run resident estate walkabouts",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "05.1.4",
+   "activity": "Publish estate inspection results to residents",
+   "role": "shapes",
+   "audience": "residents"
+  },
+  {
+   "code": "05.2.1",
+   "activity": "Schedule communal cleaning",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "05.2.2",
+   "activity": "Monitor cleaning quality",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "05.2.3",
+   "activity": "Manage caretaking rotas",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "05.2.4",
+   "activity": "Arrange deep cleans and graffiti removal",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "05.3.1",
+   "activity": "Schedule grounds maintenance",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "05.3.2",
+   "activity": "Monitor grounds contractor quality",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "05.3.3",
+   "activity": "Manage tree surveys and works",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "05.4.1",
+   "activity": "Manage bin stores and waste contracts",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "05.4.2",
+   "activity": "Remove fly-tipping and bulky items",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "05.4.3",
+   "activity": "Recharge waste removal costs",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "05.5.1",
+   "activity": "Manage community room bookings",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "05.5.2",
+   "activity": "Maintain communal facilities",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "05.5.3",
+   "activity": "Manage door entry and fob access",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "05.5.4",
+   "activity": "Inspect play areas",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "05.6.1",
+   "activity": "Manage garage lettings",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "05.6.2",
+   "activity": "Manage parking permits and enforcement",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "05.6.3",
+   "activity": "Remove abandoned vehicles",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "05.6.4",
+   "activity": "Manage visitor parking",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "05.7.1",
+   "activity": "Log pest control requests",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "05.7.2",
+   "activity": "Arrange pest treatments",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "05.7.3",
+   "activity": "Prevent recurring infestations",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "05.8.1",
+   "activity": "Identify community needs",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "05.8.2",
+   "activity": "Deliver community projects and grants",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "05.8.3",
+   "activity": "Manage local partnerships",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "05.8.4",
+   "activity": "Measure social value",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "05.8.5",
+   "activity": "Apply for external community funding",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "06.1.1",
+   "activity": "Receive and log ASB reports",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "06.1.2",
+   "activity": "Risk-assess victims and cases",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "06.1.3",
+   "activity": "Categorise cases and set response targets",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "06.1.4",
+   "activity": "Close cases and record outcomes",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "06.2.1",
+   "activity": "Gather evidence and witness statements",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "06.2.2",
+   "activity": "Interview alleged perpetrators",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "06.2.3",
+   "activity": "Review noise monitoring and CCTV evidence",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "06.2.4",
+   "activity": "Maintain case action plans",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "06.3.1",
+   "activity": "Agree support plans with victims",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "06.3.2",
+   "activity": "Keep complainants updated",
+   "role": "shapes",
+   "audience": "residents"
+  },
+  {
+   "code": "06.3.3",
+   "activity": "Refer to victim support services",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "06.3.4",
+   "activity": "Survey complainant satisfaction",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "06.4.1",
+   "activity": "Issue warning letters",
+   "role": "shapes",
+   "audience": "residents"
+  },
+  {
+   "code": "06.4.2",
+   "activity": "Agree acceptable behaviour contracts",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "06.4.3",
+   "activity": "Arrange mediation",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "06.4.4",
+   "activity": "Carry out joint visits with police",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "06.5.1",
+   "activity": "Apply for injunctions",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "06.5.2",
+   "activity": "Seek closure orders",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "06.5.3",
+   "activity": "Pursue possession on ASB grounds",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "06.5.4",
+   "activity": "Monitor and enforce court orders",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "06.6.1",
+   "activity": "Attend community safety partnership meetings",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "06.6.2",
+   "activity": "Share information with police and council",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "06.6.3",
+   "activity": "Manage ASB case reviews",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "06.6.4",
+   "activity": "Coordinate with youth services and community groups",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "06.7.1",
+   "activity": "Respond to hate crime reports",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "06.7.2",
+   "activity": "Respond to domestic abuse disclosures",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "06.7.3",
+   "activity": "Arrange management transfers and sanctuary measures",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "06.7.4",
+   "activity": "Refer high-risk cases to MARAC",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "07.1.1",
+   "activity": "Post rent and service charge debits",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "07.1.2",
+   "activity": "Allocate payments to accounts",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "07.1.3",
+   "activity": "Process adjustments and refunds",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "07.1.4",
+   "activity": "Reconcile rent accounts",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "07.2.1",
+   "activity": "Set up direct debits",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "07.2.2",
+   "activity": "Manage payment cards and channels",
+   "role": "informs",
+   "audience": "residents"
+  },
+  {
+   "code": "07.2.3",
+   "activity": "Process failed payments",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "07.2.4",
+   "activity": "Monitor payment channel costs",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "07.3.1",
+   "activity": "Identify tenants at risk before arrears build",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "07.3.2",
+   "activity": "Contact new tenants at risk",
+   "role": "shapes",
+   "audience": "residents"
+  },
+  {
+   "code": "07.3.3",
+   "activity": "Run predictive arrears analysis",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "07.3.4",
+   "activity": "Support residents moving onto Universal Credit",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "07.4.1",
+   "activity": "Contact tenants in arrears",
+   "role": "shapes",
+   "audience": "residents"
+  },
+  {
+   "code": "07.4.2",
+   "activity": "Agree repayment arrangements",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "07.4.3",
+   "activity": "Monitor arrangements",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "07.4.4",
+   "activity": "Escalate arrears cases",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "07.4.5",
+   "activity": "Segment arrears caseloads and prioritise contact",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "07.5.1",
+   "activity": "Verify Universal Credit housing costs",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "07.5.2",
+   "activity": "Apply for managed payments to landlord",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "07.5.3",
+   "activity": "Reconcile Housing Benefit schedules",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "07.5.4",
+   "activity": "Process third-party deductions",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "07.5.5",
+   "activity": "Challenge Housing Benefit overpayments",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "07.6.1",
+   "activity": "Serve notices for arrears",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "07.6.2",
+   "activity": "Prepare possession claims",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "07.6.3",
+   "activity": "Attend court hearings",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "07.6.4",
+   "activity": "Enforce suspended possession orders",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "07.7.1",
+   "activity": "Pursue former tenant arrears",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "07.7.2",
+   "activity": "Raise and collect recharges",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "07.7.3",
+   "activity": "Write off irrecoverable debt",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "07.7.4",
+   "activity": "Instruct debt collection agencies",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "07.8.1",
+   "activity": "Calculate annual rent increase",
+   "role": "informs",
+   "audience": "residents"
+  },
+  {
+   "code": "07.8.2",
+   "activity": "Apply rent standard and caps",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "07.8.3",
+   "activity": "Issue rent increase notices",
+   "role": "shapes",
+   "audience": "residents"
+  },
+  {
+   "code": "07.8.4",
+   "activity": "Set rents for new lettings",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "07.9.1",
+   "activity": "Calculate service charge estimates",
+   "role": "informs",
+   "audience": "residents"
+  },
+  {
+   "code": "07.9.2",
+   "activity": "Reconcile estimates with actuals",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "07.9.3",
+   "activity": "Issue service charge statements and credits",
+   "role": "shapes",
+   "audience": "residents"
+  },
+  {
+   "code": "07.9.4",
+   "activity": "Identify service charges eligible for Housing Benefit",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "08.1.1",
+   "activity": "Carry out benefit checks",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "08.1.2",
+   "activity": "Support benefit applications",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "08.1.3",
+   "activity": "Provide budgeting advice",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "08.1.4",
+   "activity": "Refer to debt advice services",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "08.1.5",
+   "activity": "Administer hardship funds",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "08.1.6",
+   "activity": "Provide fuel vouchers",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "08.1.7",
+   "activity": "Advise on energy use",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "08.1.8",
+   "activity": "Run financial inclusion campaigns",
+   "role": "shapes",
+   "audience": "residents"
+  },
+  {
+   "code": "08.1.9",
+   "activity": "Promote home contents insurance",
+   "role": "shapes",
+   "audience": "residents"
+  },
+  {
+   "code": "08.2.1",
+   "activity": "Identify and raise safeguarding concerns",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "08.2.2",
+   "activity": "Make safeguarding referrals",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "08.2.3",
+   "activity": "Manage safeguarding cases",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "08.2.4",
+   "activity": "Train colleagues on safeguarding",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "08.3.1",
+   "activity": "Assess support needs",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "08.3.2",
+   "activity": "Maintain support plans",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "08.3.3",
+   "activity": "Coordinate with health and social care",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "08.3.4",
+   "activity": "Review vulnerability records",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "08.4.1",
+   "activity": "Deliver employment support",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "08.4.2",
+   "activity": "Run training and digital inclusion programmes",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "08.4.3",
+   "activity": "Manage resident apprenticeships",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "08.4.4",
+   "activity": "Track employment outcomes",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "08.5.1",
+   "activity": "Respond to mental health crises",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "08.5.2",
+   "activity": "Coordinate multi-agency support",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "08.5.3",
+   "activity": "Refer to specialist services",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "08.5.4",
+   "activity": "Hold multi-agency case conferences",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "08.6.1",
+   "activity": "Identify hoarding cases",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "08.6.2",
+   "activity": "Agree hoarding intervention plans",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "08.6.3",
+   "activity": "Coordinate clearance and support",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "08.7.1",
+   "activity": "Receive adaptation requests and OT assessments",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "08.7.2",
+   "activity": "Approve and order adaptations",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "08.7.3",
+   "activity": "Install minor adaptations",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "08.7.4",
+   "activity": "Manage Disabled Facilities Grant cases",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "08.7.5",
+   "activity": "Inspect completed adaptations",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "09.1.1",
+   "activity": "Carry out wellbeing checks",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "09.1.2",
+   "activity": "Manage scheme communal facilities",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "09.1.3",
+   "activity": "Run social activities",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "09.1.4",
+   "activity": "Carry out scheme health and safety checks",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "09.2.1",
+   "activity": "Manage referrals to supported schemes",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "09.2.2",
+   "activity": "Deliver key working and support plans",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "09.2.3",
+   "activity": "Plan move-on",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "09.2.4",
+   "activity": "Assess referral risk and suitability",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "09.3.1",
+   "activity": "Manage commissioned support contracts",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "09.3.2",
+   "activity": "Report outcomes to commissioners",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "09.3.3",
+   "activity": "Bid for support contracts",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "09.4.1",
+   "activity": "Monitor alarm calls",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "09.4.2",
+   "activity": "Install and maintain telecare equipment",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "09.4.3",
+   "activity": "Respond to alarm activations",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "09.4.4",
+   "activity": "Migrate alarm equipment to digital lines",
+   "role": "informs",
+   "audience": "residents"
+  },
+  {
+   "code": "09.5.1",
+   "activity": "Coordinate with care providers",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "09.5.2",
+   "activity": "Manage extra care allocations",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "09.5.3",
+   "activity": "Manage care and support charges",
+   "role": "informs",
+   "audience": "residents"
+  },
+  {
+   "code": "09.5.4",
+   "activity": "Review care quality with providers",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "09.6.1",
+   "activity": "Oversee managing agents",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "09.6.2",
+   "activity": "Audit managing agent compliance",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "09.6.3",
+   "activity": "Manage leases with support providers",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "09.7.1",
+   "activity": "Evidence enhanced Housing Benefit claims",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "09.7.2",
+   "activity": "Maintain exempt accommodation standards",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "09.7.3",
+   "activity": "Report to local authorities",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "09.7.4",
+   "activity": "Evidence the support provided",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "10.1.1",
+   "activity": "Market shared ownership homes",
+   "role": "shapes",
+   "audience": "public"
+  },
+  {
+   "code": "10.1.2",
+   "activity": "Assess purchaser eligibility",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "10.1.3",
+   "activity": "Progress sales",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "10.1.4",
+   "activity": "Complete sales",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "10.1.5",
+   "activity": "Respond to sales enquiries",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "10.2.1",
+   "activity": "Process staircasing applications",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "10.2.2",
+   "activity": "Arrange valuations",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "10.2.3",
+   "activity": "Complete staircasing transactions",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "10.2.4",
+   "activity": "Calculate staircasing premiums",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "10.3.1",
+   "activity": "Manage resales and nominations",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "10.3.2",
+   "activity": "Process lease extensions",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "10.3.3",
+   "activity": "Respond to enfranchisement claims",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "10.4.1",
+   "activity": "Respond to leasehold enquiries",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "10.4.2",
+   "activity": "Issue pre-sale information packs",
+   "role": "shapes",
+   "audience": "residents"
+  },
+  {
+   "code": "10.4.3",
+   "activity": "Process leaseholder consents",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "10.4.4",
+   "activity": "Investigate lease breaches",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "10.5.1",
+   "activity": "Issue notices of intention",
+   "role": "shapes",
+   "audience": "residents"
+  },
+  {
+   "code": "10.5.2",
+   "activity": "Consider leaseholder observations",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "10.5.3",
+   "activity": "Issue estimates and award notices",
+   "role": "shapes",
+   "audience": "residents"
+  },
+  {
+   "code": "10.5.4",
+   "activity": "Consult on long-term agreements",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "10.6.1",
+   "activity": "Prepare leasehold service charge budgets",
+   "role": "informs",
+   "audience": "residents"
+  },
+  {
+   "code": "10.6.2",
+   "activity": "Issue service charge demands",
+   "role": "shapes",
+   "audience": "residents"
+  },
+  {
+   "code": "10.6.3",
+   "activity": "Respond to service charge challenges",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "10.6.4",
+   "activity": "Collect ground rent",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "10.6.5",
+   "activity": "Pursue leasehold arrears",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "10.6.6",
+   "activity": "Pursue forfeiture",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "10.6.7",
+   "activity": "Prepare year-end service charge accounts",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "10.7.1",
+   "activity": "Recover remediation costs",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "10.7.2",
+   "activity": "Issue building safety information",
+   "role": "shapes",
+   "audience": "residents"
+  },
+  {
+   "code": "10.7.3",
+   "activity": "Apply leaseholder protections",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "10.7.4",
+   "activity": "Respond to leaseholder building safety queries",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "10.8.1",
+   "activity": "Receive and acknowledge Right to Buy and Right to Acquire applications",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "10.8.2",
+   "activity": "Check eligibility and calculate discount",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "10.8.3",
+   "activity": "Arrange valuations for Right to Buy sales",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "10.8.4",
+   "activity": "Issue offer notices",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "10.8.5",
+   "activity": "Complete Right to Buy and Right to Acquire sales",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "10.8.6",
+   "activity": "Recover discount on early resale",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "10.9.1",
+   "activity": "Market homes for outright sale",
+   "role": "shapes",
+   "audience": "public"
+  },
+  {
+   "code": "10.9.2",
+   "activity": "Progress outright sales",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "10.9.3",
+   "activity": "Let Rent to Buy homes",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "10.9.4",
+   "activity": "Manage Rent to Buy purchase options",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "11.1.1",
+   "activity": "Take repair reports",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "11.1.2",
+   "activity": "Diagnose repair and determine trade",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "11.1.3",
+   "activity": "Assign priority and target time",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "11.1.4",
+   "activity": "Confirm landlord or tenant responsibility",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "11.1.5",
+   "activity": "Capture photos and video of reported repairs",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "11.2.1",
+   "activity": "Book repair appointments",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "11.2.2",
+   "activity": "Optimise operative schedules",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "11.2.3",
+   "activity": "Send appointment reminders",
+   "role": "shapes",
+   "audience": "residents"
+  },
+  {
+   "code": "11.2.4",
+   "activity": "Rearrange missed appointments",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "11.3.1",
+   "activity": "Attend and complete repairs",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "11.3.2",
+   "activity": "Order materials and manage van stock",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "11.3.3",
+   "activity": "Raise follow-on works",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "11.3.4",
+   "activity": "Record job completion",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "11.3.5",
+   "activity": "Monitor operative productivity",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "11.4.1",
+   "activity": "Make safe emergency repairs",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "11.4.2",
+   "activity": "Monitor emergency response times",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "11.4.3",
+   "activity": "Manage major incidents such as floods and fires",
+   "role": "informs",
+   "audience": "residents"
+  },
+  {
+   "code": "11.4.4",
+   "activity": "Arrange temporary accommodation during major incidents",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "11.5.1",
+   "activity": "Triage damp and mould reports",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "11.5.2",
+   "activity": "Inspect and diagnose cause",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "11.5.3",
+   "activity": "Complete remedial works",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "11.5.4",
+   "activity": "Monitor against Awaab's Law timescales",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "11.5.5",
+   "activity": "Keep residents updated throughout damp cases",
+   "role": "shapes",
+   "audience": "residents"
+  },
+  {
+   "code": "11.5.6",
+   "activity": "Refer homes for a retrofit assessment when damp has a fabric, heating or ventilation cause",
+   "role": "informs",
+   "audience": "residents"
+  },
+  {
+   "code": "11.6.1",
+   "activity": "Receive pre-action protocol letters",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "11.6.2",
+   "activity": "Inspect and schedule disrepair works",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "11.6.3",
+   "activity": "Manage claims to settlement",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "11.6.4",
+   "activity": "Analyse root causes of disrepair claims",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "11.7.1",
+   "activity": "Issue works orders to contractors",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "11.7.2",
+   "activity": "Validate contractor invoices against schedule of rates",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "11.7.3",
+   "activity": "Monitor contractor KPIs",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "11.7.4",
+   "activity": "Approve subcontractors",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "11.8.1",
+   "activity": "Carry out post-inspections",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "11.8.2",
+   "activity": "Manage recalls and right-first-time",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "11.8.3",
+   "activity": "Collect repairs satisfaction",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "11.8.4",
+   "activity": "Analyse repeat repairs",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "11.9.1",
+   "activity": "Identify rechargeable repairs",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "11.9.2",
+   "activity": "Calculate and raise recharges",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "11.9.3",
+   "activity": "Recover recharge debts",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "12.1.1",
+   "activity": "Schedule annual gas safety checks",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "12.1.2",
+   "activity": "Manage access and no-access process",
+   "role": "shapes",
+   "audience": "residents"
+  },
+  {
+   "code": "12.1.3",
+   "activity": "Record gas safety certificates",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "12.1.4",
+   "activity": "Manage gas servicing contractor",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "12.1.5",
+   "activity": "Carry out gas cappings and uncappings",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "12.2.1",
+   "activity": "Schedule electrical installation testing",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "12.2.2",
+   "activity": "Action electrical remedial works",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "12.2.3",
+   "activity": "Test communal electrics",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "12.2.4",
+   "activity": "Record electrical certificates",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "12.3.1",
+   "activity": "Commission fire risk assessments",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "12.3.2",
+   "activity": "Action fire risk assessment recommendations",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "12.3.3",
+   "activity": "Inspect fire doors",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "12.3.4",
+   "activity": "Maintain fire alarms and emergency lighting",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "12.3.5",
+   "activity": "Maintain fire-stopping and compartmentation",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "12.4.1",
+   "activity": "Maintain asbestos register",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "12.4.2",
+   "activity": "Commission asbestos surveys",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "12.4.3",
+   "activity": "Manage asbestos removal",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "12.4.4",
+   "activity": "Re-inspect asbestos-containing materials",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "12.5.1",
+   "activity": "Commission legionella risk assessments",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "12.5.2",
+   "activity": "Carry out water temperature monitoring",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "12.5.3",
+   "activity": "Manage water hygiene remedial actions",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "12.5.4",
+   "activity": "Inspect and clean water tanks",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "12.6.1",
+   "activity": "Schedule LOLER inspections",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "12.6.2",
+   "activity": "Manage lift servicing and breakdowns",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "12.6.3",
+   "activity": "Action lift inspection findings",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "12.6.4",
+   "activity": "Service stairlifts and hoists",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "12.7.1",
+   "activity": "Register higher-risk buildings",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "12.7.2",
+   "activity": "Maintain safety case reports",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "12.7.3",
+   "activity": "Maintain golden thread information",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "12.7.4",
+   "activity": "Run resident engagement for higher-risk buildings",
+   "role": "shapes",
+   "audience": "residents"
+  },
+  {
+   "code": "12.7.5",
+   "activity": "Submit mandatory occurrence reports",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "12.8.1",
+   "activity": "Install and test smoke and carbon monoxide alarms",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "12.8.2",
+   "activity": "Record alarm compliance",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "12.8.3",
+   "activity": "Fit alarms in empty homes before letting",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "12.9.1",
+   "activity": "Carry out HHSRS assessments",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "12.9.2",
+   "activity": "Remedy category 1 hazards",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "12.9.3",
+   "activity": "Train colleagues on hazard identification",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "12.10.1",
+   "activity": "Maintain compliance data and certificates",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "12.10.2",
+   "activity": "Report compliance to board",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "12.10.3",
+   "activity": "Audit compliance contractors",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "12.10.4",
+   "activity": "Investigate compliance failures",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "13.1.1",
+   "activity": "Plan stock condition surveys",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "13.1.2",
+   "activity": "Carry out stock condition surveys",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "13.1.3",
+   "activity": "Validate and load survey data",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "13.1.4",
+   "activity": "Commission specialist structural surveys",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "13.2.1",
+   "activity": "Maintain asset register and attributes",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "13.2.2",
+   "activity": "Maintain component lifecycle data",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "13.2.3",
+   "activity": "Maintain property hierarchy",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "13.2.4",
+   "activity": "Monitor property data quality",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "13.3.1",
+   "activity": "Develop 30-year investment plan",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "13.3.2",
+   "activity": "Prioritise investment programmes",
+   "role": "informs",
+   "audience": "residents"
+  },
+  {
+   "code": "13.3.3",
+   "activity": "Model investment scenarios",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "13.3.4",
+   "activity": "Align investment plan with financial plan",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "13.4.1",
+   "activity": "Programme planned component replacements",
+   "role": "informs",
+   "audience": "residents"
+  },
+  {
+   "code": "13.4.2",
+   "activity": "Consult residents on planned works",
+   "role": "shapes",
+   "audience": "residents"
+  },
+  {
+   "code": "13.4.3",
+   "activity": "Manage planned works contractors",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "13.4.4",
+   "activity": "Hand over completed planned works",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "13.4.5",
+   "activity": "Carry out pre-works surveys",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "13.5.1",
+   "activity": "Schedule cyclical decorations",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "13.5.2",
+   "activity": "Schedule gutter clearance and roof inspections",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "13.6.1",
+   "activity": "Assess energy performance",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "13.6.2",
+   "activity": "Plan retrofit programmes",
+   "role": "informs",
+   "audience": "residents"
+  },
+  {
+   "code": "13.6.3",
+   "activity": "Bid for decarbonisation funding",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "13.6.4",
+   "activity": "Monitor post-retrofit performance",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "13.6.5",
+   "activity": "Engage residents on retrofit",
+   "role": "shapes",
+   "audience": "residents"
+  },
+  {
+   "code": "13.6.6",
+   "activity": "Commission retrofit assessment, coordination and design (PAS 2035)",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "13.6.7",
+   "activity": "Manage retrofit installers and their compliance evidence (PAS 2030)",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "13.6.8",
+   "activity": "Deliver and report on grant-funded retrofit",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "13.6.9",
+   "activity": "Monitor homes with sensors for temperature, humidity and air quality",
+   "role": "informs",
+   "audience": "residents"
+  },
+  {
+   "code": "13.7.1",
+   "activity": "Evaluate asset performance",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "13.7.2",
+   "activity": "Identify homes for disposal or regeneration",
+   "role": "informs",
+   "audience": "residents"
+  },
+  {
+   "code": "13.7.3",
+   "activity": "Maintain asset management strategy",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "13.7.4",
+   "activity": "Carry out option appraisals for poor-performing homes",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "13.8.1",
+   "activity": "Develop regeneration masterplans",
+   "role": "informs",
+   "audience": "residents"
+  },
+  {
+   "code": "13.8.2",
+   "activity": "Consult residents on regeneration",
+   "role": "shapes",
+   "audience": "residents"
+  },
+  {
+   "code": "13.8.3",
+   "activity": "Manage decanting and rehousing",
+   "role": "informs",
+   "audience": "residents"
+  },
+  {
+   "code": "13.8.4",
+   "activity": "Manage leaseholder buybacks",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "13.9.1",
+   "activity": "Appraise stock acquisitions",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "13.9.2",
+   "activity": "Manage property disposals",
+   "role": "informs",
+   "audience": "residents"
+  },
+  {
+   "code": "13.9.3",
+   "activity": "Manage stock transfers",
+   "role": "informs",
+   "audience": "residents"
+  },
+  {
+   "code": "13.10.1",
+   "activity": "Let commercial units",
+   "role": "shapes",
+   "audience": "public"
+  },
+  {
+   "code": "13.10.2",
+   "activity": "Manage commercial leases",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "13.10.3",
+   "activity": "Collect commercial rent and charges",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "13.10.4",
+   "activity": "Arrange repairs to commercial property",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "14.1.1",
+   "activity": "Receive and log complaints",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "14.1.2",
+   "activity": "Acknowledge and assess complaints",
+   "role": "shapes",
+   "audience": "residents"
+  },
+  {
+   "code": "14.1.3",
+   "activity": "Investigate stage 1 complaints",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "14.1.4",
+   "activity": "Issue stage 1 responses",
+   "role": "shapes",
+   "audience": "residents"
+  },
+  {
+   "code": "14.1.5",
+   "activity": "Agree complaint extensions with residents",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "14.2.1",
+   "activity": "Review escalation requests",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "14.2.2",
+   "activity": "Investigate stage 2 complaints",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "14.2.3",
+   "activity": "Issue final responses",
+   "role": "shapes",
+   "audience": "residents"
+  },
+  {
+   "code": "14.3.1",
+   "activity": "Respond to Ombudsman information requests",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "14.3.2",
+   "activity": "Implement Ombudsman determinations",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "14.3.3",
+   "activity": "Publish self-assessment against the Complaint Handling Code",
+   "role": "shapes",
+   "audience": "several"
+  },
+  {
+   "code": "14.4.1",
+   "activity": "Calculate compensation",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "14.4.2",
+   "activity": "Approve and pay remedies",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "14.4.3",
+   "activity": "Track remedy actions",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "14.4.4",
+   "activity": "Record goodwill payments",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "14.5.1",
+   "activity": "Analyse complaint themes",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "14.5.2",
+   "activity": "Implement service improvements",
+   "role": "informs",
+   "audience": "residents"
+  },
+  {
+   "code": "14.5.3",
+   "activity": "Report learning to board",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "14.5.4",
+   "activity": "Track improvement actions to completion",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "14.6.1",
+   "activity": "Recruit involved residents",
+   "role": "shapes",
+   "audience": "residents"
+  },
+  {
+   "code": "14.6.2",
+   "activity": "Support resident panels and scrutiny groups",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "14.6.3",
+   "activity": "Run resident consultations",
+   "role": "shapes",
+   "audience": "residents"
+  },
+  {
+   "code": "14.6.4",
+   "activity": "Respond to scrutiny recommendations",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "14.6.5",
+   "activity": "Report the impact of resident involvement",
+   "role": "shapes",
+   "audience": "residents"
+  },
+  {
+   "code": "14.7.1",
+   "activity": "Run TSM perception survey",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "14.7.2",
+   "activity": "Calculate TSM results",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "14.7.3",
+   "activity": "Publish TSM results",
+   "role": "shapes",
+   "audience": "several"
+  },
+  {
+   "code": "14.7.4",
+   "activity": "Analyse drivers of satisfaction",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "14.8.1",
+   "activity": "Log MP and councillor enquiries",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "14.8.2",
+   "activity": "Respond to member enquiries",
+   "role": "shapes",
+   "audience": "public"
+  },
+  {
+   "code": "14.9.1",
+   "activity": "Maintain and publish the information publication scheme",
+   "role": "shapes",
+   "audience": "residents"
+  },
+  {
+   "code": "14.9.2",
+   "activity": "Receive, log and acknowledge tenant information requests",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "14.9.3",
+   "activity": "Locate and collate requested information",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "14.9.4",
+   "activity": "Assess requests against refusal grounds",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "14.9.5",
+   "activity": "Redact and issue responses within 30 days",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "14.9.6",
+   "activity": "Review challenges to information decisions",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "14.9.7",
+   "activity": "Report information request volumes and timeliness",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "15.1.1",
+   "activity": "Identify development sites",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "15.1.2",
+   "activity": "Carry out site due diligence",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "15.1.3",
+   "activity": "Negotiate land acquisitions",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "15.2.1",
+   "activity": "Build financial appraisals",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "15.2.2",
+   "activity": "Seek investment committee approval",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "15.2.3",
+   "activity": "Manage scheme budgets",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "15.3.1",
+   "activity": "Appoint design teams",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "15.3.2",
+   "activity": "Submit planning applications",
+   "role": "informs",
+   "audience": "public"
+  },
+  {
+   "code": "15.3.3",
+   "activity": "Develop employer's requirements",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "15.4.1",
+   "activity": "Bid for grant funding",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "15.4.2",
+   "activity": "Manage grant claims and milestones",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "15.4.3",
+   "activity": "Prepare for grant compliance audits",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "15.5.1",
+   "activity": "Procure build contractors",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "15.5.2",
+   "activity": "Manage construction contracts",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "15.5.3",
+   "activity": "Monitor build quality through clerk of works",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "15.6.1",
+   "activity": "Negotiate Section 106 package deals",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "15.6.2",
+   "activity": "Manage joint ventures",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "15.7.1",
+   "activity": "Manage practical completion and handover",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "15.7.2",
+   "activity": "Manage defects liability period",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "15.7.3",
+   "activity": "Manage new home warranty claims",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "15.7.4",
+   "activity": "Prepare new homes for first let",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "15.8.1",
+   "activity": "Report development pipeline",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "15.8.2",
+   "activity": "Carry out post-occupancy evaluation",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "16.1.1",
+   "activity": "Plan board and committee cycles",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "16.1.2",
+   "activity": "Prepare and circulate board papers",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "16.1.3",
+   "activity": "Minute meetings and track actions",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "16.1.4",
+   "activity": "Recruit and appraise board members",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "16.2.1",
+   "activity": "Self-assess against regulatory standards",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "16.2.2",
+   "activity": "Prepare for regulatory inspection",
+   "role": "informs",
+   "audience": "several"
+  },
+  {
+   "code": "16.2.3",
+   "activity": "Submit regulatory returns",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "16.2.4",
+   "activity": "Maintain regulatory compliance register",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "16.3.1",
+   "activity": "Maintain strategic and operational risk registers",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "16.3.2",
+   "activity": "Run risk workshops",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "16.3.3",
+   "activity": "Report risk to audit committee",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "16.4.1",
+   "activity": "Agree internal audit plan",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "16.4.2",
+   "activity": "Coordinate audits",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "16.4.3",
+   "activity": "Track audit actions",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "16.5.1",
+   "activity": "Map assurance across the three lines",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "16.5.2",
+   "activity": "Report assurance to board",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "16.6.1",
+   "activity": "Assess against the code of governance",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "16.6.2",
+   "activity": "Maintain standing orders and delegations",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "16.6.3",
+   "activity": "Manage declarations of interest",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "16.7.1",
+   "activity": "Maintain statutory registers",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "16.7.2",
+   "activity": "File statutory returns",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "16.7.3",
+   "activity": "Manage group structure and subsidiaries",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "16.8.1",
+   "activity": "Investigate whistleblowing concerns",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "16.8.2",
+   "activity": "Maintain fraud register",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "16.8.3",
+   "activity": "Report fraud to the regulator",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "17.1.1",
+   "activity": "Develop corporate strategy",
+   "role": "informs",
+   "audience": "several"
+  },
+  {
+   "code": "17.1.2",
+   "activity": "Prepare annual business plan",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "17.1.3",
+   "activity": "Develop directorate service plans",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "17.2.1",
+   "activity": "Define KPIs",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "17.2.2",
+   "activity": "Produce performance reports",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "17.2.3",
+   "activity": "Run performance reviews",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "17.2.4",
+   "activity": "Benchmark against peers",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "17.3.1",
+   "activity": "Maintain reporting dashboards",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "17.3.2",
+   "activity": "Analyse customer and stock data",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "17.3.3",
+   "activity": "Produce insight reports",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "17.4.1",
+   "activity": "Produce VfM metrics",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "17.4.2",
+   "activity": "Prepare VfM statement",
+   "role": "shapes",
+   "audience": "public"
+  },
+  {
+   "code": "17.4.3",
+   "activity": "Identify efficiency opportunities",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "17.5.1",
+   "activity": "Manage transformation portfolio",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "17.5.2",
+   "activity": "Run business case process",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "17.5.3",
+   "activity": "Track benefits realisation",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "17.6.1",
+   "activity": "Produce resident newsletters and communications",
+   "role": "leads",
+   "audience": "residents"
+  },
+  {
+   "code": "17.6.2",
+   "activity": "Manage website content",
+   "role": "leads",
+   "audience": "several"
+  },
+  {
+   "code": "17.6.3",
+   "activity": "Manage social media",
+   "role": "leads",
+   "audience": "several"
+  },
+  {
+   "code": "17.6.4",
+   "activity": "Run internal communications",
+   "role": "leads",
+   "audience": "colleagues"
+  },
+  {
+   "code": "17.6.5",
+   "activity": "Plan communications for service changes and rent increases",
+   "role": "leads",
+   "audience": "residents"
+  },
+  {
+   "code": "17.6.6",
+   "activity": "Write and review resident letters, notices and templates",
+   "role": "leads",
+   "audience": "residents"
+  },
+  {
+   "code": "17.6.7",
+   "activity": "Run resident awareness campaigns",
+   "role": "leads",
+   "audience": "residents"
+  },
+  {
+   "code": "17.6.8",
+   "activity": "Communicate with residents during major incidents",
+   "role": "leads",
+   "audience": "residents"
+  },
+  {
+   "code": "17.6.9",
+   "activity": "Measure whether communications reached and were understood",
+   "role": "leads",
+   "audience": "several"
+  },
+  {
+   "code": "17.6.10",
+   "activity": "Manage brand and visual identity",
+   "role": "leads",
+   "audience": "several"
+  },
+  {
+   "code": "17.7.1",
+   "activity": "Respond to media enquiries",
+   "role": "leads",
+   "audience": "public"
+  },
+  {
+   "code": "17.7.2",
+   "activity": "Manage reputational incidents",
+   "role": "leads",
+   "audience": "public"
+  },
+  {
+   "code": "17.7.3",
+   "activity": "Engage stakeholders and politicians",
+   "role": "leads",
+   "audience": "public"
+  },
+  {
+   "code": "18.1.1",
+   "activity": "Maintain long-term financial plan",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "18.1.2",
+   "activity": "Run stress testing and mitigation plans",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "18.1.3",
+   "activity": "Prepare annual budget",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "18.1.4",
+   "activity": "Monitor golden rules and covenants",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "18.2.1",
+   "activity": "Produce monthly management accounts",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "18.2.2",
+   "activity": "Run budget monitoring with managers",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "18.2.3",
+   "activity": "Forecast outturn",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "18.3.1",
+   "activity": "Close month-end ledgers",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "18.3.2",
+   "activity": "Prepare statutory accounts",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "18.3.3",
+   "activity": "Coordinate external audit",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "18.3.4",
+   "activity": "Prepare SORP disclosures",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "18.4.1",
+   "activity": "Process supplier invoices",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "18.4.2",
+   "activity": "Match invoices to purchase orders",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "18.4.3",
+   "activity": "Run supplier payment runs",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "18.4.4",
+   "activity": "Maintain supplier records",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "18.5.1",
+   "activity": "Raise sundry invoices",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "18.5.2",
+   "activity": "Chase sundry debtors",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "18.5.3",
+   "activity": "Reconcile receivables",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "18.6.1",
+   "activity": "Manage cash flow forecasts",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "18.6.2",
+   "activity": "Monitor loan covenants",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "18.6.3",
+   "activity": "Arrange funding and refinancing",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "18.6.4",
+   "activity": "Manage property security and charging",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "18.7.1",
+   "activity": "Prepare VAT returns",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "18.7.2",
+   "activity": "Manage corporation tax",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "18.7.3",
+   "activity": "Calculate partial exemption",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "18.8.1",
+   "activity": "Process monthly payroll",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "18.8.2",
+   "activity": "Manage pension contributions",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "18.8.3",
+   "activity": "Process expenses",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "18.9.1",
+   "activity": "Maintain fixed asset register",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "18.9.2",
+   "activity": "Apply componentisation",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "18.9.3",
+   "activity": "Calculate depreciation and impairment",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "19.1.1",
+   "activity": "Approve and raise vacancies",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "19.1.2",
+   "activity": "Advertise roles",
+   "role": "shapes",
+   "audience": "public"
+  },
+  {
+   "code": "19.1.3",
+   "activity": "Shortlist and interview",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "19.1.4",
+   "activity": "Issue offers and pre-employment checks",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "19.2.1",
+   "activity": "Prepare starter contracts",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "19.2.2",
+   "activity": "Run inductions",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "19.2.3",
+   "activity": "Complete probation reviews",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "19.3.1",
+   "activity": "Identify training needs",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "19.3.2",
+   "activity": "Deliver mandatory training",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "19.3.3",
+   "activity": "Support professional qualifications",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "19.3.4",
+   "activity": "Track training compliance",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "19.4.1",
+   "activity": "Run appraisals",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "19.4.2",
+   "activity": "Manage pay and grading",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "19.4.3",
+   "activity": "Benchmark reward",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "19.5.1",
+   "activity": "Manage absence",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "19.5.2",
+   "activity": "Handle grievances",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "19.5.3",
+   "activity": "Handle disciplinaries",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "19.5.4",
+   "activity": "Consult unions and staff forums",
+   "role": "shapes",
+   "audience": "colleagues"
+  },
+  {
+   "code": "19.6.1",
+   "activity": "Maintain establishment and structure",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "19.6.2",
+   "activity": "Plan workforce needs",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "19.6.3",
+   "activity": "Manage restructures and TUPE",
+   "role": "informs",
+   "audience": "colleagues"
+  },
+  {
+   "code": "19.7.1",
+   "activity": "Run wellbeing programmes",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "19.7.2",
+   "activity": "Monitor equality, diversity and inclusion data",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "19.7.3",
+   "activity": "Run colleague engagement surveys",
+   "role": "shapes",
+   "audience": "colleagues"
+  },
+  {
+   "code": "19.8.1",
+   "activity": "Maintain HR records",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "19.8.2",
+   "activity": "Process contract changes",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "19.8.3",
+   "activity": "Process leavers and exit interviews",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "20.1.1",
+   "activity": "Log and resolve IT tickets",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "20.1.2",
+   "activity": "Manage user accounts and access",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "20.1.3",
+   "activity": "Manage devices and equipment",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "20.2.1",
+   "activity": "Manage networks and hosting",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "20.2.2",
+   "activity": "Manage backups and disaster recovery",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "20.2.3",
+   "activity": "Monitor system availability",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "20.3.1",
+   "activity": "Monitor security threats",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "20.3.2",
+   "activity": "Run security awareness training",
+   "role": "shapes",
+   "audience": "colleagues"
+  },
+  {
+   "code": "20.3.3",
+   "activity": "Manage patching and vulnerabilities",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "20.3.4",
+   "activity": "Respond to cyber incidents",
+   "role": "informs",
+   "audience": "several"
+  },
+  {
+   "code": "20.4.1",
+   "activity": "Administer the housing management system",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "20.4.2",
+   "activity": "Manage system configuration and upgrades",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "20.4.3",
+   "activity": "Manage application suppliers",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "20.5.1",
+   "activity": "Maintain data standards",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "20.5.2",
+   "activity": "Cleanse and validate data",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "20.5.3",
+   "activity": "Manage master data for properties and people",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "20.6.1",
+   "activity": "Maintain system integrations",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "20.6.2",
+   "activity": "Maintain enterprise architecture",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "20.6.3",
+   "activity": "Assess new technology",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "20.7.1",
+   "activity": "Gather digital requirements",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "20.7.2",
+   "activity": "Design and build digital services",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "20.7.3",
+   "activity": "Test and release changes",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "20.8.1",
+   "activity": "Maintain IT roadmap",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "20.8.2",
+   "activity": "Manage software licences",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "20.8.3",
+   "activity": "Manage IT budget",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "21.1.1",
+   "activity": "Maintain procurement pipeline",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "21.1.2",
+   "activity": "Develop procurement strategies",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "21.1.3",
+   "activity": "Engage the market",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "21.2.1",
+   "activity": "Prepare tender documents",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "21.2.2",
+   "activity": "Run compliant tender processes",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "21.2.3",
+   "activity": "Evaluate bids",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "21.2.4",
+   "activity": "Award contracts and manage standstill",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "21.3.1",
+   "activity": "Maintain contract register",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "21.3.2",
+   "activity": "Run contract performance reviews",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "21.3.3",
+   "activity": "Manage contract variations",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "21.3.4",
+   "activity": "Manage contract renewals and exits",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "21.4.1",
+   "activity": "Onboard suppliers",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "21.4.2",
+   "activity": "Carry out supplier due diligence",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "21.4.3",
+   "activity": "Monitor supplier risk",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "21.5.1",
+   "activity": "Value works against contracts",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "21.5.2",
+   "activity": "Agree final accounts",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "21.5.3",
+   "activity": "Resolve commercial disputes",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "21.6.1",
+   "activity": "Set social value requirements",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "21.6.2",
+   "activity": "Monitor social value delivery",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "21.7.1",
+   "activity": "Raise purchase orders",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "21.7.2",
+   "activity": "Manage framework call-offs",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "21.7.3",
+   "activity": "Monitor spend compliance",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "22.1.1",
+   "activity": "Provide legal advice",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "22.1.2",
+   "activity": "Manage external solicitors",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "22.1.3",
+   "activity": "Manage litigation",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "22.1.4",
+   "activity": "Manage property legal work",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "22.2.1",
+   "activity": "Arrange insurance cover",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "22.2.2",
+   "activity": "Manage insurance claims",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "22.2.3",
+   "activity": "Handle liability claims",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "22.2.4",
+   "activity": "Handle residents' claims for damage to their belongings",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "22.3.1",
+   "activity": "Respond to subject access requests",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "22.3.2",
+   "activity": "Manage data breaches",
+   "role": "informs",
+   "audience": "several"
+  },
+  {
+   "code": "22.3.3",
+   "activity": "Maintain records retention",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "22.3.4",
+   "activity": "Carry out data protection impact assessments",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "22.4.1",
+   "activity": "Maintain health and safety risk assessments",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "22.4.2",
+   "activity": "Investigate accidents and near misses",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "22.4.3",
+   "activity": "Manage lone working",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "22.5.1",
+   "activity": "Manage office premises",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "22.5.2",
+   "activity": "Manage fleet vehicles",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "22.5.3",
+   "activity": "Manage office services",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "22.6.1",
+   "activity": "Maintain business continuity plans",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "22.6.2",
+   "activity": "Test business continuity arrangements",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "22.6.3",
+   "activity": "Coordinate major incident response",
+   "role": "informs",
+   "audience": "several"
+  },
+  {
+   "code": "22.7.1",
+   "activity": "Maintain policy library",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "22.7.2",
+   "activity": "Schedule policy reviews",
+   "role": "none",
+   "audience": "none"
+  },
+  {
+   "code": "22.7.3",
+   "activity": "Run equality impact assessments",
+   "role": "none",
+   "audience": "none"
+  }
+ ]
+}

@@ -36,7 +36,8 @@
     "lint": "eslint .",
     "test": "vitest run",
     "test:golden": "vitest run -c vitest.golden.config.ts",
-    "check": "pnpm typecheck && pnpm lint && pnpm test && pnpm test:golden && tsx scripts/tools-doc.ts --check && tsx scripts/fetch-golden.ts --check"
+    "check": "pnpm typecheck && pnpm lint && pnpm test && pnpm test:golden && tsx scripts/tools-doc.ts --check && tsx scripts/fetch-golden.ts --check && tsx scripts/fetch-data.ts --check",
+    "data:fetch": "tsx scripts/fetch-data.ts"
   },
   "dependencies": {
     "@modelcontextprotocol/server": "^2.5.0",

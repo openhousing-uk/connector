@@ -4,7 +4,7 @@ A small open source server that lets AI assistants look things up in [Open Housi
 
 It never stores, sends or asks for personal data. It reads only Open Housing's own published data, and it can't change anything. Nothing it says is legal advice.
 
-**Work in progress.** This is milestone 1 of [SPEC.md](SPEC.md): the Housing clocks and Housing updates tools, running on your own computer. It isn't on npm yet.
+**Work in progress.** This is milestone 2 of [SPEC.md](SPEC.md): the Housing clocks, Housing updates and Open Housing Operating Model tools, running on your own computer. It isn't on npm yet.
 
 ## The tools so far
 
@@ -12,6 +12,13 @@ It never stores, sends or asks for personal data. It reads only Open Housing's o
 - **`when_is_it_due`**: when a legal deadline falls, worked out by [Housing clocks](https://clocks.openhousing.org.uk).
 - **`what_to_tell_residents`**: what to tell a resident, and by when, from [Housing updates](https://updates.openhousing.org.uk).
 - **`get_update_wording`**: the wording for one update, for a text message, email or letter.
+- **`search_model`** and **`get_model_item`**: the services, functions and activities of a housing association, with their codes, from the [Open Housing Operating Model](https://operating-model.openhousing.org.uk/), and what each of its layers says about them.
+- **`what_drives_tsm`**: the work that drives and influences a Tenant Satisfaction Measure.
+- **`tsm_results`**: a landlord's published Tenant Satisfaction Measures results, by year, with landlords like it.
+- **`regulation`**: laws and regulation, what's changing, and the work they touch.
+- **`information_flow`**: how records pass between teams, such as from a void to a re-let.
+
+It also has four **resources** (the operating model in one file, Housing clocks' rules, Housing updates' plans, and about the connector) and six ready-made **prompts**, such as "A TSM result is falling".
 
 Every answer carries the source, the version of the data and a link to the same answer on the Open Housing site, so a person can check it. See [docs/tools.md](docs/tools.md) for each tool's inputs and outputs.
 
@@ -38,6 +45,7 @@ pnpm check            # types, lint, unit tests, every golden test through the t
 pnpm build
 pnpm docs:tools       # rewrites docs/tools.md after changing a tool
 pnpm golden:fetch     # saves the golden test cases for the installed Housing clocks and Housing updates versions
+pnpm data:fetch --tag v0.4.0   # bundles the operating model's files from that release
 ```
 
 - Deadlines come only from [`@openhousing/clocks`](https://www.npmjs.com/package/@openhousing/clocks), and updates and wording only from [`@openhousing/updates`](https://www.npmjs.com/package/@openhousing/updates), at exact versions. If an answer looks wrong, raise it in [Housing clocks](https://github.com/openhousing-uk/housing-clocks/issues) or [Housing updates](https://github.com/openhousing-uk/housing-updates/issues).

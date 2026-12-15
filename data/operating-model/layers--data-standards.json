@@ -1,0 +1,4149 @@
+{
+ "id": "data-standards",
+ "name": "Data standards (HACT)",
+ "version": "2026.11",
+ "applies_to": "activities",
+ "summary": "Where the HACT UK Housing Data Standard defines a data exchange for the work, where it covers neighbouring work in the same area, and where there's no sector standard to use.",
+ "caveat": "Mapped at function level from HACT v3.5 (2022), so every activity takes its function's value. Matching exchanges to functions is a judgement. HACT is detailed where it exists: this shows where it applies, not how well it's used.",
+ "sources": [
+  {
+   "name": "HACT, UK Housing Data Standards v3.5",
+   "url": "https://hact.org.uk/tools-and-services/uk-housing-data-standards",
+   "note": "Referenced, not reproduced. HACT's standard is licensed CC BY-ND 4.0"
+  },
+  {
+   "name": "MHCLG Digital, Delivering a data standard to support Awaab's Law in social housing",
+   "url": "https://mhclgdigital.blog.gov.uk/2025/08/20/delivering-a-data-standard-to-support-awaabs-law-in-social-housing/",
+   "note": "A newer damp and mould module, not yet part of v3.5"
+  }
+ ],
+ "fields": {
+  "coverage": {
+   "name": "HACT coverage",
+   "values": [
+    {
+     "id": "exchange",
+     "name": "Has a HACT exchange",
+     "description": "At least one HACT data exchange is designed for this work"
+    },
+    {
+     "id": "nearby",
+     "name": "Covered nearby",
+     "description": "No exchange for this work, but HACT covers other work in the same function area"
+    },
+    {
+     "id": "none",
+     "name": "No sector standard",
+     "description": "HACT has no exchange anywhere in this function area"
+    }
+   ]
+  },
+  "hact_area": {
+   "name": "HACT area",
+   "values": [
+    {
+     "id": "people",
+     "name": "Customers, lettings and care",
+     "description": "Customer data, Voids and allocations, Care and support modules"
+    },
+    {
+     "id": "homes",
+     "name": "Repairs and assets",
+     "description": "Reactive repairs, Planned maintenance, Development handover modules"
+    },
+    {
+     "id": "money",
+     "name": "Income and service charges"
+    },
+    {
+     "id": "feedback",
+     "name": "Feedback and complaints",
+     "description": "Resident feedback and complaints module"
+    },
+    {
+     "id": "reporting",
+     "name": "Regulatory and environmental reporting",
+     "description": "Regulatory returns and Environmental modules"
+    },
+    {
+     "id": "several",
+     "name": "Several areas"
+    },
+    {
+     "id": "none",
+     "name": "None"
+    }
+   ]
+  }
+ },
+ "activities": [
+  {
+   "code": "01.1.1",
+   "activity": "Answer and triage inbound calls",
+   "coverage": "exchange",
+   "hact_area": "people"
+  },
+  {
+   "code": "01.1.2",
+   "activity": "Log and route service requests",
+   "coverage": "exchange",
+   "hact_area": "people"
+  },
+  {
+   "code": "01.1.3",
+   "activity": "Resolve enquiries at first point of contact",
+   "coverage": "exchange",
+   "hact_area": "people"
+  },
+  {
+   "code": "01.1.4",
+   "activity": "Manage call-back and missed contact queues",
+   "coverage": "exchange",
+   "hact_area": "people"
+  },
+  {
+   "code": "01.1.5",
+   "activity": "Forecast call volumes and staffing",
+   "coverage": "exchange",
+   "hact_area": "people"
+  },
+  {
+   "code": "01.2.1",
+   "activity": "Manage customer portal registration and verification",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "01.2.2",
+   "activity": "Monitor and respond to web chat and messaging",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "01.2.3",
+   "activity": "Maintain online forms and self-service content",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "01.2.4",
+   "activity": "Analyse portal usage and drop-off",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "01.3.1",
+   "activity": "Triage the shared mailbox",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "01.3.2",
+   "activity": "Draft and send responses to written enquiries",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "01.3.3",
+   "activity": "Track correspondence against response targets",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "01.3.4",
+   "activity": "Scan and index incoming documents",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "01.4.1",
+   "activity": "Verify identity of customers and representatives",
+   "coverage": "exchange",
+   "hact_area": "people"
+  },
+  {
+   "code": "01.4.2",
+   "activity": "Maintain household and contact records",
+   "coverage": "exchange",
+   "hact_area": "people"
+  },
+  {
+   "code": "01.4.3",
+   "activity": "Record vulnerabilities and reasonable adjustments",
+   "coverage": "exchange",
+   "hact_area": "people"
+  },
+  {
+   "code": "01.4.4",
+   "activity": "Manage consent and communication preferences",
+   "coverage": "exchange",
+   "hact_area": "people"
+  },
+  {
+   "code": "01.5.1",
+   "activity": "Run reception and drop-in sessions",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "01.5.2",
+   "activity": "Book appointments with specialist officers",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "01.5.3",
+   "activity": "Process post and documents received",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "01.5.4",
+   "activity": "Visit customers unable to use other channels",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "01.6.1",
+   "activity": "Triage out-of-hours emergencies",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "01.6.2",
+   "activity": "Dispatch emergency contractors",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "01.6.3",
+   "activity": "Hand over overnight incidents to day teams",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "01.7.1",
+   "activity": "Arrange interpreters and translation",
+   "coverage": "exchange",
+   "hact_area": "people"
+  },
+  {
+   "code": "01.7.2",
+   "activity": "Provide information in accessible formats",
+   "coverage": "exchange",
+   "hact_area": "people"
+  },
+  {
+   "code": "01.7.3",
+   "activity": "Maintain accessible communication standards",
+   "coverage": "exchange",
+   "hact_area": "people"
+  },
+  {
+   "code": "01.8.1",
+   "activity": "Run transactional satisfaction surveys",
+   "coverage": "exchange",
+   "hact_area": "feedback"
+  },
+  {
+   "code": "01.8.2",
+   "activity": "Analyse contact drivers and failure demand",
+   "coverage": "exchange",
+   "hact_area": "feedback"
+  },
+  {
+   "code": "01.8.3",
+   "activity": "Report customer service performance",
+   "coverage": "exchange",
+   "hact_area": "feedback"
+  },
+  {
+   "code": "01.8.4",
+   "activity": "Record and share compliments and feedback",
+   "coverage": "exchange",
+   "hact_area": "feedback"
+  },
+  {
+   "code": "02.1.1",
+   "activity": "Receive and process local authority nominations",
+   "coverage": "exchange",
+   "hact_area": "people"
+  },
+  {
+   "code": "02.1.2",
+   "activity": "Assess housing applications and eligibility",
+   "coverage": "exchange",
+   "hact_area": "people"
+  },
+  {
+   "code": "02.1.3",
+   "activity": "Maintain the housing register",
+   "coverage": "exchange",
+   "hact_area": "people"
+  },
+  {
+   "code": "02.1.4",
+   "activity": "Review and close inactive applications",
+   "coverage": "exchange",
+   "hact_area": "people"
+  },
+  {
+   "code": "02.2.1",
+   "activity": "Prepare property adverts",
+   "coverage": "exchange",
+   "hact_area": "people"
+  },
+  {
+   "code": "02.2.2",
+   "activity": "Publish properties on choice-based lettings schemes",
+   "coverage": "exchange",
+   "hact_area": "people"
+  },
+  {
+   "code": "02.2.3",
+   "activity": "Shortlist applicants against the allocations policy",
+   "coverage": "exchange",
+   "hact_area": "people"
+  },
+  {
+   "code": "02.2.4",
+   "activity": "Verify bidder priority and banding",
+   "coverage": "exchange",
+   "hact_area": "people"
+  },
+  {
+   "code": "02.3.1",
+   "activity": "Verify applicant identity and right to rent",
+   "coverage": "exchange",
+   "hact_area": "several"
+  },
+  {
+   "code": "02.3.2",
+   "activity": "Carry out affordability and income checks",
+   "coverage": "exchange",
+   "hact_area": "several"
+  },
+  {
+   "code": "02.3.3",
+   "activity": "Assess support needs and tenancy readiness",
+   "coverage": "exchange",
+   "hact_area": "several"
+  },
+  {
+   "code": "02.3.4",
+   "activity": "Obtain references and previous landlord history",
+   "coverage": "exchange",
+   "hact_area": "several"
+  },
+  {
+   "code": "02.4.1",
+   "activity": "Arrange accompanied viewings",
+   "coverage": "exchange",
+   "hact_area": "people"
+  },
+  {
+   "code": "02.4.2",
+   "activity": "Make and record formal offers",
+   "coverage": "exchange",
+   "hact_area": "people"
+  },
+  {
+   "code": "02.4.3",
+   "activity": "Manage refusals and re-offers",
+   "coverage": "exchange",
+   "hact_area": "people"
+  },
+  {
+   "code": "02.4.4",
+   "activity": "Handle offer appeals and reviews",
+   "coverage": "exchange",
+   "hact_area": "people"
+  },
+  {
+   "code": "02.5.1",
+   "activity": "Prepare tenancy agreement and welcome pack",
+   "coverage": "exchange",
+   "hact_area": "people"
+  },
+  {
+   "code": "02.5.2",
+   "activity": "Conduct sign-up meeting",
+   "coverage": "exchange",
+   "hact_area": "people"
+  },
+  {
+   "code": "02.5.3",
+   "activity": "Set up rent account and payment method",
+   "coverage": "exchange",
+   "hact_area": "people"
+  },
+  {
+   "code": "02.5.4",
+   "activity": "Notify utilities and council tax of new tenancy",
+   "coverage": "exchange",
+   "hact_area": "people"
+  },
+  {
+   "code": "02.6.1",
+   "activity": "Carry out new tenancy visit",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "02.6.2",
+   "activity": "Resolve early tenancy issues",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "02.6.3",
+   "activity": "Check new tenant satisfaction after six weeks",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "02.7.1",
+   "activity": "Process mutual exchange applications",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "02.7.2",
+   "activity": "Inspect properties for mutual exchange",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "02.7.3",
+   "activity": "Manage internal transfer and management move requests",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "02.7.4",
+   "activity": "Carry out exchange checks with other landlords",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "02.8.1",
+   "activity": "Maintain allocations and lettings policy",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "02.8.2",
+   "activity": "Monitor relet times and lettings outcomes",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "02.8.3",
+   "activity": "Agree and review local lettings plans",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "03.1.1",
+   "activity": "Receive and acknowledge notice to end tenancy",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "03.1.2",
+   "activity": "Carry out pre-termination inspection",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "03.1.3",
+   "activity": "Agree recharges and clearance with outgoing tenant",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "03.1.4",
+   "activity": "Collect keys and confirm end of tenancy",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "03.2.1",
+   "activity": "Inspect empty property",
+   "coverage": "exchange",
+   "hact_area": "homes"
+  },
+  {
+   "code": "03.2.2",
+   "activity": "Specify works against the lettable standard",
+   "coverage": "exchange",
+   "hact_area": "homes"
+  },
+  {
+   "code": "03.2.3",
+   "activity": "Estimate void works cost",
+   "coverage": "exchange",
+   "hact_area": "homes"
+  },
+  {
+   "code": "03.3.1",
+   "activity": "Raise and issue void works orders",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "03.3.2",
+   "activity": "Monitor contractor progress on voids",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "03.3.3",
+   "activity": "Manage major void works",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "03.3.4",
+   "activity": "Agree variations to void works",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "03.4.1",
+   "activity": "Complete void gas and electrical safety checks",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "03.4.2",
+   "activity": "Commission asbestos surveys for void works",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "03.4.3",
+   "activity": "Secure empty properties",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "03.4.4",
+   "activity": "Clear items left in empty homes",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "03.5.1",
+   "activity": "Carry out post-works void inspection",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "03.5.2",
+   "activity": "Confirm lettable standard and hand over to lettings",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "03.5.3",
+   "activity": "Update property attributes and EPC data",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "03.5.4",
+   "activity": "Manage void utility accounts and meter readings",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "03.5.5",
+   "activity": "Notify council tax of empty periods",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "03.6.1",
+   "activity": "Track void durations and costs",
+   "coverage": "exchange",
+   "hact_area": "people"
+  },
+  {
+   "code": "03.6.2",
+   "activity": "Analyse void causes and recurring defects",
+   "coverage": "exchange",
+   "hact_area": "people"
+  },
+  {
+   "code": "03.6.3",
+   "activity": "Report rent loss from voids",
+   "coverage": "exchange",
+   "hact_area": "people"
+  },
+  {
+   "code": "03.6.4",
+   "activity": "Agree void targets with contractors",
+   "coverage": "exchange",
+   "hact_area": "people"
+  },
+  {
+   "code": "04.1.1",
+   "activity": "Manage starter tenancy reviews",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "04.1.2",
+   "activity": "Manage fixed-term tenancy reviews",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "04.1.3",
+   "activity": "Extend or end probationary tenancies",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "04.1.4",
+   "activity": "Maintain tenancy agreement templates",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "04.2.1",
+   "activity": "Process succession requests",
+   "coverage": "exchange",
+   "hact_area": "money"
+  },
+  {
+   "code": "04.2.2",
+   "activity": "Process assignments and joint-to-sole changes",
+   "coverage": "exchange",
+   "hact_area": "money"
+  },
+  {
+   "code": "04.2.3",
+   "activity": "Update household composition",
+   "coverage": "exchange",
+   "hact_area": "money"
+  },
+  {
+   "code": "04.2.4",
+   "activity": "Approve lodgers and subletting of rooms",
+   "coverage": "exchange",
+   "hact_area": "money"
+  },
+  {
+   "code": "04.3.1",
+   "activity": "Investigate tenancy breaches",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "04.3.2",
+   "activity": "Issue warnings and agreements",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "04.3.3",
+   "activity": "Serve notices for breach",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "04.3.4",
+   "activity": "Prepare breach cases for court",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "04.4.1",
+   "activity": "Investigate subletting and fraud referrals",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "04.4.2",
+   "activity": "Carry out tenancy audits",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "04.4.3",
+   "activity": "Recover unlawfully occupied properties",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "04.4.4",
+   "activity": "Run data-matching exercises",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "04.5.1",
+   "activity": "Process requests for tenant alterations",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "04.5.2",
+   "activity": "Process pet and parking permissions",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "04.5.3",
+   "activity": "Inspect completed tenant alterations",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "04.5.4",
+   "activity": "Remove unauthorised alterations",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "04.6.1",
+   "activity": "Investigate suspected abandonment",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "04.6.2",
+   "activity": "End tenancies following a death",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "04.6.3",
+   "activity": "Liaise with next of kin and executors",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "04.6.4",
+   "activity": "Clear and secure the property",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "04.7.1",
+   "activity": "Plan patch officer caseloads",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "04.7.2",
+   "activity": "Carry out tenancy visits",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "04.7.3",
+   "activity": "Record visit outcomes and household data",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "04.7.4",
+   "activity": "Provide tenancy advice and information",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "04.8.1",
+   "activity": "Obtain possession orders",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "04.8.2",
+   "activity": "Apply for bailiff warrants",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "04.8.3",
+   "activity": "Carry out eviction and secure the property",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "05.1.1",
+   "activity": "Carry out scheduled estate inspections",
+   "coverage": "none",
+   "hact_area": "none"
+  },
+  {
+   "code": "05.1.2",
+   "activity": "Record and action estate defects",
+   "coverage": "none",
+   "hact_area": "none"
+  },
+  {
+   "code": "05.1.3",
+   "activity": "Run resident estate walkabouts",
+   "coverage": "none",
+   "hact_area": "none"
+  },
+  {
+   "code": "05.1.4",
+   "activity": "Publish estate inspection results to residents",
+   "coverage": "none",
+   "hact_area": "none"
+  },
+  {
+   "code": "05.2.1",
+   "activity": "Schedule communal cleaning",
+   "coverage": "none",
+   "hact_area": "none"
+  },
+  {
+   "code": "05.2.2",
+   "activity": "Monitor cleaning quality",
+   "coverage": "none",
+   "hact_area": "none"
+  },
+  {
+   "code": "05.2.3",
+   "activity": "Manage caretaking rotas",
+   "coverage": "none",
+   "hact_area": "none"
+  },
+  {
+   "code": "05.2.4",
+   "activity": "Arrange deep cleans and graffiti removal",
+   "coverage": "none",
+   "hact_area": "none"
+  },
+  {
+   "code": "05.3.1",
+   "activity": "Schedule grounds maintenance",
+   "coverage": "none",
+   "hact_area": "none"
+  },
+  {
+   "code": "05.3.2",
+   "activity": "Monitor grounds contractor quality",
+   "coverage": "none",
+   "hact_area": "none"
+  },
+  {
+   "code": "05.3.3",
+   "activity": "Manage tree surveys and works",
+   "coverage": "none",
+   "hact_area": "none"
+  },
+  {
+   "code": "05.4.1",
+   "activity": "Manage bin stores and waste contracts",
+   "coverage": "none",
+   "hact_area": "none"
+  },
+  {
+   "code": "05.4.2",
+   "activity": "Remove fly-tipping and bulky items",
+   "coverage": "none",
+   "hact_area": "none"
+  },
+  {
+   "code": "05.4.3",
+   "activity": "Recharge waste removal costs",
+   "coverage": "none",
+   "hact_area": "none"
+  },
+  {
+   "code": "05.5.1",
+   "activity": "Manage community room bookings",
+   "coverage": "none",
+   "hact_area": "none"
+  },
+  {
+   "code": "05.5.2",
+   "activity": "Maintain communal facilities",
+   "coverage": "none",
+   "hact_area": "none"
+  },
+  {
+   "code": "05.5.3",
+   "activity": "Manage door entry and fob access",
+   "coverage": "none",
+   "hact_area": "none"
+  },
+  {
+   "code": "05.5.4",
+   "activity": "Inspect play areas",
+   "coverage": "none",
+   "hact_area": "none"
+  },
+  {
+   "code": "05.6.1",
+   "activity": "Manage garage lettings",
+   "coverage": "none",
+   "hact_area": "none"
+  },
+  {
+   "code": "05.6.2",
+   "activity": "Manage parking permits and enforcement",
+   "coverage": "none",
+   "hact_area": "none"
+  },
+  {
+   "code": "05.6.3",
+   "activity": "Remove abandoned vehicles",
+   "coverage": "none",
+   "hact_area": "none"
+  },
+  {
+   "code": "05.6.4",
+   "activity": "Manage visitor parking",
+   "coverage": "none",
+   "hact_area": "none"
+  },
+  {
+   "code": "05.7.1",
+   "activity": "Log pest control requests",
+   "coverage": "none",
+   "hact_area": "none"
+  },
+  {
+   "code": "05.7.2",
+   "activity": "Arrange pest treatments",
+   "coverage": "none",
+   "hact_area": "none"
+  },
+  {
+   "code": "05.7.3",
+   "activity": "Prevent recurring infestations",
+   "coverage": "none",
+   "hact_area": "none"
+  },
+  {
+   "code": "05.8.1",
+   "activity": "Identify community needs",
+   "coverage": "none",
+   "hact_area": "none"
+  },
+  {
+   "code": "05.8.2",
+   "activity": "Deliver community projects and grants",
+   "coverage": "none",
+   "hact_area": "none"
+  },
+  {
+   "code": "05.8.3",
+   "activity": "Manage local partnerships",
+   "coverage": "none",
+   "hact_area": "none"
+  },
+  {
+   "code": "05.8.4",
+   "activity": "Measure social value",
+   "coverage": "none",
+   "hact_area": "none"
+  },
+  {
+   "code": "05.8.5",
+   "activity": "Apply for external community funding",
+   "coverage": "none",
+   "hact_area": "none"
+  },
+  {
+   "code": "06.1.1",
+   "activity": "Receive and log ASB reports",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "06.1.2",
+   "activity": "Risk-assess victims and cases",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "06.1.3",
+   "activity": "Categorise cases and set response targets",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "06.1.4",
+   "activity": "Close cases and record outcomes",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "06.2.1",
+   "activity": "Gather evidence and witness statements",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "06.2.2",
+   "activity": "Interview alleged perpetrators",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "06.2.3",
+   "activity": "Review noise monitoring and CCTV evidence",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "06.2.4",
+   "activity": "Maintain case action plans",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "06.3.1",
+   "activity": "Agree support plans with victims",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "06.3.2",
+   "activity": "Keep complainants updated",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "06.3.3",
+   "activity": "Refer to victim support services",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "06.3.4",
+   "activity": "Survey complainant satisfaction",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "06.4.1",
+   "activity": "Issue warning letters",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "06.4.2",
+   "activity": "Agree acceptable behaviour contracts",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "06.4.3",
+   "activity": "Arrange mediation",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "06.4.4",
+   "activity": "Carry out joint visits with police",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "06.5.1",
+   "activity": "Apply for injunctions",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "06.5.2",
+   "activity": "Seek closure orders",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "06.5.3",
+   "activity": "Pursue possession on ASB grounds",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "06.5.4",
+   "activity": "Monitor and enforce court orders",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "06.6.1",
+   "activity": "Attend community safety partnership meetings",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "06.6.2",
+   "activity": "Share information with police and council",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "06.6.3",
+   "activity": "Manage ASB case reviews",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "06.6.4",
+   "activity": "Coordinate with youth services and community groups",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "06.7.1",
+   "activity": "Respond to hate crime reports",
+   "coverage": "exchange",
+   "hact_area": "people"
+  },
+  {
+   "code": "06.7.2",
+   "activity": "Respond to domestic abuse disclosures",
+   "coverage": "exchange",
+   "hact_area": "people"
+  },
+  {
+   "code": "06.7.3",
+   "activity": "Arrange management transfers and sanctuary measures",
+   "coverage": "exchange",
+   "hact_area": "people"
+  },
+  {
+   "code": "06.7.4",
+   "activity": "Refer high-risk cases to MARAC",
+   "coverage": "exchange",
+   "hact_area": "people"
+  },
+  {
+   "code": "07.1.1",
+   "activity": "Post rent and service charge debits",
+   "coverage": "exchange",
+   "hact_area": "several"
+  },
+  {
+   "code": "07.1.2",
+   "activity": "Allocate payments to accounts",
+   "coverage": "exchange",
+   "hact_area": "several"
+  },
+  {
+   "code": "07.1.3",
+   "activity": "Process adjustments and refunds",
+   "coverage": "exchange",
+   "hact_area": "several"
+  },
+  {
+   "code": "07.1.4",
+   "activity": "Reconcile rent accounts",
+   "coverage": "exchange",
+   "hact_area": "several"
+  },
+  {
+   "code": "07.2.1",
+   "activity": "Set up direct debits",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "07.2.2",
+   "activity": "Manage payment cards and channels",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "07.2.3",
+   "activity": "Process failed payments",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "07.2.4",
+   "activity": "Monitor payment channel costs",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "07.3.1",
+   "activity": "Identify tenants at risk before arrears build",
+   "coverage": "exchange",
+   "hact_area": "several"
+  },
+  {
+   "code": "07.3.2",
+   "activity": "Contact new tenants at risk",
+   "coverage": "exchange",
+   "hact_area": "several"
+  },
+  {
+   "code": "07.3.3",
+   "activity": "Run predictive arrears analysis",
+   "coverage": "exchange",
+   "hact_area": "several"
+  },
+  {
+   "code": "07.3.4",
+   "activity": "Support residents moving onto Universal Credit",
+   "coverage": "exchange",
+   "hact_area": "several"
+  },
+  {
+   "code": "07.4.1",
+   "activity": "Contact tenants in arrears",
+   "coverage": "exchange",
+   "hact_area": "money"
+  },
+  {
+   "code": "07.4.2",
+   "activity": "Agree repayment arrangements",
+   "coverage": "exchange",
+   "hact_area": "money"
+  },
+  {
+   "code": "07.4.3",
+   "activity": "Monitor arrangements",
+   "coverage": "exchange",
+   "hact_area": "money"
+  },
+  {
+   "code": "07.4.4",
+   "activity": "Escalate arrears cases",
+   "coverage": "exchange",
+   "hact_area": "money"
+  },
+  {
+   "code": "07.4.5",
+   "activity": "Segment arrears caseloads and prioritise contact",
+   "coverage": "exchange",
+   "hact_area": "money"
+  },
+  {
+   "code": "07.5.1",
+   "activity": "Verify Universal Credit housing costs",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "07.5.2",
+   "activity": "Apply for managed payments to landlord",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "07.5.3",
+   "activity": "Reconcile Housing Benefit schedules",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "07.5.4",
+   "activity": "Process third-party deductions",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "07.5.5",
+   "activity": "Challenge Housing Benefit overpayments",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "07.6.1",
+   "activity": "Serve notices for arrears",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "07.6.2",
+   "activity": "Prepare possession claims",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "07.6.3",
+   "activity": "Attend court hearings",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "07.6.4",
+   "activity": "Enforce suspended possession orders",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "07.7.1",
+   "activity": "Pursue former tenant arrears",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "07.7.2",
+   "activity": "Raise and collect recharges",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "07.7.3",
+   "activity": "Write off irrecoverable debt",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "07.7.4",
+   "activity": "Instruct debt collection agencies",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "07.8.1",
+   "activity": "Calculate annual rent increase",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "07.8.2",
+   "activity": "Apply rent standard and caps",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "07.8.3",
+   "activity": "Issue rent increase notices",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "07.8.4",
+   "activity": "Set rents for new lettings",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "07.9.1",
+   "activity": "Calculate service charge estimates",
+   "coverage": "exchange",
+   "hact_area": "money"
+  },
+  {
+   "code": "07.9.2",
+   "activity": "Reconcile estimates with actuals",
+   "coverage": "exchange",
+   "hact_area": "money"
+  },
+  {
+   "code": "07.9.3",
+   "activity": "Issue service charge statements and credits",
+   "coverage": "exchange",
+   "hact_area": "money"
+  },
+  {
+   "code": "07.9.4",
+   "activity": "Identify service charges eligible for Housing Benefit",
+   "coverage": "exchange",
+   "hact_area": "money"
+  },
+  {
+   "code": "08.1.1",
+   "activity": "Carry out benefit checks",
+   "coverage": "exchange",
+   "hact_area": "people"
+  },
+  {
+   "code": "08.1.2",
+   "activity": "Support benefit applications",
+   "coverage": "exchange",
+   "hact_area": "people"
+  },
+  {
+   "code": "08.1.3",
+   "activity": "Provide budgeting advice",
+   "coverage": "exchange",
+   "hact_area": "people"
+  },
+  {
+   "code": "08.1.4",
+   "activity": "Refer to debt advice services",
+   "coverage": "exchange",
+   "hact_area": "people"
+  },
+  {
+   "code": "08.1.5",
+   "activity": "Administer hardship funds",
+   "coverage": "exchange",
+   "hact_area": "people"
+  },
+  {
+   "code": "08.1.6",
+   "activity": "Provide fuel vouchers",
+   "coverage": "exchange",
+   "hact_area": "people"
+  },
+  {
+   "code": "08.1.7",
+   "activity": "Advise on energy use",
+   "coverage": "exchange",
+   "hact_area": "people"
+  },
+  {
+   "code": "08.1.8",
+   "activity": "Run financial inclusion campaigns",
+   "coverage": "exchange",
+   "hact_area": "people"
+  },
+  {
+   "code": "08.1.9",
+   "activity": "Promote home contents insurance",
+   "coverage": "exchange",
+   "hact_area": "people"
+  },
+  {
+   "code": "08.2.1",
+   "activity": "Identify and raise safeguarding concerns",
+   "coverage": "exchange",
+   "hact_area": "people"
+  },
+  {
+   "code": "08.2.2",
+   "activity": "Make safeguarding referrals",
+   "coverage": "exchange",
+   "hact_area": "people"
+  },
+  {
+   "code": "08.2.3",
+   "activity": "Manage safeguarding cases",
+   "coverage": "exchange",
+   "hact_area": "people"
+  },
+  {
+   "code": "08.2.4",
+   "activity": "Train colleagues on safeguarding",
+   "coverage": "exchange",
+   "hact_area": "people"
+  },
+  {
+   "code": "08.3.1",
+   "activity": "Assess support needs",
+   "coverage": "exchange",
+   "hact_area": "several"
+  },
+  {
+   "code": "08.3.2",
+   "activity": "Maintain support plans",
+   "coverage": "exchange",
+   "hact_area": "several"
+  },
+  {
+   "code": "08.3.3",
+   "activity": "Coordinate with health and social care",
+   "coverage": "exchange",
+   "hact_area": "several"
+  },
+  {
+   "code": "08.3.4",
+   "activity": "Review vulnerability records",
+   "coverage": "exchange",
+   "hact_area": "several"
+  },
+  {
+   "code": "08.4.1",
+   "activity": "Deliver employment support",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "08.4.2",
+   "activity": "Run training and digital inclusion programmes",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "08.4.3",
+   "activity": "Manage resident apprenticeships",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "08.4.4",
+   "activity": "Track employment outcomes",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "08.5.1",
+   "activity": "Respond to mental health crises",
+   "coverage": "exchange",
+   "hact_area": "several"
+  },
+  {
+   "code": "08.5.2",
+   "activity": "Coordinate multi-agency support",
+   "coverage": "exchange",
+   "hact_area": "several"
+  },
+  {
+   "code": "08.5.3",
+   "activity": "Refer to specialist services",
+   "coverage": "exchange",
+   "hact_area": "several"
+  },
+  {
+   "code": "08.5.4",
+   "activity": "Hold multi-agency case conferences",
+   "coverage": "exchange",
+   "hact_area": "several"
+  },
+  {
+   "code": "08.6.1",
+   "activity": "Identify hoarding cases",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "08.6.2",
+   "activity": "Agree hoarding intervention plans",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "08.6.3",
+   "activity": "Coordinate clearance and support",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "08.7.1",
+   "activity": "Receive adaptation requests and OT assessments",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "08.7.2",
+   "activity": "Approve and order adaptations",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "08.7.3",
+   "activity": "Install minor adaptations",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "08.7.4",
+   "activity": "Manage Disabled Facilities Grant cases",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "08.7.5",
+   "activity": "Inspect completed adaptations",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "09.1.1",
+   "activity": "Carry out wellbeing checks",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "09.1.2",
+   "activity": "Manage scheme communal facilities",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "09.1.3",
+   "activity": "Run social activities",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "09.1.4",
+   "activity": "Carry out scheme health and safety checks",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "09.2.1",
+   "activity": "Manage referrals to supported schemes",
+   "coverage": "exchange",
+   "hact_area": "people"
+  },
+  {
+   "code": "09.2.2",
+   "activity": "Deliver key working and support plans",
+   "coverage": "exchange",
+   "hact_area": "people"
+  },
+  {
+   "code": "09.2.3",
+   "activity": "Plan move-on",
+   "coverage": "exchange",
+   "hact_area": "people"
+  },
+  {
+   "code": "09.2.4",
+   "activity": "Assess referral risk and suitability",
+   "coverage": "exchange",
+   "hact_area": "people"
+  },
+  {
+   "code": "09.3.1",
+   "activity": "Manage commissioned support contracts",
+   "coverage": "exchange",
+   "hact_area": "people"
+  },
+  {
+   "code": "09.3.2",
+   "activity": "Report outcomes to commissioners",
+   "coverage": "exchange",
+   "hact_area": "people"
+  },
+  {
+   "code": "09.3.3",
+   "activity": "Bid for support contracts",
+   "coverage": "exchange",
+   "hact_area": "people"
+  },
+  {
+   "code": "09.4.1",
+   "activity": "Monitor alarm calls",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "09.4.2",
+   "activity": "Install and maintain telecare equipment",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "09.4.3",
+   "activity": "Respond to alarm activations",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "09.4.4",
+   "activity": "Migrate alarm equipment to digital lines",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "09.5.1",
+   "activity": "Coordinate with care providers",
+   "coverage": "exchange",
+   "hact_area": "people"
+  },
+  {
+   "code": "09.5.2",
+   "activity": "Manage extra care allocations",
+   "coverage": "exchange",
+   "hact_area": "people"
+  },
+  {
+   "code": "09.5.3",
+   "activity": "Manage care and support charges",
+   "coverage": "exchange",
+   "hact_area": "people"
+  },
+  {
+   "code": "09.5.4",
+   "activity": "Review care quality with providers",
+   "coverage": "exchange",
+   "hact_area": "people"
+  },
+  {
+   "code": "09.6.1",
+   "activity": "Oversee managing agents",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "09.6.2",
+   "activity": "Audit managing agent compliance",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "09.6.3",
+   "activity": "Manage leases with support providers",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "09.7.1",
+   "activity": "Evidence enhanced Housing Benefit claims",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "09.7.2",
+   "activity": "Maintain exempt accommodation standards",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "09.7.3",
+   "activity": "Report to local authorities",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "09.7.4",
+   "activity": "Evidence the support provided",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "10.1.1",
+   "activity": "Market shared ownership homes",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "10.1.2",
+   "activity": "Assess purchaser eligibility",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "10.1.3",
+   "activity": "Progress sales",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "10.1.4",
+   "activity": "Complete sales",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "10.1.5",
+   "activity": "Respond to sales enquiries",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "10.2.1",
+   "activity": "Process staircasing applications",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "10.2.2",
+   "activity": "Arrange valuations",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "10.2.3",
+   "activity": "Complete staircasing transactions",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "10.2.4",
+   "activity": "Calculate staircasing premiums",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "10.3.1",
+   "activity": "Manage resales and nominations",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "10.3.2",
+   "activity": "Process lease extensions",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "10.3.3",
+   "activity": "Respond to enfranchisement claims",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "10.4.1",
+   "activity": "Respond to leasehold enquiries",
+   "coverage": "exchange",
+   "hact_area": "money"
+  },
+  {
+   "code": "10.4.2",
+   "activity": "Issue pre-sale information packs",
+   "coverage": "exchange",
+   "hact_area": "money"
+  },
+  {
+   "code": "10.4.3",
+   "activity": "Process leaseholder consents",
+   "coverage": "exchange",
+   "hact_area": "money"
+  },
+  {
+   "code": "10.4.4",
+   "activity": "Investigate lease breaches",
+   "coverage": "exchange",
+   "hact_area": "money"
+  },
+  {
+   "code": "10.5.1",
+   "activity": "Issue notices of intention",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "10.5.2",
+   "activity": "Consider leaseholder observations",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "10.5.3",
+   "activity": "Issue estimates and award notices",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "10.5.4",
+   "activity": "Consult on long-term agreements",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "10.6.1",
+   "activity": "Prepare leasehold service charge budgets",
+   "coverage": "exchange",
+   "hact_area": "money"
+  },
+  {
+   "code": "10.6.2",
+   "activity": "Issue service charge demands",
+   "coverage": "exchange",
+   "hact_area": "money"
+  },
+  {
+   "code": "10.6.3",
+   "activity": "Respond to service charge challenges",
+   "coverage": "exchange",
+   "hact_area": "money"
+  },
+  {
+   "code": "10.6.4",
+   "activity": "Collect ground rent",
+   "coverage": "exchange",
+   "hact_area": "money"
+  },
+  {
+   "code": "10.6.5",
+   "activity": "Pursue leasehold arrears",
+   "coverage": "exchange",
+   "hact_area": "money"
+  },
+  {
+   "code": "10.6.6",
+   "activity": "Pursue forfeiture",
+   "coverage": "exchange",
+   "hact_area": "money"
+  },
+  {
+   "code": "10.6.7",
+   "activity": "Prepare year-end service charge accounts",
+   "coverage": "exchange",
+   "hact_area": "money"
+  },
+  {
+   "code": "10.7.1",
+   "activity": "Recover remediation costs",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "10.7.2",
+   "activity": "Issue building safety information",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "10.7.3",
+   "activity": "Apply leaseholder protections",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "10.7.4",
+   "activity": "Respond to leaseholder building safety queries",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "10.8.1",
+   "activity": "Receive and acknowledge Right to Buy and Right to Acquire applications",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "10.8.2",
+   "activity": "Check eligibility and calculate discount",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "10.8.3",
+   "activity": "Arrange valuations for Right to Buy sales",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "10.8.4",
+   "activity": "Issue offer notices",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "10.8.5",
+   "activity": "Complete Right to Buy and Right to Acquire sales",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "10.8.6",
+   "activity": "Recover discount on early resale",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "10.9.1",
+   "activity": "Market homes for outright sale",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "10.9.2",
+   "activity": "Progress outright sales",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "10.9.3",
+   "activity": "Let Rent to Buy homes",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "10.9.4",
+   "activity": "Manage Rent to Buy purchase options",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "11.1.1",
+   "activity": "Take repair reports",
+   "coverage": "exchange",
+   "hact_area": "homes"
+  },
+  {
+   "code": "11.1.2",
+   "activity": "Diagnose repair and determine trade",
+   "coverage": "exchange",
+   "hact_area": "homes"
+  },
+  {
+   "code": "11.1.3",
+   "activity": "Assign priority and target time",
+   "coverage": "exchange",
+   "hact_area": "homes"
+  },
+  {
+   "code": "11.1.4",
+   "activity": "Confirm landlord or tenant responsibility",
+   "coverage": "exchange",
+   "hact_area": "homes"
+  },
+  {
+   "code": "11.1.5",
+   "activity": "Capture photos and video of reported repairs",
+   "coverage": "exchange",
+   "hact_area": "homes"
+  },
+  {
+   "code": "11.2.1",
+   "activity": "Book repair appointments",
+   "coverage": "exchange",
+   "hact_area": "homes"
+  },
+  {
+   "code": "11.2.2",
+   "activity": "Optimise operative schedules",
+   "coverage": "exchange",
+   "hact_area": "homes"
+  },
+  {
+   "code": "11.2.3",
+   "activity": "Send appointment reminders",
+   "coverage": "exchange",
+   "hact_area": "homes"
+  },
+  {
+   "code": "11.2.4",
+   "activity": "Rearrange missed appointments",
+   "coverage": "exchange",
+   "hact_area": "homes"
+  },
+  {
+   "code": "11.3.1",
+   "activity": "Attend and complete repairs",
+   "coverage": "exchange",
+   "hact_area": "homes"
+  },
+  {
+   "code": "11.3.2",
+   "activity": "Order materials and manage van stock",
+   "coverage": "exchange",
+   "hact_area": "homes"
+  },
+  {
+   "code": "11.3.3",
+   "activity": "Raise follow-on works",
+   "coverage": "exchange",
+   "hact_area": "homes"
+  },
+  {
+   "code": "11.3.4",
+   "activity": "Record job completion",
+   "coverage": "exchange",
+   "hact_area": "homes"
+  },
+  {
+   "code": "11.3.5",
+   "activity": "Monitor operative productivity",
+   "coverage": "exchange",
+   "hact_area": "homes"
+  },
+  {
+   "code": "11.4.1",
+   "activity": "Make safe emergency repairs",
+   "coverage": "exchange",
+   "hact_area": "homes"
+  },
+  {
+   "code": "11.4.2",
+   "activity": "Monitor emergency response times",
+   "coverage": "exchange",
+   "hact_area": "homes"
+  },
+  {
+   "code": "11.4.3",
+   "activity": "Manage major incidents such as floods and fires",
+   "coverage": "exchange",
+   "hact_area": "homes"
+  },
+  {
+   "code": "11.4.4",
+   "activity": "Arrange temporary accommodation during major incidents",
+   "coverage": "exchange",
+   "hact_area": "homes"
+  },
+  {
+   "code": "11.5.1",
+   "activity": "Triage damp and mould reports",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "11.5.2",
+   "activity": "Inspect and diagnose cause",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "11.5.3",
+   "activity": "Complete remedial works",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "11.5.4",
+   "activity": "Monitor against Awaab's Law timescales",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "11.5.5",
+   "activity": "Keep residents updated throughout damp cases",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "11.5.6",
+   "activity": "Refer homes for a retrofit assessment when damp has a fabric, heating or ventilation cause",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "11.6.1",
+   "activity": "Receive pre-action protocol letters",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "11.6.2",
+   "activity": "Inspect and schedule disrepair works",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "11.6.3",
+   "activity": "Manage claims to settlement",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "11.6.4",
+   "activity": "Analyse root causes of disrepair claims",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "11.7.1",
+   "activity": "Issue works orders to contractors",
+   "coverage": "exchange",
+   "hact_area": "homes"
+  },
+  {
+   "code": "11.7.2",
+   "activity": "Validate contractor invoices against schedule of rates",
+   "coverage": "exchange",
+   "hact_area": "homes"
+  },
+  {
+   "code": "11.7.3",
+   "activity": "Monitor contractor KPIs",
+   "coverage": "exchange",
+   "hact_area": "homes"
+  },
+  {
+   "code": "11.7.4",
+   "activity": "Approve subcontractors",
+   "coverage": "exchange",
+   "hact_area": "homes"
+  },
+  {
+   "code": "11.8.1",
+   "activity": "Carry out post-inspections",
+   "coverage": "exchange",
+   "hact_area": "homes"
+  },
+  {
+   "code": "11.8.2",
+   "activity": "Manage recalls and right-first-time",
+   "coverage": "exchange",
+   "hact_area": "homes"
+  },
+  {
+   "code": "11.8.3",
+   "activity": "Collect repairs satisfaction",
+   "coverage": "exchange",
+   "hact_area": "homes"
+  },
+  {
+   "code": "11.8.4",
+   "activity": "Analyse repeat repairs",
+   "coverage": "exchange",
+   "hact_area": "homes"
+  },
+  {
+   "code": "11.9.1",
+   "activity": "Identify rechargeable repairs",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "11.9.2",
+   "activity": "Calculate and raise recharges",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "11.9.3",
+   "activity": "Recover recharge debts",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "12.1.1",
+   "activity": "Schedule annual gas safety checks",
+   "coverage": "exchange",
+   "hact_area": "homes"
+  },
+  {
+   "code": "12.1.2",
+   "activity": "Manage access and no-access process",
+   "coverage": "exchange",
+   "hact_area": "homes"
+  },
+  {
+   "code": "12.1.3",
+   "activity": "Record gas safety certificates",
+   "coverage": "exchange",
+   "hact_area": "homes"
+  },
+  {
+   "code": "12.1.4",
+   "activity": "Manage gas servicing contractor",
+   "coverage": "exchange",
+   "hact_area": "homes"
+  },
+  {
+   "code": "12.1.5",
+   "activity": "Carry out gas cappings and uncappings",
+   "coverage": "exchange",
+   "hact_area": "homes"
+  },
+  {
+   "code": "12.2.1",
+   "activity": "Schedule electrical installation testing",
+   "coverage": "exchange",
+   "hact_area": "homes"
+  },
+  {
+   "code": "12.2.2",
+   "activity": "Action electrical remedial works",
+   "coverage": "exchange",
+   "hact_area": "homes"
+  },
+  {
+   "code": "12.2.3",
+   "activity": "Test communal electrics",
+   "coverage": "exchange",
+   "hact_area": "homes"
+  },
+  {
+   "code": "12.2.4",
+   "activity": "Record electrical certificates",
+   "coverage": "exchange",
+   "hact_area": "homes"
+  },
+  {
+   "code": "12.3.1",
+   "activity": "Commission fire risk assessments",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "12.3.2",
+   "activity": "Action fire risk assessment recommendations",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "12.3.3",
+   "activity": "Inspect fire doors",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "12.3.4",
+   "activity": "Maintain fire alarms and emergency lighting",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "12.3.5",
+   "activity": "Maintain fire-stopping and compartmentation",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "12.4.1",
+   "activity": "Maintain asbestos register",
+   "coverage": "exchange",
+   "hact_area": "homes"
+  },
+  {
+   "code": "12.4.2",
+   "activity": "Commission asbestos surveys",
+   "coverage": "exchange",
+   "hact_area": "homes"
+  },
+  {
+   "code": "12.4.3",
+   "activity": "Manage asbestos removal",
+   "coverage": "exchange",
+   "hact_area": "homes"
+  },
+  {
+   "code": "12.4.4",
+   "activity": "Re-inspect asbestos-containing materials",
+   "coverage": "exchange",
+   "hact_area": "homes"
+  },
+  {
+   "code": "12.5.1",
+   "activity": "Commission legionella risk assessments",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "12.5.2",
+   "activity": "Carry out water temperature monitoring",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "12.5.3",
+   "activity": "Manage water hygiene remedial actions",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "12.5.4",
+   "activity": "Inspect and clean water tanks",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "12.6.1",
+   "activity": "Schedule LOLER inspections",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "12.6.2",
+   "activity": "Manage lift servicing and breakdowns",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "12.6.3",
+   "activity": "Action lift inspection findings",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "12.6.4",
+   "activity": "Service stairlifts and hoists",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "12.7.1",
+   "activity": "Register higher-risk buildings",
+   "coverage": "exchange",
+   "hact_area": "homes"
+  },
+  {
+   "code": "12.7.2",
+   "activity": "Maintain safety case reports",
+   "coverage": "exchange",
+   "hact_area": "homes"
+  },
+  {
+   "code": "12.7.3",
+   "activity": "Maintain golden thread information",
+   "coverage": "exchange",
+   "hact_area": "homes"
+  },
+  {
+   "code": "12.7.4",
+   "activity": "Run resident engagement for higher-risk buildings",
+   "coverage": "exchange",
+   "hact_area": "homes"
+  },
+  {
+   "code": "12.7.5",
+   "activity": "Submit mandatory occurrence reports",
+   "coverage": "exchange",
+   "hact_area": "homes"
+  },
+  {
+   "code": "12.8.1",
+   "activity": "Install and test smoke and carbon monoxide alarms",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "12.8.2",
+   "activity": "Record alarm compliance",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "12.8.3",
+   "activity": "Fit alarms in empty homes before letting",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "12.9.1",
+   "activity": "Carry out HHSRS assessments",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "12.9.2",
+   "activity": "Remedy category 1 hazards",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "12.9.3",
+   "activity": "Train colleagues on hazard identification",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "12.10.1",
+   "activity": "Maintain compliance data and certificates",
+   "coverage": "exchange",
+   "hact_area": "homes"
+  },
+  {
+   "code": "12.10.2",
+   "activity": "Report compliance to board",
+   "coverage": "exchange",
+   "hact_area": "homes"
+  },
+  {
+   "code": "12.10.3",
+   "activity": "Audit compliance contractors",
+   "coverage": "exchange",
+   "hact_area": "homes"
+  },
+  {
+   "code": "12.10.4",
+   "activity": "Investigate compliance failures",
+   "coverage": "exchange",
+   "hact_area": "homes"
+  },
+  {
+   "code": "13.1.1",
+   "activity": "Plan stock condition surveys",
+   "coverage": "exchange",
+   "hact_area": "homes"
+  },
+  {
+   "code": "13.1.2",
+   "activity": "Carry out stock condition surveys",
+   "coverage": "exchange",
+   "hact_area": "homes"
+  },
+  {
+   "code": "13.1.3",
+   "activity": "Validate and load survey data",
+   "coverage": "exchange",
+   "hact_area": "homes"
+  },
+  {
+   "code": "13.1.4",
+   "activity": "Commission specialist structural surveys",
+   "coverage": "exchange",
+   "hact_area": "homes"
+  },
+  {
+   "code": "13.2.1",
+   "activity": "Maintain asset register and attributes",
+   "coverage": "exchange",
+   "hact_area": "several"
+  },
+  {
+   "code": "13.2.2",
+   "activity": "Maintain component lifecycle data",
+   "coverage": "exchange",
+   "hact_area": "several"
+  },
+  {
+   "code": "13.2.3",
+   "activity": "Maintain property hierarchy",
+   "coverage": "exchange",
+   "hact_area": "several"
+  },
+  {
+   "code": "13.2.4",
+   "activity": "Monitor property data quality",
+   "coverage": "exchange",
+   "hact_area": "several"
+  },
+  {
+   "code": "13.3.1",
+   "activity": "Develop 30-year investment plan",
+   "coverage": "exchange",
+   "hact_area": "homes"
+  },
+  {
+   "code": "13.3.2",
+   "activity": "Prioritise investment programmes",
+   "coverage": "exchange",
+   "hact_area": "homes"
+  },
+  {
+   "code": "13.3.3",
+   "activity": "Model investment scenarios",
+   "coverage": "exchange",
+   "hact_area": "homes"
+  },
+  {
+   "code": "13.3.4",
+   "activity": "Align investment plan with financial plan",
+   "coverage": "exchange",
+   "hact_area": "homes"
+  },
+  {
+   "code": "13.4.1",
+   "activity": "Programme planned component replacements",
+   "coverage": "exchange",
+   "hact_area": "homes"
+  },
+  {
+   "code": "13.4.2",
+   "activity": "Consult residents on planned works",
+   "coverage": "exchange",
+   "hact_area": "homes"
+  },
+  {
+   "code": "13.4.3",
+   "activity": "Manage planned works contractors",
+   "coverage": "exchange",
+   "hact_area": "homes"
+  },
+  {
+   "code": "13.4.4",
+   "activity": "Hand over completed planned works",
+   "coverage": "exchange",
+   "hact_area": "homes"
+  },
+  {
+   "code": "13.4.5",
+   "activity": "Carry out pre-works surveys",
+   "coverage": "exchange",
+   "hact_area": "homes"
+  },
+  {
+   "code": "13.5.1",
+   "activity": "Schedule cyclical decorations",
+   "coverage": "exchange",
+   "hact_area": "homes"
+  },
+  {
+   "code": "13.5.2",
+   "activity": "Schedule gutter clearance and roof inspections",
+   "coverage": "exchange",
+   "hact_area": "homes"
+  },
+  {
+   "code": "13.6.1",
+   "activity": "Assess energy performance",
+   "coverage": "exchange",
+   "hact_area": "reporting"
+  },
+  {
+   "code": "13.6.2",
+   "activity": "Plan retrofit programmes",
+   "coverage": "exchange",
+   "hact_area": "reporting"
+  },
+  {
+   "code": "13.6.3",
+   "activity": "Bid for decarbonisation funding",
+   "coverage": "exchange",
+   "hact_area": "reporting"
+  },
+  {
+   "code": "13.6.4",
+   "activity": "Monitor post-retrofit performance",
+   "coverage": "exchange",
+   "hact_area": "reporting"
+  },
+  {
+   "code": "13.6.5",
+   "activity": "Engage residents on retrofit",
+   "coverage": "exchange",
+   "hact_area": "reporting"
+  },
+  {
+   "code": "13.6.6",
+   "activity": "Commission retrofit assessment, coordination and design (PAS 2035)",
+   "coverage": "exchange",
+   "hact_area": "reporting"
+  },
+  {
+   "code": "13.6.7",
+   "activity": "Manage retrofit installers and their compliance evidence (PAS 2030)",
+   "coverage": "nearby",
+   "hact_area": "reporting"
+  },
+  {
+   "code": "13.6.8",
+   "activity": "Deliver and report on grant-funded retrofit",
+   "coverage": "exchange",
+   "hact_area": "reporting"
+  },
+  {
+   "code": "13.6.9",
+   "activity": "Monitor homes with sensors for temperature, humidity and air quality",
+   "coverage": "nearby",
+   "hact_area": "reporting"
+  },
+  {
+   "code": "13.7.1",
+   "activity": "Evaluate asset performance",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "13.7.2",
+   "activity": "Identify homes for disposal or regeneration",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "13.7.3",
+   "activity": "Maintain asset management strategy",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "13.7.4",
+   "activity": "Carry out option appraisals for poor-performing homes",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "13.8.1",
+   "activity": "Develop regeneration masterplans",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "13.8.2",
+   "activity": "Consult residents on regeneration",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "13.8.3",
+   "activity": "Manage decanting and rehousing",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "13.8.4",
+   "activity": "Manage leaseholder buybacks",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "13.9.1",
+   "activity": "Appraise stock acquisitions",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "13.9.2",
+   "activity": "Manage property disposals",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "13.9.3",
+   "activity": "Manage stock transfers",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "13.10.1",
+   "activity": "Let commercial units",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "13.10.2",
+   "activity": "Manage commercial leases",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "13.10.3",
+   "activity": "Collect commercial rent and charges",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "13.10.4",
+   "activity": "Arrange repairs to commercial property",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "14.1.1",
+   "activity": "Receive and log complaints",
+   "coverage": "exchange",
+   "hact_area": "feedback"
+  },
+  {
+   "code": "14.1.2",
+   "activity": "Acknowledge and assess complaints",
+   "coverage": "exchange",
+   "hact_area": "feedback"
+  },
+  {
+   "code": "14.1.3",
+   "activity": "Investigate stage 1 complaints",
+   "coverage": "exchange",
+   "hact_area": "feedback"
+  },
+  {
+   "code": "14.1.4",
+   "activity": "Issue stage 1 responses",
+   "coverage": "exchange",
+   "hact_area": "feedback"
+  },
+  {
+   "code": "14.1.5",
+   "activity": "Agree complaint extensions with residents",
+   "coverage": "exchange",
+   "hact_area": "feedback"
+  },
+  {
+   "code": "14.2.1",
+   "activity": "Review escalation requests",
+   "coverage": "exchange",
+   "hact_area": "feedback"
+  },
+  {
+   "code": "14.2.2",
+   "activity": "Investigate stage 2 complaints",
+   "coverage": "exchange",
+   "hact_area": "feedback"
+  },
+  {
+   "code": "14.2.3",
+   "activity": "Issue final responses",
+   "coverage": "exchange",
+   "hact_area": "feedback"
+  },
+  {
+   "code": "14.3.1",
+   "activity": "Respond to Ombudsman information requests",
+   "coverage": "exchange",
+   "hact_area": "feedback"
+  },
+  {
+   "code": "14.3.2",
+   "activity": "Implement Ombudsman determinations",
+   "coverage": "exchange",
+   "hact_area": "feedback"
+  },
+  {
+   "code": "14.3.3",
+   "activity": "Publish self-assessment against the Complaint Handling Code",
+   "coverage": "exchange",
+   "hact_area": "feedback"
+  },
+  {
+   "code": "14.4.1",
+   "activity": "Calculate compensation",
+   "coverage": "exchange",
+   "hact_area": "feedback"
+  },
+  {
+   "code": "14.4.2",
+   "activity": "Approve and pay remedies",
+   "coverage": "exchange",
+   "hact_area": "feedback"
+  },
+  {
+   "code": "14.4.3",
+   "activity": "Track remedy actions",
+   "coverage": "exchange",
+   "hact_area": "feedback"
+  },
+  {
+   "code": "14.4.4",
+   "activity": "Record goodwill payments",
+   "coverage": "exchange",
+   "hact_area": "feedback"
+  },
+  {
+   "code": "14.5.1",
+   "activity": "Analyse complaint themes",
+   "coverage": "exchange",
+   "hact_area": "feedback"
+  },
+  {
+   "code": "14.5.2",
+   "activity": "Implement service improvements",
+   "coverage": "exchange",
+   "hact_area": "feedback"
+  },
+  {
+   "code": "14.5.3",
+   "activity": "Report learning to board",
+   "coverage": "exchange",
+   "hact_area": "feedback"
+  },
+  {
+   "code": "14.5.4",
+   "activity": "Track improvement actions to completion",
+   "coverage": "exchange",
+   "hact_area": "feedback"
+  },
+  {
+   "code": "14.6.1",
+   "activity": "Recruit involved residents",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "14.6.2",
+   "activity": "Support resident panels and scrutiny groups",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "14.6.3",
+   "activity": "Run resident consultations",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "14.6.4",
+   "activity": "Respond to scrutiny recommendations",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "14.6.5",
+   "activity": "Report the impact of resident involvement",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "14.7.1",
+   "activity": "Run TSM perception survey",
+   "coverage": "exchange",
+   "hact_area": "feedback"
+  },
+  {
+   "code": "14.7.2",
+   "activity": "Calculate TSM results",
+   "coverage": "exchange",
+   "hact_area": "feedback"
+  },
+  {
+   "code": "14.7.3",
+   "activity": "Publish TSM results",
+   "coverage": "exchange",
+   "hact_area": "feedback"
+  },
+  {
+   "code": "14.7.4",
+   "activity": "Analyse drivers of satisfaction",
+   "coverage": "exchange",
+   "hact_area": "feedback"
+  },
+  {
+   "code": "14.8.1",
+   "activity": "Log MP and councillor enquiries",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "14.8.2",
+   "activity": "Respond to member enquiries",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "14.9.1",
+   "activity": "Maintain and publish the information publication scheme",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "14.9.2",
+   "activity": "Receive, log and acknowledge tenant information requests",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "14.9.3",
+   "activity": "Locate and collate requested information",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "14.9.4",
+   "activity": "Assess requests against refusal grounds",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "14.9.5",
+   "activity": "Redact and issue responses within 30 days",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "14.9.6",
+   "activity": "Review challenges to information decisions",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "14.9.7",
+   "activity": "Report information request volumes and timeliness",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "15.1.1",
+   "activity": "Identify development sites",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "15.1.2",
+   "activity": "Carry out site due diligence",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "15.1.3",
+   "activity": "Negotiate land acquisitions",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "15.2.1",
+   "activity": "Build financial appraisals",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "15.2.2",
+   "activity": "Seek investment committee approval",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "15.2.3",
+   "activity": "Manage scheme budgets",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "15.3.1",
+   "activity": "Appoint design teams",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "15.3.2",
+   "activity": "Submit planning applications",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "15.3.3",
+   "activity": "Develop employer's requirements",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "15.4.1",
+   "activity": "Bid for grant funding",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "15.4.2",
+   "activity": "Manage grant claims and milestones",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "15.4.3",
+   "activity": "Prepare for grant compliance audits",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "15.5.1",
+   "activity": "Procure build contractors",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "15.5.2",
+   "activity": "Manage construction contracts",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "15.5.3",
+   "activity": "Monitor build quality through clerk of works",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "15.6.1",
+   "activity": "Negotiate Section 106 package deals",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "15.6.2",
+   "activity": "Manage joint ventures",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "15.7.1",
+   "activity": "Manage practical completion and handover",
+   "coverage": "exchange",
+   "hact_area": "homes"
+  },
+  {
+   "code": "15.7.2",
+   "activity": "Manage defects liability period",
+   "coverage": "exchange",
+   "hact_area": "homes"
+  },
+  {
+   "code": "15.7.3",
+   "activity": "Manage new home warranty claims",
+   "coverage": "exchange",
+   "hact_area": "homes"
+  },
+  {
+   "code": "15.7.4",
+   "activity": "Prepare new homes for first let",
+   "coverage": "exchange",
+   "hact_area": "homes"
+  },
+  {
+   "code": "15.8.1",
+   "activity": "Report development pipeline",
+   "coverage": "exchange",
+   "hact_area": "homes"
+  },
+  {
+   "code": "15.8.2",
+   "activity": "Carry out post-occupancy evaluation",
+   "coverage": "exchange",
+   "hact_area": "homes"
+  },
+  {
+   "code": "16.1.1",
+   "activity": "Plan board and committee cycles",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "16.1.2",
+   "activity": "Prepare and circulate board papers",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "16.1.3",
+   "activity": "Minute meetings and track actions",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "16.1.4",
+   "activity": "Recruit and appraise board members",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "16.2.1",
+   "activity": "Self-assess against regulatory standards",
+   "coverage": "exchange",
+   "hact_area": "reporting"
+  },
+  {
+   "code": "16.2.2",
+   "activity": "Prepare for regulatory inspection",
+   "coverage": "exchange",
+   "hact_area": "reporting"
+  },
+  {
+   "code": "16.2.3",
+   "activity": "Submit regulatory returns",
+   "coverage": "exchange",
+   "hact_area": "reporting"
+  },
+  {
+   "code": "16.2.4",
+   "activity": "Maintain regulatory compliance register",
+   "coverage": "exchange",
+   "hact_area": "reporting"
+  },
+  {
+   "code": "16.3.1",
+   "activity": "Maintain strategic and operational risk registers",
+   "coverage": "exchange",
+   "hact_area": "reporting"
+  },
+  {
+   "code": "16.3.2",
+   "activity": "Run risk workshops",
+   "coverage": "exchange",
+   "hact_area": "reporting"
+  },
+  {
+   "code": "16.3.3",
+   "activity": "Report risk to audit committee",
+   "coverage": "exchange",
+   "hact_area": "reporting"
+  },
+  {
+   "code": "16.4.1",
+   "activity": "Agree internal audit plan",
+   "coverage": "exchange",
+   "hact_area": "reporting"
+  },
+  {
+   "code": "16.4.2",
+   "activity": "Coordinate audits",
+   "coverage": "exchange",
+   "hact_area": "reporting"
+  },
+  {
+   "code": "16.4.3",
+   "activity": "Track audit actions",
+   "coverage": "exchange",
+   "hact_area": "reporting"
+  },
+  {
+   "code": "16.5.1",
+   "activity": "Map assurance across the three lines",
+   "coverage": "exchange",
+   "hact_area": "reporting"
+  },
+  {
+   "code": "16.5.2",
+   "activity": "Report assurance to board",
+   "coverage": "exchange",
+   "hact_area": "reporting"
+  },
+  {
+   "code": "16.6.1",
+   "activity": "Assess against the code of governance",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "16.6.2",
+   "activity": "Maintain standing orders and delegations",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "16.6.3",
+   "activity": "Manage declarations of interest",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "16.7.1",
+   "activity": "Maintain statutory registers",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "16.7.2",
+   "activity": "File statutory returns",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "16.7.3",
+   "activity": "Manage group structure and subsidiaries",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "16.8.1",
+   "activity": "Investigate whistleblowing concerns",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "16.8.2",
+   "activity": "Maintain fraud register",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "16.8.3",
+   "activity": "Report fraud to the regulator",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "17.1.1",
+   "activity": "Develop corporate strategy",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "17.1.2",
+   "activity": "Prepare annual business plan",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "17.1.3",
+   "activity": "Develop directorate service plans",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "17.2.1",
+   "activity": "Define KPIs",
+   "coverage": "exchange",
+   "hact_area": "several"
+  },
+  {
+   "code": "17.2.2",
+   "activity": "Produce performance reports",
+   "coverage": "exchange",
+   "hact_area": "several"
+  },
+  {
+   "code": "17.2.3",
+   "activity": "Run performance reviews",
+   "coverage": "exchange",
+   "hact_area": "several"
+  },
+  {
+   "code": "17.2.4",
+   "activity": "Benchmark against peers",
+   "coverage": "exchange",
+   "hact_area": "several"
+  },
+  {
+   "code": "17.3.1",
+   "activity": "Maintain reporting dashboards",
+   "coverage": "exchange",
+   "hact_area": "several"
+  },
+  {
+   "code": "17.3.2",
+   "activity": "Analyse customer and stock data",
+   "coverage": "exchange",
+   "hact_area": "several"
+  },
+  {
+   "code": "17.3.3",
+   "activity": "Produce insight reports",
+   "coverage": "exchange",
+   "hact_area": "several"
+  },
+  {
+   "code": "17.4.1",
+   "activity": "Produce VfM metrics",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "17.4.2",
+   "activity": "Prepare VfM statement",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "17.4.3",
+   "activity": "Identify efficiency opportunities",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "17.5.1",
+   "activity": "Manage transformation portfolio",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "17.5.2",
+   "activity": "Run business case process",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "17.5.3",
+   "activity": "Track benefits realisation",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "17.6.1",
+   "activity": "Produce resident newsletters and communications",
+   "coverage": "exchange",
+   "hact_area": "reporting"
+  },
+  {
+   "code": "17.6.2",
+   "activity": "Manage website content",
+   "coverage": "exchange",
+   "hact_area": "reporting"
+  },
+  {
+   "code": "17.6.3",
+   "activity": "Manage social media",
+   "coverage": "exchange",
+   "hact_area": "reporting"
+  },
+  {
+   "code": "17.6.4",
+   "activity": "Run internal communications",
+   "coverage": "exchange",
+   "hact_area": "reporting"
+  },
+  {
+   "code": "17.6.5",
+   "activity": "Plan communications for service changes and rent increases",
+   "coverage": "exchange",
+   "hact_area": "reporting"
+  },
+  {
+   "code": "17.6.6",
+   "activity": "Write and review resident letters, notices and templates",
+   "coverage": "exchange",
+   "hact_area": "reporting"
+  },
+  {
+   "code": "17.6.7",
+   "activity": "Run resident awareness campaigns",
+   "coverage": "exchange",
+   "hact_area": "reporting"
+  },
+  {
+   "code": "17.6.8",
+   "activity": "Communicate with residents during major incidents",
+   "coverage": "exchange",
+   "hact_area": "reporting"
+  },
+  {
+   "code": "17.6.9",
+   "activity": "Measure whether communications reached and were understood",
+   "coverage": "exchange",
+   "hact_area": "reporting"
+  },
+  {
+   "code": "17.6.10",
+   "activity": "Manage brand and visual identity",
+   "coverage": "exchange",
+   "hact_area": "reporting"
+  },
+  {
+   "code": "17.7.1",
+   "activity": "Respond to media enquiries",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "17.7.2",
+   "activity": "Manage reputational incidents",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "17.7.3",
+   "activity": "Engage stakeholders and politicians",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "18.1.1",
+   "activity": "Maintain long-term financial plan",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "18.1.2",
+   "activity": "Run stress testing and mitigation plans",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "18.1.3",
+   "activity": "Prepare annual budget",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "18.1.4",
+   "activity": "Monitor golden rules and covenants",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "18.2.1",
+   "activity": "Produce monthly management accounts",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "18.2.2",
+   "activity": "Run budget monitoring with managers",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "18.2.3",
+   "activity": "Forecast outturn",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "18.3.1",
+   "activity": "Close month-end ledgers",
+   "coverage": "exchange",
+   "hact_area": "reporting"
+  },
+  {
+   "code": "18.3.2",
+   "activity": "Prepare statutory accounts",
+   "coverage": "exchange",
+   "hact_area": "reporting"
+  },
+  {
+   "code": "18.3.3",
+   "activity": "Coordinate external audit",
+   "coverage": "exchange",
+   "hact_area": "reporting"
+  },
+  {
+   "code": "18.3.4",
+   "activity": "Prepare SORP disclosures",
+   "coverage": "exchange",
+   "hact_area": "reporting"
+  },
+  {
+   "code": "18.4.1",
+   "activity": "Process supplier invoices",
+   "coverage": "exchange",
+   "hact_area": "homes"
+  },
+  {
+   "code": "18.4.2",
+   "activity": "Match invoices to purchase orders",
+   "coverage": "exchange",
+   "hact_area": "homes"
+  },
+  {
+   "code": "18.4.3",
+   "activity": "Run supplier payment runs",
+   "coverage": "exchange",
+   "hact_area": "homes"
+  },
+  {
+   "code": "18.4.4",
+   "activity": "Maintain supplier records",
+   "coverage": "exchange",
+   "hact_area": "homes"
+  },
+  {
+   "code": "18.5.1",
+   "activity": "Raise sundry invoices",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "18.5.2",
+   "activity": "Chase sundry debtors",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "18.5.3",
+   "activity": "Reconcile receivables",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "18.6.1",
+   "activity": "Manage cash flow forecasts",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "18.6.2",
+   "activity": "Monitor loan covenants",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "18.6.3",
+   "activity": "Arrange funding and refinancing",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "18.6.4",
+   "activity": "Manage property security and charging",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "18.7.1",
+   "activity": "Prepare VAT returns",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "18.7.2",
+   "activity": "Manage corporation tax",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "18.7.3",
+   "activity": "Calculate partial exemption",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "18.8.1",
+   "activity": "Process monthly payroll",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "18.8.2",
+   "activity": "Manage pension contributions",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "18.8.3",
+   "activity": "Process expenses",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "18.9.1",
+   "activity": "Maintain fixed asset register",
+   "coverage": "exchange",
+   "hact_area": "homes"
+  },
+  {
+   "code": "18.9.2",
+   "activity": "Apply componentisation",
+   "coverage": "exchange",
+   "hact_area": "homes"
+  },
+  {
+   "code": "18.9.3",
+   "activity": "Calculate depreciation and impairment",
+   "coverage": "exchange",
+   "hact_area": "homes"
+  },
+  {
+   "code": "19.1.1",
+   "activity": "Approve and raise vacancies",
+   "coverage": "none",
+   "hact_area": "none"
+  },
+  {
+   "code": "19.1.2",
+   "activity": "Advertise roles",
+   "coverage": "none",
+   "hact_area": "none"
+  },
+  {
+   "code": "19.1.3",
+   "activity": "Shortlist and interview",
+   "coverage": "none",
+   "hact_area": "none"
+  },
+  {
+   "code": "19.1.4",
+   "activity": "Issue offers and pre-employment checks",
+   "coverage": "none",
+   "hact_area": "none"
+  },
+  {
+   "code": "19.2.1",
+   "activity": "Prepare starter contracts",
+   "coverage": "none",
+   "hact_area": "none"
+  },
+  {
+   "code": "19.2.2",
+   "activity": "Run inductions",
+   "coverage": "none",
+   "hact_area": "none"
+  },
+  {
+   "code": "19.2.3",
+   "activity": "Complete probation reviews",
+   "coverage": "none",
+   "hact_area": "none"
+  },
+  {
+   "code": "19.3.1",
+   "activity": "Identify training needs",
+   "coverage": "none",
+   "hact_area": "none"
+  },
+  {
+   "code": "19.3.2",
+   "activity": "Deliver mandatory training",
+   "coverage": "none",
+   "hact_area": "none"
+  },
+  {
+   "code": "19.3.3",
+   "activity": "Support professional qualifications",
+   "coverage": "none",
+   "hact_area": "none"
+  },
+  {
+   "code": "19.3.4",
+   "activity": "Track training compliance",
+   "coverage": "none",
+   "hact_area": "none"
+  },
+  {
+   "code": "19.4.1",
+   "activity": "Run appraisals",
+   "coverage": "none",
+   "hact_area": "none"
+  },
+  {
+   "code": "19.4.2",
+   "activity": "Manage pay and grading",
+   "coverage": "none",
+   "hact_area": "none"
+  },
+  {
+   "code": "19.4.3",
+   "activity": "Benchmark reward",
+   "coverage": "none",
+   "hact_area": "none"
+  },
+  {
+   "code": "19.5.1",
+   "activity": "Manage absence",
+   "coverage": "none",
+   "hact_area": "none"
+  },
+  {
+   "code": "19.5.2",
+   "activity": "Handle grievances",
+   "coverage": "none",
+   "hact_area": "none"
+  },
+  {
+   "code": "19.5.3",
+   "activity": "Handle disciplinaries",
+   "coverage": "none",
+   "hact_area": "none"
+  },
+  {
+   "code": "19.5.4",
+   "activity": "Consult unions and staff forums",
+   "coverage": "none",
+   "hact_area": "none"
+  },
+  {
+   "code": "19.6.1",
+   "activity": "Maintain establishment and structure",
+   "coverage": "none",
+   "hact_area": "none"
+  },
+  {
+   "code": "19.6.2",
+   "activity": "Plan workforce needs",
+   "coverage": "none",
+   "hact_area": "none"
+  },
+  {
+   "code": "19.6.3",
+   "activity": "Manage restructures and TUPE",
+   "coverage": "none",
+   "hact_area": "none"
+  },
+  {
+   "code": "19.7.1",
+   "activity": "Run wellbeing programmes",
+   "coverage": "none",
+   "hact_area": "none"
+  },
+  {
+   "code": "19.7.2",
+   "activity": "Monitor equality, diversity and inclusion data",
+   "coverage": "none",
+   "hact_area": "none"
+  },
+  {
+   "code": "19.7.3",
+   "activity": "Run colleague engagement surveys",
+   "coverage": "none",
+   "hact_area": "none"
+  },
+  {
+   "code": "19.8.1",
+   "activity": "Maintain HR records",
+   "coverage": "none",
+   "hact_area": "none"
+  },
+  {
+   "code": "19.8.2",
+   "activity": "Process contract changes",
+   "coverage": "none",
+   "hact_area": "none"
+  },
+  {
+   "code": "19.8.3",
+   "activity": "Process leavers and exit interviews",
+   "coverage": "none",
+   "hact_area": "none"
+  },
+  {
+   "code": "20.1.1",
+   "activity": "Log and resolve IT tickets",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "20.1.2",
+   "activity": "Manage user accounts and access",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "20.1.3",
+   "activity": "Manage devices and equipment",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "20.2.1",
+   "activity": "Manage networks and hosting",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "20.2.2",
+   "activity": "Manage backups and disaster recovery",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "20.2.3",
+   "activity": "Monitor system availability",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "20.3.1",
+   "activity": "Monitor security threats",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "20.3.2",
+   "activity": "Run security awareness training",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "20.3.3",
+   "activity": "Manage patching and vulnerabilities",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "20.3.4",
+   "activity": "Respond to cyber incidents",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "20.4.1",
+   "activity": "Administer the housing management system",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "20.4.2",
+   "activity": "Manage system configuration and upgrades",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "20.4.3",
+   "activity": "Manage application suppliers",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "20.5.1",
+   "activity": "Maintain data standards",
+   "coverage": "exchange",
+   "hact_area": "several"
+  },
+  {
+   "code": "20.5.2",
+   "activity": "Cleanse and validate data",
+   "coverage": "exchange",
+   "hact_area": "several"
+  },
+  {
+   "code": "20.5.3",
+   "activity": "Manage master data for properties and people",
+   "coverage": "exchange",
+   "hact_area": "several"
+  },
+  {
+   "code": "20.6.1",
+   "activity": "Maintain system integrations",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "20.6.2",
+   "activity": "Maintain enterprise architecture",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "20.6.3",
+   "activity": "Assess new technology",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "20.7.1",
+   "activity": "Gather digital requirements",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "20.7.2",
+   "activity": "Design and build digital services",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "20.7.3",
+   "activity": "Test and release changes",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "20.8.1",
+   "activity": "Maintain IT roadmap",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "20.8.2",
+   "activity": "Manage software licences",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "20.8.3",
+   "activity": "Manage IT budget",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "21.1.1",
+   "activity": "Maintain procurement pipeline",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "21.1.2",
+   "activity": "Develop procurement strategies",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "21.1.3",
+   "activity": "Engage the market",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "21.2.1",
+   "activity": "Prepare tender documents",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "21.2.2",
+   "activity": "Run compliant tender processes",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "21.2.3",
+   "activity": "Evaluate bids",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "21.2.4",
+   "activity": "Award contracts and manage standstill",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "21.3.1",
+   "activity": "Maintain contract register",
+   "coverage": "exchange",
+   "hact_area": "homes"
+  },
+  {
+   "code": "21.3.2",
+   "activity": "Run contract performance reviews",
+   "coverage": "exchange",
+   "hact_area": "homes"
+  },
+  {
+   "code": "21.3.3",
+   "activity": "Manage contract variations",
+   "coverage": "exchange",
+   "hact_area": "homes"
+  },
+  {
+   "code": "21.3.4",
+   "activity": "Manage contract renewals and exits",
+   "coverage": "exchange",
+   "hact_area": "homes"
+  },
+  {
+   "code": "21.4.1",
+   "activity": "Onboard suppliers",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "21.4.2",
+   "activity": "Carry out supplier due diligence",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "21.4.3",
+   "activity": "Monitor supplier risk",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "21.5.1",
+   "activity": "Value works against contracts",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "21.5.2",
+   "activity": "Agree final accounts",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "21.5.3",
+   "activity": "Resolve commercial disputes",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "21.6.1",
+   "activity": "Set social value requirements",
+   "coverage": "exchange",
+   "hact_area": "reporting"
+  },
+  {
+   "code": "21.6.2",
+   "activity": "Monitor social value delivery",
+   "coverage": "exchange",
+   "hact_area": "reporting"
+  },
+  {
+   "code": "21.7.1",
+   "activity": "Raise purchase orders",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "21.7.2",
+   "activity": "Manage framework call-offs",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "21.7.3",
+   "activity": "Monitor spend compliance",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "22.1.1",
+   "activity": "Provide legal advice",
+   "coverage": "exchange",
+   "hact_area": "homes"
+  },
+  {
+   "code": "22.1.2",
+   "activity": "Manage external solicitors",
+   "coverage": "exchange",
+   "hact_area": "homes"
+  },
+  {
+   "code": "22.1.3",
+   "activity": "Manage litigation",
+   "coverage": "exchange",
+   "hact_area": "homes"
+  },
+  {
+   "code": "22.1.4",
+   "activity": "Manage property legal work",
+   "coverage": "exchange",
+   "hact_area": "homes"
+  },
+  {
+   "code": "22.2.1",
+   "activity": "Arrange insurance cover",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "22.2.2",
+   "activity": "Manage insurance claims",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "22.2.3",
+   "activity": "Handle liability claims",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "22.2.4",
+   "activity": "Handle residents' claims for damage to their belongings",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "22.3.1",
+   "activity": "Respond to subject access requests",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "22.3.2",
+   "activity": "Manage data breaches",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "22.3.3",
+   "activity": "Maintain records retention",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "22.3.4",
+   "activity": "Carry out data protection impact assessments",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "22.4.1",
+   "activity": "Maintain health and safety risk assessments",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "22.4.2",
+   "activity": "Investigate accidents and near misses",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "22.4.3",
+   "activity": "Manage lone working",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "22.5.1",
+   "activity": "Manage office premises",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "22.5.2",
+   "activity": "Manage fleet vehicles",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "22.5.3",
+   "activity": "Manage office services",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "22.6.1",
+   "activity": "Maintain business continuity plans",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "22.6.2",
+   "activity": "Test business continuity arrangements",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "22.6.3",
+   "activity": "Coordinate major incident response",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "22.7.1",
+   "activity": "Maintain policy library",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "22.7.2",
+   "activity": "Schedule policy reviews",
+   "coverage": "nearby",
+   "hact_area": "none"
+  },
+  {
+   "code": "22.7.3",
+   "activity": "Run equality impact assessments",
+   "coverage": "nearby",
+   "hact_area": "none"
+  }
+ ]
+}
