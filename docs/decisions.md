@@ -52,7 +52,11 @@ And, from milestone 1:
 ### Journeys
 
 - **Journeys 2, 3 and 5 are tests** (`tests/journeys.test.ts`), step by step, as an assistant would call the tools.
-- **Not yet run in an assistant.** Claude Code on this computer needs signing in again before the journeys can run in it. The spec's "done when" needs at least one.
+- **Run in Claude Code** (2.1.325) on 15 December 2026, with only this server attached and the bundled data from a local build of the operating model:
+  - **Journey 2** ("Our TP09 score fell this year… We're A2Dominion"): it called `what_drives_tsm` and `tsm_results`. It gave the drivers and influences with exact codes, the Regulator's figures for both years by tenure, the peer median (saying the connector worked it out), the source links and the cautions about comparing. It kept the model's judgement apart from its own suggestions.
+  - **Journey 3** ("Which regulations… are changing, and which parts of our work do they touch?"): one call to `regulation` with `changing: true` gave all 12 entries, with dates, certainty, the functions they touch, when each was checked, the source, and "not legal advice". It didn't need `get_model_item`, because each entry already names its functions. It noticed one entry has no source link, and said to check it.
+  - **Journey 5**: all six prompts appear as commands in Claude Code. "explain-how-we-work" for complaints led to `search_model`, then `get_model_item` for S28, 14, 14.1, 14.2, 14.4 and 14.5. It wrote a plain-English guide from the service to the activities, quoting only codes the tools returned, and asked whether a staff complaints service (S38) was meant instead.
+- The full record of every journey in two assistants is milestone 4's.
 
 ## Milestone 1 decisions
 
