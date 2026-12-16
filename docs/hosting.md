@@ -14,7 +14,7 @@ A Worker can only use `mcp.openhousing.org.uk` as a custom domain if Cloudflare 
 | Keep Route 53, and send only `mcp.` to Cloudflare (a "partial" setup) | Business plan | Nothing else changes. |
 | Use the Worker's own `workers.dev` address for now | Free | The page and the connector's address would be on a `workers.dev` address, not `openhousing.org.uk`. |
 
-**Decided 16 December 2026: move the DNS to Cloudflare.**
+**Done 16 December 2026: the DNS for `openhousing.org.uk` is on Cloudflare,** on the Free plan, in Richard's Cloudflare account. The domain is registered through AWS (Route 53 Domains), so that's where its nameservers were changed. The Route 53 hosted zone is kept, unused, as a way back.
 
 These are every record in the Route 53 zone on 16 December 2026, checked against the Route 53 console: 12 records, of which the NS and SOA records aren't copied, because Cloudflare makes its own.
 
