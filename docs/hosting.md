@@ -14,11 +14,28 @@ A Worker can only use `mcp.openhousing.org.uk` as a custom domain if Cloudflare 
 | Keep Route 53, and send only `mcp.` to Cloudflare (a "partial" setup) | Business plan | Nothing else changes. |
 | Use the Worker's own `workers.dev` address for now | Free | The page and the connector's address would be on a `workers.dev` address, not `openhousing.org.uk`. |
 
-To move the DNS:
+**Done 16 December 2026: the DNS for `openhousing.org.uk` is on Cloudflare,** on the Free plan, in Richard's Cloudflare account. The domain is registered through AWS (Route 53 Domains), so that's where its nameservers were changed. The Route 53 hosted zone is kept, unused, as a way back.
+
+These are every record in the Route 53 zone on 16 December 2026, checked against the Route 53 console: 12 records, of which the NS and SOA records aren't copied, because Cloudflare makes its own.
+
+| Name | Type | Value | In Cloudflare |
+|---|---|---|---|
+| `openhousing.org.uk` | A | `185.199.108.153`, `.109.153`, `.110.153`, `.111.153` | Copy. DNS only (grey cloud) |
+| `openhousing.org.uk` | AAAA | `2606:50c0:8000::153`, `8001::153`, `8002::153`, `8003::153` | Copy. DNS only |
+| `openhousing.org.uk` | TXT | `v=spf1 -all` | Copy |
+| `_dmarc.openhousing.org.uk` | TXT | `v=DMARC1; p=reject;` | Copy |
+| `_github-pages-challenge-openhousing-uk.openhousing.org.uk` | TXT | GitHub's verification code | Copy exactly, or GitHub's domain verification fails |
+| `www`, `clocks`, `updates`, `operating-model` | CNAME | `openhousing-uk.github.io` | Copy. DNS only |
+| `mcp` | CNAME | `openhousing-uk.github.io` | **Don't copy.** Cloudflare can't attach the Worker to a name with a CNAME record. Nothing is served there now. |
+
+The SPF and DMARC records say the domain sends no email, and there are no MX records, so moving the DNS doesn't affect email.
+
+To move it:
 1. In Cloudflare, add the site `openhousing.org.uk` on the Free plan. Cloudflare reads the existing records.
-2. Check every record against Route 53, especially the GitHub Pages ones (`openhousing.org.uk`, `clocks.`, `updates.`, `operating-model.`) and any email (MX, SPF, DKIM, DMARC) or verification (TXT) records. Set the GitHub Pages records to "DNS only" (grey cloud), as they are now.
-3. At the domain's registrar, change the nameservers to the two Cloudflare gives you.
-4. Once Cloudflare says the site is active, check each Open Housing site still opens.
+2. Check them against the table and the Route 53 export. Set every GitHub Pages record to "DNS only" (grey cloud): if Cloudflare proxies them, GitHub Pages can't renew their certificates. Delete the `mcp` record if Cloudflare copied it.
+3. At the domain's registrar, change the nameservers from the four `awsdns` ones to the two Cloudflare gives you. Leave the Route 53 zone in place until the move has finished, so nothing breaks while the change spreads (up to two days).
+4. Once Cloudflare says the site is active, check `https://openhousing.org.uk/` and the three project sites still open, and that GitHub's Pages settings still show the domain as verified.
+5. Then deploy (below). Cloudflare creates `mcp.openhousing.org.uk` and its certificate.
 
 ## 2. Cloudflare and GitHub
 
