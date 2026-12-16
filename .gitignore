@@ -6,3 +6,5 @@ coverage/
 _site/
 test-results/
 playwright-report/
+.dev.vars
+.wrangler/

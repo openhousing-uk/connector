@@ -4,7 +4,7 @@ A small open source server that lets AI assistants look things up in [Open Housi
 
 It never stores, sends or asks for personal data. It reads only Open Housing's own published data, and it can't change anything. Nothing it says is legal advice.
 
-**Work in progress.** This is milestone 2 of [SPEC.md](SPEC.md): the Housing clocks, Housing updates and Open Housing Operating Model tools, running on your own computer. It isn't on npm yet.
+**Work in progress.** This is milestone 3 of [SPEC.md](SPEC.md): the tools, running on your own computer or hosted at `https://mcp.openhousing.org.uk/mcp` once it's deployed, with a page saying how to add it to each assistant (`site/`). It isn't on npm yet.
 
 ## The tools so far
 
@@ -46,10 +46,13 @@ pnpm build
 pnpm docs:tools       # rewrites docs/tools.md after changing a tool
 pnpm golden:fetch     # saves the golden test cases for the installed Housing clocks and Housing updates versions
 pnpm data:fetch --tag v0.4.0   # bundles the operating model's files from that release
+pnpm test:http        # every unit and golden test again, through the hosted server
+pnpm dev:http         # the hosted server and page in Cloudflare's runtime, at http://localhost:8787
+pnpm site:check       # the page's accessibility and phone checks (needs: pnpm exec playwright install chromium)
 ```
 
 - Deadlines come only from [`@openhousing/clocks`](https://www.npmjs.com/package/@openhousing/clocks), and updates and wording only from [`@openhousing/updates`](https://www.npmjs.com/package/@openhousing/updates), at exact versions. If an answer looks wrong, raise it in [Housing clocks](https://github.com/openhousing-uk/housing-clocks/issues) or [Housing updates](https://github.com/openhousing-uk/housing-updates/issues).
-- [docs/decisions.md](docs/decisions.md) records choices made where the spec was silent.
+- [docs/decisions.md](docs/decisions.md) records choices made where the spec was silent, and [docs/hosting.md](docs/hosting.md) how the hosted connector is set up and deployed.
 
 ## Licence
 

@@ -15,10 +15,12 @@ export default tseslint.config(
   { files: ["scripts/**"], rules: { "no-console": "off" } },
   // stdout is the protocol channel: the local server may only write to stderr.
   { files: ["src/stdio.ts"], rules: { "no-console": ["error", { allow: ["error"] }] } },
+  // The hosted server logs one line per request, of the kind its LogLine type allows (SPEC.md, principle 2).
+  { files: ["src/hosted.ts"], rules: { "no-console": ["error", { allow: ["log"] }] } },
   {
     // Answering needs no network, files or clock of its own (SPEC.md, principle 7): time comes from the server's now().
     files: ["src/**/*.ts"],
-    ignores: ["src/stdio.ts", "src/server.ts"],
+    ignores: ["src/stdio.ts", "src/server.ts", "src/http.ts", "src/hosted.ts"],
     rules: {
       "no-restricted-syntax": [
         "error",

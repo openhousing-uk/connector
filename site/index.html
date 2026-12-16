@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'none'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<meta name="referrer" content="no-referrer">
+<link rel="preload" href="fonts/ibm-plex-sans-latin-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/literata-latin-wght.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="brand/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="brand/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="brand/apple-touch-icon.png">
+<meta name="theme-color" content="#17221e">
+<link rel="stylesheet" href="openhousing.css">
+<link rel="stylesheet" href="connector.css">
+<title>The Open Housing connector: for AI assistants</title>
+<meta name="description" content="Lets AI assistants such as Claude and Microsoft Copilot look up Open Housing's deadlines, update plans and operating model while they answer, instead of guessing.">
+<link rel="canonical" href="https://mcp.openhousing.org.uk/">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="sitenav"><div class="in"><a class="brand" href="https://openhousing.org.uk/"><svg class="mark" viewBox="0 0 64 66" aria-hidden="true" focusable="false"><path class="mk-f" d="M14 62 L4 62 L4 26 L32 4 L60 26 L60 62 L30 62"/><rect class="mk-t" x="16" y="30" width="8" height="8" rx="1.2"/><rect class="mk-s" x="27" y="30" width="8" height="8" rx="1.2"/><rect class="mk-a" x="38" y="30" width="8" height="8" rx="1.2"/><rect class="mk-s" x="16" y="41" width="8" height="8" rx="1.2"/><rect class="mk-t" x="27" y="41" width="8" height="8" rx="1.2"/><rect class="mk-t" x="38" y="41" width="8" height="8" rx="1.2"/></svg><span>Open Housing</span></a><nav aria-label="Site"><a href="./" aria-current="page">The connector</a><a href="accessibility.html">Accessibility</a><a href="https://github.com/openhousing-uk/connector">GitHub</a></nav></div></header>
+<main id="main">
+<div class="page prose"><div class="in">
+<p class="eyebrow">For AI assistants</p>
+<h1>The Open Housing connector</h1>
+<p class="lead">Lets an AI assistant, such as Claude or Microsoft Copilot, look things up in Open Housing’s projects while it answers, instead of guessing: legal deadlines, what to tell a resident and when, and how a housing association works.</p>
+
+<div class="address">
+<p>The connector’s address</p>
+<code>https://<wbr>mcp.openhousing.org.uk/<wbr>mcp</code>
+</div>
+<p>It’s free, it needs no account, and it only reads Open Housing’s own published information. Nothing it says is legal advice.</p>
+
+<nav class="contents" aria-labelledby="contents-title">
+<h2 id="contents-title">On this page</h2>
+<ul>
+<li><a href="#what">What it is, and what it isn’t</a></li>
+<li><a href="#add">How to add it to your assistant</a></li>
+<li><a href="#tools">What it can look up</a></li>
+<li><a href="#privacy">Privacy</a></li>
+<li><a href="#organisations">For IT and information governance teams</a></li>
+</ul>
+</nav>
+
+<h2 id="what">What it is, and what it isn’t</h2>
+<p>AI assistants are good at writing, but they can get deadlines, codes and rules wrong. The connector lets them check, using the <a href="https://modelcontextprotocol.io/">Model Context Protocol</a>, an open standard many assistants support. Each answer comes with its source, the version of the information and a link to the same answer on an Open Housing website, so a person can check it.</p>
+<p>It looks things up in:</p>
+<ul>
+<li><a href="https://clocks.openhousing.org.uk/">Housing clocks</a>: when a legal deadline falls under Awaab’s Law, the Housing Ombudsman’s Complaint Handling Code and the rules on tenants’ information requests</li>
+<li><a href="https://updates.openhousing.org.uk/">Housing updates</a>: what to tell a resident, by when, and in what words, while a repair, hazard, complaint or information request is under way</li>
+<li>the <a href="https://operating-model.openhousing.org.uk/">Open Housing Operating Model</a>: the services, functions and activities of a housing association, the Tenant Satisfaction Measures, regulation, and how information passes between teams</li>
+</ul>
+<p>It covers social landlords in England. It isn’t:</p>
+<ul>
+<li><strong>legal advice.</strong> Check anything important with someone qualified.</li>
+<li><strong>a place for personal data.</strong> It never needs a resident’s name, address or details of their case, and it refuses them. See <a href="#privacy">Privacy</a>.</li>
+<li><strong>a way to change anything.</strong> It only reads, and it can’t see or change your organisation’s systems.</li>
+<li><strong>an assistant.</strong> You still need your own, such as Claude or Copilot. The assistant decides when to use the connector.</li>
+</ul>
+
+<h2 id="add">How to add it to your assistant</h2>
+<p>These steps follow each product’s own instructions as of December 2026. Products change their menus, so if a step doesn’t match what you see, follow the linked instructions.</p>
+
+<h3 id="claude">Claude, on the web, desktop or phone</h3>
+<p>Add it once, as a custom connector, and it works in every Claude app. Custom connectors are available on every Claude plan; on the Free plan you can add one. (<a href="https://support.claude.com/en/articles/11175166-getting-started-with-custom-connectors-using-remote-mcp">Claude’s instructions</a>)</p>
+<p><strong>On a Pro or Max plan:</strong></p>
+<ol>
+<li>Go to <a href="https://claude.ai/customize/connectors">claude.ai/customize/connectors</a>.</li>
+<li>Select <strong>+ Add</strong>, then <strong>Add custom connector</strong>.</li>
+<li>Enter the address, <code>https://mcp.openhousing.org.uk/mcp</code>, and select <strong>Continue</strong>.</li>
+<li>Under <strong>Sign-in method</strong>, choose <strong>No sign-in</strong>, then select <strong>Add</strong>.</li>
+</ol>
+<p><strong>On a Team or Enterprise plan,</strong> an owner adds it for the organisation first:</p>
+<ol>
+<li>Go to <strong>Organization settings</strong>, then <strong>Connectors</strong>.</li>
+<li>Select <strong>Add</strong>, hover over <strong>Custom</strong>, and select <strong>Web</strong>.</li>
+<li>Enter the address and select <strong>Continue</strong>. Under <strong>Sign-in method</strong>, choose <strong>No sign-in</strong>, then select <strong>Add</strong>.</li>
+</ol>
+<p>Then each person finds it on their own connectors page and selects <strong>Connect</strong>.</p>
+<p><strong>To use it in a chat,</strong> select the <strong>+</strong> button at the bottom left of the message box, then <strong>Connectors</strong>, and check it’s switched on. Then ask your question, such as “A tenant reported damp and mould on Monday at 10:15am. When do we need to investigate by?”</p>
+
+<h3 id="claude-desktop">Claude Desktop, running on your own computer</h3>
+<p>You can also run the connector on your own computer, so nothing goes to Open Housing’s server. You’ll need <a href="https://nodejs.org/">Node.js</a> 22 or later. (<a href="https://modelcontextprotocol.io/docs/develop/connect-local-servers">Instructions for local servers</a>)</p>
+<div class="note"><p>The connector isn’t published for running on your own computer yet. These steps will work from its first release, version 0.1.0.</p></div>
+<ol>
+<li>In Claude Desktop, open <strong>Settings</strong>, then <strong>Developer</strong>, and select <strong>Edit Config</strong>.</li>
+<li>Add the connector to the file, inside <code>mcpServers</code>:
+<pre>{
+  "mcpServers": {
+    "openhousing": { "command": "npx", "args": ["-y", "@openhousing/mcp"] }
+  }
+}</pre></li>
+<li>Save the file, then quit Claude Desktop completely and open it again.</li>
+</ol>
+
+<h3 id="claude-code">Claude Code</h3>
+<p>Run this in a terminal (<a href="https://code.claude.com/docs/en/mcp">Claude Code’s instructions</a>):</p>
+<pre>claude mcp add --transport http openhousing https://mcp.openhousing.org.uk/mcp</pre>
+<p>Add <code>--scope user</code> to use it in all your projects, or <code>--scope project</code> to share it with your team through the project’s <code>.mcp.json</code> file. To run it on your own computer instead, from version 0.1.0:</p>
+<pre>claude mcp add --transport stdio openhousing -- npx -y @openhousing/mcp</pre>
+
+<h3 id="vs-code">VS Code, with GitHub Copilot</h3>
+<p>(<a href="https://code.visualstudio.com/docs/copilot/customization/mcp-servers">VS Code’s instructions</a>)</p>
+<ol>
+<li>Open the Command Palette and run <strong>MCP: Add Server</strong>.</li>
+<li>Choose <strong>HTTP (HTTP or Server-Sent Events)</strong> and enter the address, <code>https://mcp.openhousing.org.uk/mcp</code>.</li>
+<li>Give it the name <code>openhousing</code>, and choose to add it for yourself (globally) or for this workspace.</li>
+</ol>
+<p>Then use Copilot Chat in agent mode. Your organisation may control which servers VS Code can use.</p>
+
+<h3 id="copilot-studio">Microsoft Copilot Studio</h3>
+<p>Add the connector to an agent as a tool. The agent needs generative orchestration switched on. (<a href="https://learn.microsoft.com/en-us/microsoft-copilot-studio/mcp-add-existing-server-to-agent">Microsoft’s instructions</a>)</p>
+<ol>
+<li>Open your agent and go to its <strong>Tools</strong> page.</li>
+<li>Select <strong>Add a tool</strong>, then <strong>New tool</strong>, then <strong>Model Context Protocol</strong>.</li>
+<li>Fill in:
+<ul>
+<li><strong>Server name:</strong> Open Housing</li>
+<li><strong>Server description:</strong> Looks up legal deadlines, what to tell residents and when, and the Open Housing Operating Model, for social landlords in England.</li>
+<li><strong>Server URL:</strong> <code>https://mcp.openhousing.org.uk/mcp</code></li>
+</ul></li>
+<li>For authentication, choose <strong>None</strong>, then select <strong>Create</strong>.</li>
+<li>Select <strong>Create a new connection</strong>, then <strong>Add to agent</strong>.</li>
+</ol>
+<p>Your organisation’s Power Platform data policies apply to the connector, as to any other. To use it in Microsoft 365 Copilot, publish the agent there: Microsoft’s instructions don’t give a way for people to add a connector to Microsoft 365 Copilot by its address themselves.</p>
+
+<h2 id="tools">What it can look up</h2>
+<p>The assistant chooses which of these to use. Each one’s inputs and answers are described in <a href="https://github.com/openhousing-uk/connector/blob/main/docs/tools.md">the list of tools</a>.</p>
+<dl class="tools">
+<dt>list_situations</dt><dd>The situations it understands: Awaab’s Law, complaints and information requests.</dd>
+<dt>when_is_it_due</dt><dd>When a legal deadline falls, from Housing clocks, counting working days and bank holidays.</dd>
+<dt>what_to_tell_residents</dt><dd>Which updates to send a resident, and by when, from Housing updates.</dd>
+<dt>get_update_wording</dt><dd>The suggested wording for one update, for a text message, email or letter.</dd>
+<dt>search_model</dt><dd>Finds services, functions and activities in the operating model.</dd>
+<dt>get_model_item</dt><dd>Everything the operating model says about one item, by its code.</dd>
+<dt>what_drives_tsm</dt><dd>The work that drives and influences a Tenant Satisfaction Measure.</dd>
+<dt>tsm_results</dt><dd>A landlord’s published Tenant Satisfaction Measures results, with landlords like it.</dd>
+<dt>regulation</dt><dd>Laws and regulation, what’s changing, and the work they touch.</dd>
+<dt>information_flow</dt><dd>How records pass between teams, such as from an empty home to a new letting.</dd>
+</dl>
+<p>It also has six ready-made prompts, such as “A TSM result is falling” and “Explain how we work to someone new”, which some assistants show as commands.</p>
+
+<h2 id="privacy">Privacy</h2>
+<p><strong>Never type a resident’s name, address, reference or the details of their case into a question that uses the connector.</strong> It doesn’t need them. It refuses names, addresses and references, and anything that describes a case, so your assistant fills those in itself, in its own reply.</p>
+<p>When you use the connector at its address, your assistant sends it the question it needs answered, such as a type of situation and a date. Open Housing’s server:</p>
+<ul>
+<li>keeps a log of which tool was used, when, how long it took and whether it worked, and nothing else: never what was asked or answered</li>
+<li>keeps that log for no more than 7 days</li>
+<li>uses the internet address a request comes from only to stop any one address sending too many requests, and doesn’t log it</li>
+<li>has no accounts, sets no cookies and stores nothing between requests</li>
+</ul>
+<p>The server runs on <a href="https://www.cloudflare.com/">Cloudflare</a>, which handles each request as Open Housing’s host, under <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare’s privacy policy</a>. What you type into your assistant is handled by that assistant’s provider, under your agreement with them, as it would be without the connector.</p>
+
+<h2 id="organisations">For IT and information governance teams</h2>
+<p>What you need to know to approve the connector:</p>
+<ul>
+<li><strong>What it does:</strong> answers lookups from published, open information. It can’t reach your systems, and it has no access to your assistant’s other data or conversations.</li>
+<li><strong>Read-only:</strong> every tool only looks things up, and is marked read-only, so assistants that ask before taking actions know it changes nothing.</li>
+<li><strong>Personal data:</strong> none is needed, and the tools refuse names, addresses, references and case details. The log holds no question or answer. See <a href="#privacy">Privacy</a>.</li>
+<li><strong>Where it runs:</strong> on Cloudflare Workers, at <code>mcp.openhousing.org.uk</code>, over HTTPS. There’s no sign-in.</li>
+<li><strong>Running it yourselves:</strong> from version 0.1.0 you can run it on staff computers, or host your own copy, so no request leaves your organisation except to your assistant’s provider. The code is open, under the Apache License 2.0.</li>
+<li><strong>Where the information comes from:</strong> Housing clocks, Housing updates and the Open Housing Operating Model, at exact versions that each answer names. Their information is under the Creative Commons Attribution 4.0 licence.</li>
+<li><strong>Accuracy:</strong> each answer gives its source and a link, so staff can check it. Nothing it says is legal advice. The rules and update plans haven’t yet been checked by a lawyer, and each answer says so.</li>
+<li><strong>Questions or problems:</strong> <a href="https://github.com/openhousing-uk/connector/issues">raise an issue on GitHub</a>.</li>
+</ul>
+</div></div>
+</main>
+<footer class="sitefoot"><div class="in">
+<p>The Open Housing connector is an <a href="https://openhousing.org.uk/">Open Housing</a> project. The code is under the Apache License 2.0. Nothing here is legal advice.</p>
+<nav aria-label="Footer"><a href="accessibility.html">Accessibility</a><a href="https://github.com/openhousing-uk/connector">GitHub</a></nav>
+</div></footer>
+</body>
+</html>
