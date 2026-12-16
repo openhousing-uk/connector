@@ -6,11 +6,11 @@ This file records choices made where `SPEC.md` is silent, and questions for Rich
 
 ### Open
 
-1. **The domain.** `mcp.openhousing.org.uk` needs the DNS for `openhousing.org.uk` moved from AWS Route 53 to Cloudflare (free, but every record moves), or Cloudflare's Business plan, or the Worker's own `workers.dev` address for now. See `docs/hosting.md`. Which would you like?
-2. **The connector's mark.** A plug inside the house, its cable leaving through the gap in the outline (`site/brand/`). Is it right, and should it go into the Open Housing homepage repository's `brand/projects/`?
+1. **The connector's mark.** A plug inside the house, its cable leaving through the gap in the outline (`site/brand/`). Is it right, and should it go into the Open Housing homepage repository's `brand/projects/`?
 
 ### Answered, 16 December 2026
 
+- **The domain:** move the DNS for `openhousing.org.uk` from AWS Route 53 to Cloudflare, on the Free plan, so the Worker can use `mcp.openhousing.org.uk`. The existing `mcp` record, which points at GitHub Pages, isn't copied. The steps and the records are in `docs/hosting.md`.
 - **Placeholders that describe the case are refused too.** `get_update_wording` used to refuse only `resident_name`, `address`, `reference` and `staff_name`. Free-text placeholders such as `issue`, `findings` and `complaint_summary` could still be filled in, and could hold personal details, such as a resident's health. Once the connector is hosted, those would reach Open Housing's server. The tool now fills in only an allowed list of 15 placeholders: the landlord's own details, dates, a visit's time window, the type of hazard and a job title. Everything else stays as a `{{placeholder}}`. The assistant fills in the case details itself, in its own reply, so they never leave the chat; names, addresses and references are left for the landlord's own system. A placeholder Housing updates adds later is refused until it's added to the list. This matches the spec's "never names, addresses or case details".
 - **Peer comparison in `tsm_results`:** the median for landlords of the same type and size is the right comparison. It stays as it is.
 
