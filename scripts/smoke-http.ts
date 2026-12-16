@@ -1,8 +1,38 @@
 // Calls a running hosted server over real HTTP, as an assistant would: lists
 // everything and calls each tool once. Usage: tsx scripts/smoke-http.ts <url>
+//
+// Straight after a deploy, the address may not be in DNS yet, and some of
+// Cloudflare's servers may not have the new Worker ("Error 1104"). So it first
+// waits, for up to two minutes, until the server has answered a malformed
+// request with its own 400 five times in a row.
 import { Client, StreamableHTTPClientTransport } from "@modelcontextprotocol/client";
 
 const url = process.argv[2] ?? "http://localhost:8787/mcp";
+
+const WAIT_MS = 120_000;
+const IN_A_ROW = 5;
+async function ready(): Promise<string> {
+  try {
+    const r = await fetch(url, { method: "POST", headers: { "content-type": "application/json" }, body: "not json" });
+    return r.status === 400 ? "ready" : `answered ${r.status}`;
+  } catch (e) {
+    return `couldn't connect (${(e as { cause?: { code?: string } }).cause?.code ?? String(e)})`;
+  }
+}
+const giveUp = Date.now() + WAIT_MS;
+let inARow = 0;
+let last = "";
+while (inARow < IN_A_ROW) {
+  last = await ready();
+  inARow = last === "ready" ? inARow + 1 : 0;
+  if (inARow >= IN_A_ROW) break;
+  if (Date.now() > giveUp) {
+    console.error(`${url} wasn't ready after ${WAIT_MS / 1000} seconds: it last ${last}.`);
+    process.exit(1);
+  }
+  if (last !== "ready") console.log(`Waiting: ${url} ${last}.`);
+  await new Promise((r) => setTimeout(r, last === "ready" ? 1000 : 5000));
+}
 const client = new Client({ name: "smoke-test", version: "1.0.0" });
 await client.connect(new StreamableHTTPClientTransport(new URL(url)));
 
