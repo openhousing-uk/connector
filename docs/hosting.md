@@ -16,7 +16,7 @@ A Worker can only use `mcp.openhousing.org.uk` as a custom domain if Cloudflare 
 
 **Decided 16 December 2026: move the DNS to Cloudflare.**
 
-These are the records anyone can look up, as of 16 December 2026. Route 53 may have others that can't be looked up from outside, such as names nobody has asked for, so export the zone from Route 53 first and compare.
+These are every record in the Route 53 zone on 16 December 2026, checked against the Route 53 console: 12 records, of which the NS and SOA records aren't copied, because Cloudflare makes its own.
 
 | Name | Type | Value | In Cloudflare |
 |---|---|---|---|
