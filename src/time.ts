@@ -4,7 +4,7 @@
 // Anything else is refused with a message the assistant can act on, including
 // a London time that happens twice (when the clocks go back) or not at all
 // (when they go forward). London time comes only from @openhousing/clocks.
-import { londonClock, londonDate } from "@openhousing/clocks";
+import { londonClock, londonDate, londonInstants } from "@openhousing/clocks";
 
 export type ParsedTime = { ok: true; at: Date; read: "exact" | "london" } | { ok: false; message: string };
 
@@ -39,12 +39,11 @@ export function parseTime(value: string, field: string): ParsedTime {
   if (local) {
     const [, y, m, d, h, mi, s = "00"] = local as unknown as [string, string, string, string, string, string, string | undefined];
     if (!realDate(y, m, d) || +h > 23 || +mi > 59 || +s > 59) return { ok: false, message: `${field} isn't a real date and time: “${text}”. ${EXAMPLES}` };
-    // London is either UTC (GMT) or UTC+1 (BST). Try both, and keep the ones
-    // London's own clock agrees with.
+    // Every moment this London time names: usually one, two when the clocks go
+    // back, none when they go forward.
     const date = `${y}-${m}-${d}`;
     const clock = `${h}:${mi}`;
-    const asUtc = Date.UTC(+y, +m - 1, +d, +h, +mi, +s);
-    const fits = [asUtc - 3_600_000, asUtc].map((t) => new Date(t)).filter((t) => londonDate(t) === date && londonClock(t) === clock);
+    const fits = londonInstants(date, clock).map((t) => new Date(t.getTime() + +s * 1000));
     if (fits.length === 2) {
       return {
         ok: false,
@@ -66,8 +65,9 @@ export function parseTime(value: string, field: string): ParsedTime {
  * show it: their calculators read it as the first, BST, run.
  */
 export function inRepeatedHourSecondTime(at: Date): boolean {
-  const hourBefore = new Date(at.getTime() - 3_600_000);
-  return londonDate(hourBefore) === londonDate(at) && londonClock(hourBefore) === londonClock(at);
+  const runs = londonInstants(londonDate(at), londonClock(at));
+  const offset = at.getTime() - (runs[1]?.getTime() ?? Number.NaN);
+  return offset >= 0 && offset < 60_000;
 }
 
 export const LINK_SHOWS_FIRST_TIME =

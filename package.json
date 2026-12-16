@@ -41,9 +41,9 @@
   },
   "dependencies": {
     "@modelcontextprotocol/server": "^2.5.0",
-    "@openhousing/clocks": "0.1.1",
-    "@openhousing/legal-rules": "0.1.1",
-    "@openhousing/updates": "0.1.2",
+    "@openhousing/clocks": "0.1.2",
+    "@openhousing/legal-rules": "0.1.2",
+    "@openhousing/updates": "0.1.3",
     "zod": "^4.2.0"
   },
   "devDependencies": {

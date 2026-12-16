@@ -1,6 +1,6 @@
 {
-  "source": "https://github.com/openhousing-uk/housing-updates/releases/download/v0.1.2/golden-tests.json",
-  "version": "0.1.2",
+  "source": "https://github.com/openhousing-uk/housing-updates/releases/download/v0.1.3/golden-tests.json",
+  "version": "0.1.3",
   "families": [
     {
       "family": "awaab",

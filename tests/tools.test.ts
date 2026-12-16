@@ -102,7 +102,8 @@ describe("when_is_it_due: answers and errors", () => {
     expect((r.sources as unknown[]).length).toBeGreaterThan(0);
     expect(r.link).toBe("https://clocks.openhousing.org.uk/?situation=damp-and-mould&reported=2027-05-28T16%3A55");
     expect(r.not_legal_advice).toMatch(/legal advice/);
-    expect(r.versions).toMatchObject({ "@openhousing/clocks": "0.1.1" });
+    const deps = (JSON.parse(readFileSync(new URL("../package.json", import.meta.url), "utf8")) as { dependencies: Record<string, string> }).dependencies;
+    expect(r.versions).toMatchObject({ "@openhousing/clocks": deps["@openhousing/clocks"] });
     expect(text(result)).toMatch(/legal advice/);
     expect(text(result)).toContain(r.link as string);
   });

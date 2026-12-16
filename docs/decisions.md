@@ -8,7 +8,9 @@ This file records choices made where `SPEC.md` is silent, and questions for Rich
 
 1. **Which placeholders count as personal data.** `get_update_wording` refuses values for `resident_name`, `address`, `reference` and `staff_name`, which name or locate a person. Other placeholders are free text (`issue`, `findings`, `complaint_summary` and others) and could hold personal details if someone typed them in. The tool description says not to, but the tool can't tell. Is that the right line, or should the tool refuse to fill in free-text placeholders too?
 
-2. **Peer comparison in `tsm_results`.** It gives the median for landlords of the same type and size in the published data, so journey 2 can answer "how do we compare with similar landlords?". The connector works this out itself, from the same data. Is that the right comparison, or would you rather it gave only the landlord's own results?
+### Answered, 16 December 2026
+
+- **Peer comparison in `tsm_results`:** the median for landlords of the same type and size is the right comparison. It stays as it is.
 
 ### Answered, 14 December 2026
 
@@ -42,7 +44,7 @@ And, from milestone 1:
 - **`what_drives_tsm`** lists activities, grouped by function. The model doesn't link TP01 to particular work, and the answer says so, in the model's words.
 - **`regulation`**: "changing" means a change dated today or later, in London, worked out when asked, rather than on the date the bundled copy was built, so it doesn't go stale between releases. A change dated only to a month or a year counts until that month or year is over. Each answer says it isn't legal advice.
 - **`tsm_results`** finds a landlord by registration number, exact name, or words only one landlord's name has (and says so, to check). Otherwise it lists close matches and never guesses. Tenure is labelled as the Regulator's data has it.
-- **`tsm_results` also gives a peer median:** the median for landlords of the same type and size in the same published data, worked out by the connector. Journey 2 asks "how do we compare with similar landlords?", and the spec's tool returns only one landlord's results. Each answer says the median is the connector's own calculation, and repeats the Regulator's cautions about comparing. Is a median of landlords of the same type and size the right comparison? See "Questions for Richard".
+- **`tsm_results` also gives a peer median:** the median for landlords of the same type and size in the same published data, worked out by the connector. Journey 2 asks "how do we compare with similar landlords?", and the spec's tool returns only one landlord's results. Each answer says the median is the connector's own calculation, and repeats the Regulator's cautions about comparing. Richard confirmed this is the right comparison on 16 December 2026.
 - **Links to the atlas** open a service at its own entry (`#S08`), a layer (`?layer=tsm`) or a landlord's results (`?layer=tsm&landlord=L4240`). The atlas can't yet open at a function or activity, so those link to the atlas itself.
 
 ### Resources and prompts
@@ -87,7 +89,7 @@ And, from milestone 1:
 ### Times
 
 - **`started_at` (and each event's times) can be an exact time with an offset,** such as `2027-05-28T16:55:00+01:00` or `...Z`, **or a London date and time with no offset,** such as `2027-05-28T16:55`. The tool descriptions say which.
-- **A London time is checked against London's own clock,** using `londonDate` and `londonClock` from `@openhousing/clocks`. The time that happens twice when the clocks go back is refused, with the two exact times to choose from. The time that never happens when they go forward is refused too. (Housing clocks' calculator reads them as the first time, and as GMT; the spec asks the connector to reject anything ambiguous.)
+- **A London time is read with `londonInstants` from `@openhousing/clocks`** (from 0.1.2, added for the connector), which gives every moment a London date and time names: one, two or none. The time that happens twice when the clocks go back is refused, with the two exact times to choose from. The time that never happens when they go forward is refused too. (Housing clocks' calculator reads them as the first time, and as GMT; the spec asks the connector to reject anything ambiguous.)
 - **A date without a time is refused,** because some deadlines are counted in hours.
 - **"From now"** in Housing clocks' answer uses the real time. Tests fix it at 12:00 UTC on 11 December 2026, as Housing clocks' tests do.
 
