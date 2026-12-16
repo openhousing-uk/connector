@@ -102,7 +102,8 @@ describe("when_is_it_due: answers and errors", () => {
     expect((r.sources as unknown[]).length).toBeGreaterThan(0);
     expect(r.link).toBe("https://clocks.openhousing.org.uk/?situation=damp-and-mould&reported=2027-05-28T16%3A55");
     expect(r.not_legal_advice).toMatch(/legal advice/);
-    expect(r.versions).toMatchObject({ "@openhousing/clocks": "0.1.1" });
+    const deps = (JSON.parse(readFileSync(new URL("../package.json", import.meta.url), "utf8")) as { dependencies: Record<string, string> }).dependencies;
+    expect(r.versions).toMatchObject({ "@openhousing/clocks": deps["@openhousing/clocks"] });
     expect(text(result)).toMatch(/legal advice/);
     expect(text(result)).toContain(r.link as string);
   });
@@ -217,6 +218,28 @@ describe("get_update_wording", () => {
     const r = await tools.call("get_update_wording", { update: "awaab.significant.acknowledge", values: { [name]: "anything" } });
     expect(r.isError).toBe(true);
     expect(text(r)).toMatch(/would identify a person/);
+  });
+
+  it.each(["issue", "findings", "complaint_summary", "keep_safe_advice", "review_outcome"])("refuses a value for %s, which describes the case", async (name) => {
+    const r = await tools.call("get_update_wording", { update: "awaab.significant.acknowledge", values: { landlord_name: "Example Homes", [name]: "anything" } });
+    expect(r.isError).toBe(true);
+    expect(text(r)).toMatch(/describes the resident's case/);
+    expect(text(r)).toMatch(/fill in yourself/);
+  });
+
+  it("fills in only placeholders that can't identify a person or describe their case", async () => {
+    const { PLACEHOLDERS } = await import("@openhousing/updates");
+    const { FILLABLE_PLACEHOLDERS } = await import("../src/tools/get-update-wording.js");
+    // Every allowed name is a real placeholder, and none of the case-describing ones are allowed.
+    for (const id of FILLABLE_PLACEHOLDERS) expect(PLACEHOLDERS.some((p) => p.id === id)).toBe(true);
+    for (const id of ["resident_name", "address", "reference", "staff_name", "issue", "findings", "complaint_summary", "outcome_sought", "remedy", "accommodation_details"]) {
+      expect(FILLABLE_PLACEHOLDERS as readonly string[]).not.toContain(id);
+    }
+    // The answer says which of the text's placeholders the tool takes.
+    const r = structured(await tools.call("get_update_wording", { update: "awaab.significant.acknowledge" }));
+    const ps = r.placeholders as { id: string; can_pass: boolean }[];
+    expect(ps.find((p) => p.id === "landlord_name")?.can_pass).toBe(true);
+    expect(ps.filter((p) => !p.can_pass).length).toBeGreaterThan(0);
   });
 
   it("refuses an unknown placeholder, and lists the names", async () => {

@@ -12,14 +12,14 @@ importers:
         specifier: ^2.5.0
         version: 2.5.0
       '@openhousing/clocks':
-        specifier: 0.1.1
-        version: 0.1.1
-      '@openhousing/legal-rules':
-        specifier: 0.1.1
-        version: 0.1.1
-      '@openhousing/updates':
         specifier: 0.1.2
         version: 0.1.2
+      '@openhousing/legal-rules':
+        specifier: 0.1.2
+        version: 0.1.2
+      '@openhousing/updates':
+        specifier: 0.1.3
+        version: 0.1.3
       zod:
         specifier: ^4.2.0
         version: 4.6.7
@@ -299,16 +299,16 @@ packages:
     resolution: {integrity: sha512-+dFfxiExDbgLF9rvHgEHbgXUwtl2aGjHNcnPZpnlakm8CSqGj6a47tOJhHAvyk2dwiwZurvtszEtmfrfn3iI5g==}
     engines: {node: '>=20'}
 
-  '@openhousing/clocks@0.1.1':
-    resolution: {integrity: sha512-al0A6tcr7VbrYu4Mx0EhAhY6Kd0TVmqi0FwxgX9wEYn4jzBHYeG3NelWfFTMADLbqZQjCFyGklPbA2CAe4THXA==}
+  '@openhousing/clocks@0.1.2':
+    resolution: {integrity: sha512-jk5rzf6kljloKDcNAGZikW71OPLxwKy6Aq1VtE5mMPB+6+Ak8ekfUVXmCaA2NI56l9FOsk4xq22Qw3qyxewG+Q==}
     engines: {node: '>=22'}
 
-  '@openhousing/legal-rules@0.1.1':
-    resolution: {integrity: sha512-D1u8+paYPVhNsN1c8BwT+lNv/qDl1QVsAvnyOQoXzqpVGPLroZGYWjR25UKiXgsMkGfMvuPDkUw7GYwaGaH3iA==}
+  '@openhousing/legal-rules@0.1.2':
+    resolution: {integrity: sha512-R6OFP5gOfoFJHuMWVVMaYC4eIEizYGkMWluOtSyj8yfeiWDAAv3ogAHY+wawGp2bFQfYsmy/nDZdFwjfJb6cgA==}
     engines: {node: '>=22'}
 
-  '@openhousing/updates@0.1.2':
-    resolution: {integrity: sha512-DyKUBB2cBq5j+9qchqTBHEFtbyJJGSnPt5xZGjKxRmtiKbgHfGiJ+2qXKZ/mcd6NaA4SEnUEF07tTiOBxPe0ZQ==}
+  '@openhousing/updates@0.1.3':
+    resolution: {integrity: sha512-JReYrone4PjwRxLV4BdGZcN0WdTGnrbjrYe4+cJmMKdj1Wsn/j/DvolwQdK3zgJQfgkhqMTOzN7fk6pYww8u3A==}
     engines: {node: '>=22'}
 
   '@opentelemetry/api@1.9.1':
@@ -1219,16 +1219,16 @@ snapshots:
       '@opentelemetry/api': 1.9.1
       zod: 4.6.7
 
-  '@openhousing/clocks@0.1.1':
+  '@openhousing/clocks@0.1.2':
     dependencies:
-      '@openhousing/legal-rules': 0.1.1
+      '@openhousing/legal-rules': 0.1.2
 
-  '@openhousing/legal-rules@0.1.1': {}
+  '@openhousing/legal-rules@0.1.2': {}
 
-  '@openhousing/updates@0.1.2':
+  '@openhousing/updates@0.1.3':
     dependencies:
-      '@openhousing/clocks': 0.1.1
-      '@openhousing/legal-rules': 0.1.1
+      '@openhousing/clocks': 0.1.2
+      '@openhousing/legal-rules': 0.1.2
 
   '@opentelemetry/api@1.9.1': {}
 
