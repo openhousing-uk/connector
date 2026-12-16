@@ -6,7 +6,8 @@ This file records choices made where `SPEC.md` is silent, and questions for Rich
 
 ### Open
 
-None.
+1. **The domain.** `mcp.openhousing.org.uk` needs the DNS for `openhousing.org.uk` moved from AWS Route 53 to Cloudflare (free, but every record moves), or Cloudflare's Business plan, or the Worker's own `workers.dev` address for now. See `docs/hosting.md`. Which would you like?
+2. **The connector's mark.** A plug inside the house, its cable leaving through the gap in the outline (`site/brand/`). Is it right, and should it go into the Open Housing homepage repository's `brand/projects/`?
 
 ### Answered, 16 December 2026
 
@@ -25,6 +26,37 @@ The six decisions in `SPEC.md`:
 
 And, from milestone 1:
 - **Housing updates' "not legal advice" note:** Housing updates 0.1.2 exports it, as Housing clocks does. The connector uses 0.1.2: `what_to_tell_residents` gives the answer's own notes, and `get_update_wording` the exported ones, so they can't drift from the page. The golden test cases are unchanged from 0.1.1.
+
+## Milestone 3 decisions
+
+### The hosted server
+
+- **`src/http.ts` is the Worker; the handler is `src/hosted.ts`.** Cloudflare Workers treats every export of its entry file as an entry point, so the entry file exports only the Worker, and the tests use the handler directly.
+- **The SDK's `createMcpHandler`,** stateless, with a fresh server for each request, as on your own computer. It answers older (2025) clients too. Answers are plain JSON, or an event stream for older clients; the tools never send progress messages.
+- **It checks the address and the web page origin,** which the SDK leaves to the server. It answers only for `mcp.openhousing.org.uk` (`ALLOWED_HOSTS`), and refuses calls from web pages on other sites (`ALLOWED_ORIGINS`, empty). Assistants call it from their own servers or apps, which send no `Origin` header.
+- **Requests over 64 KiB are refused.** The largest real request is well under 4 KiB.
+- **The rate limit is 300 requests a minute for each address,** in each Cloudflare location, using Cloudflare's rate limiting binding. The spec asks for a modest limit per address, but many people can share one: everyone using Claude on the web reaches the server from Anthropic's addresses, and a landlord's staff often share one office address. Cloudflare's own documentation advises against limiting by address for this reason. 300 a minute still stops one address flooding the server. Cloudflare's limits are approximate.
+- **The log is one line per request,** of a fixed shape (`LogLine`): the JSON-RPC method, the tool's name if it's one of ours (anything else is logged as "unknown", so nothing typed can reach the log), the time, how long it took and whether it worked. Cloudflare's per-request "invocation logs" are off, because they include request headers, and so the caller's address. Logpush is off. A test checks a distinctive value passed to a tool never reaches the log.
+- **The same tests run through the hosted server.** `pnpm test:http` runs every unit and golden test again, with the test client connected over HTTP to the hosted handler, in the same process. `tests/http.test.ts` checks the hosted server's own rules. The server was also run in Cloudflare's own runtime with `wrangler dev`, and every tool called over real HTTP (`scripts/smoke-http.ts`).
+- **Wrangler needs Node 22.19 or later.** The project still asks for Node 22.
+
+### Hosting
+
+- **The domain's DNS is on AWS Route 53,** and a Worker can only use `mcp.openhousing.org.uk` if Cloudflare runs the domain's DNS, or on Cloudflare's Business plan. See "Questions for Richard" and `docs/hosting.md`.
+- **Deploying is by hand,** with the Deploy workflow on `main`, which runs every check first and calls every tool at the live address afterwards. It needs two secrets in GitHub's settings.
+
+### The page
+
+- **Plain HTML in `site/`, with no build step and no scripts.** Cloudflare serves it from the same Worker. The Open Housing look (`openhousing.css`) and fonts are copied unchanged from Housing updates.
+- **The connector's own mark:** the open-outline house with a plug inside, its cable leaving through the gap in the outline. Drawn in the same colours as the other projects' marks, as `brand/projects/README.md` in the Open Housing homepage repository asks. It isn't in that repository yet. See "Questions for Richard".
+- **The steps for each assistant** come from each product's own documentation, read on 16 December 2026: Claude's help centre (custom connectors and local servers), Claude Code's documentation, VS Code's, and Microsoft Learn's for Copilot Studio. Each section links to them. VS Code is moving its settings file, and its old `.vscode/mcp.json` stops working in February 2027, so the page gives its guided "MCP: Add Server" steps instead of a file. Microsoft's documentation gives no way for people to add a connector to Microsoft 365 Copilot by its address, so the page says to use a Copilot Studio agent.
+- **Running it on your own computer** needs the npm package, which is milestone 4's, so the page says those steps work from version 0.1.0. Remove that note when it's released.
+- **`pnpm site:check`** runs axe-core's WCAG 2.2 AA checks on both pages in light and dark mode at 1300, 390 and 320 pixels wide, checks neither page is wider than a phone, and checks every link within the page leads somewhere. It runs in CI in Chromium.
+
+### The MCP Registry
+
+- **`server.json`** lists the hosted address and the npm package, named `io.github.openhousing-uk/connector`. It's valid against the registry's 2025-12-11 schema (checked with that schema on 16 December 2026), and a test keeps it in step with `package.json` and `wrangler.jsonc`. It isn't submitted: see `docs/hosting.md`.
+- **The name is GitHub-based,** not `uk.org.openhousing/connector`, because GitHub-based names need no DNS record or key. Publishing to an organisation's name needs an owner's token, as `docs/hosting.md` says.
 
 ## Milestone 2 decisions
 

@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.openhousing-uk/connector",
+  "title": "Open Housing connector",
+  "description": "Deadlines, resident updates and the Open Housing Operating Model, for social landlords in England",
+  "version": "0.1.0",
+  "websiteUrl": "https://mcp.openhousing.org.uk/",
+  "repository": { "url": "https://github.com/openhousing-uk/connector", "source": "github" },
+  "icons": [
+    { "src": "https://mcp.openhousing.org.uk/brand/favicon.svg", "mimeType": "image/svg+xml" },
+    { "src": "https://mcp.openhousing.org.uk/brand/apple-touch-icon.png", "mimeType": "image/png", "sizes": ["180x180"] }
+  ],
+  "remotes": [{ "type": "streamable-http", "url": "https://mcp.openhousing.org.uk/mcp" }],
+  "packages": [
+    { "registryType": "npm", "identifier": "@openhousing/mcp", "version": "0.1.0", "runtimeHint": "npx", "transport": { "type": "stdio" } }
+  ]
+}

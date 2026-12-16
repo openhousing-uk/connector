@@ -1,0 +1,29 @@
+// The hosted connector on Cloudflare Workers: the page in site/, and the MCP
+// server (src/http.ts) at /mcp. See docs/hosting.md.
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "openhousing-mcp",
+  "main": "src/http.ts",
+  "compatibility_date": "2026-12-16",
+  // Don't send wrangler's usage statistics to Cloudflare.
+  "send_metrics": false,
+  // The page. Requests that don't match a file go to src/http.ts.
+  "assets": { "directory": "./site" },
+  "vars": {
+    // The addresses the server answers for. Add the workers.dev address here to try it before the domain is set up.
+    "ALLOWED_HOSTS": "mcp.openhousing.org.uk",
+    // Web pages allowed to call it. None: assistants call it from their servers or apps, which send no Origin.
+    "ALLOWED_ORIGINS": ""
+  },
+  // A modest limit per address, in each Cloudflare location. Generous, because many people can share one
+  // address: everyone using Claude on the web comes from Anthropic's, and a landlord's staff often share one.
+  "ratelimits": [{ "name": "LIMITER", "namespace_id": "1001", "simple": { "limit": 300, "period": 60 } }],
+  "observability": {
+    // Only the one line src/http.ts logs per request. Cloudflare's own per-request logs are off,
+    // because they include request headers, and so the caller's address.
+    "logs": { "enabled": true, "invocation_logs": false }
+  },
+  // Never send logs anywhere else.
+  "logpush": false,
+  "routes": [{ "pattern": "mcp.openhousing.org.uk", "custom_domain": true }]
+}

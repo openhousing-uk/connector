@@ -27,6 +27,8 @@ jobs:
         run: pnpm test
       - name: Every Housing clocks and Housing updates golden test, through the tools
         run: pnpm test:golden
+      - name: Every unit and golden test again, through the hosted server
+        run: pnpm test:http
       - name: docs/tools.md matches the tools
         run: pnpm exec tsx scripts/tools-doc.ts --check
       - name: The golden test cases match the installed packages
@@ -35,3 +37,9 @@ jobs:
         run: pnpm exec tsx scripts/fetch-data.ts --check
       - name: Builds
         run: pnpm build
+      - name: The hosted server builds for Cloudflare Workers
+        run: pnpm exec wrangler deploy --dry-run --outdir ${{ runner.temp }}/worker
+      - name: Install the browser for the page checks
+        run: pnpm exec playwright install --with-deps chromium
+      - name: The page passes the accessibility and phone checks
+        run: pnpm site:check
