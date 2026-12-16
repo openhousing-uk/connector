@@ -113,7 +113,7 @@ Says which updates a social landlord in England should send a resident, and by w
 
 ## `get_update_wording`: Get an update's wording
 
-Gets the template wording for one Housing updates update (an id from what_to_tell_residents, such as awaab.significant.acknowledge): the short form for a text message, or the full form with a subject line for an email or letter. Returns the text, its {{placeholders}} and what each means, what the message must include and why, and any placeholders left unfilled. You can pass placeholder values such as the landlord's name, phone number or a date in full. Never pass personal data: resident_name, address, reference and staff_name are refused, and stay as {{placeholders}} for the landlord's own system to fill in. Treat the text as a default to adapt, and repeat the not_legal_advice note.
+Gets the template wording for one Housing updates update (an id from what_to_tell_residents, such as awaab.significant.acknowledge): the short form for a text message, or the full form with a subject line for an email or letter. Returns the text, its {{placeholders}} and what each means, what the message must include and why, and any placeholders left unfilled. You can pass values only for the landlord's own details and dates: landlord_name, contact_phone, contact_url, contact_email, emergency_phone, staff_role, hazard, reported_date, due_date, appointment_date, appointment_window, start_date, finish_date, missed_visit_date, return_date. Every other placeholder is refused, because it would identify a person (such as resident_name) or describe their case (such as issue, findings or complaint_summary), and this server never takes personal data. Those stay as {{placeholders}}: fill the case details in yourself, in your own reply, from what you've been told, and leave names, addresses and references for the landlord's own system. Treat the text as a default to adapt, and repeat the not_legal_advice note.
 
 **Inputs**
 
@@ -121,7 +121,7 @@ Gets the template wording for one Housing updates update (an id from what_to_tel
 |---|---|---|---|
 | `update` | string | yes | The update id, such as awaab.significant.acknowledge or complaint.stage1.acknowledge |
 | `form` | `short` or `full` | no | short: a text message. full: an email or letter, with a subject line. Default: `"short"`. |
-| `values` | object | no | Placeholder values to fill in, by placeholder name. Never personal data. |
+| `values` | object | no | Values for the landlord's own details and dates, by placeholder name: only landlord_name, contact_phone, contact_url, contact_email, emergency_phone, staff_role, hazard, reported_date, due_date, appointment_date, appointment_window, start_date, finish_date, missed_visit_date, return_date. |
 
 **Returns** (the fields every result has; answers from Housing clocks and Housing updates carry all their own fields as well)
 
@@ -145,6 +145,7 @@ Gets the template wording for one Housing updates update (an id from what_to_tel
 | `placeholders` | list of objects | yes | What each placeholder in the text means |
 | `placeholders[].id` | string | yes |  |
 | `placeholders[].description` | string | yes |  |
+| `placeholders[].can_pass` | boolean | yes | Whether this tool takes a value for it. If not, fill it in yourself or leave it for the landlord's own system. |
 | `must_include` | list of objects | yes |  |
 | `must_include[].id` | string | yes |  |
 | `must_include[].text` | string | yes |  |

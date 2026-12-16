@@ -6,10 +6,11 @@ This file records choices made where `SPEC.md` is silent, and questions for Rich
 
 ### Open
 
-1. **Which placeholders count as personal data.** `get_update_wording` refuses values for `resident_name`, `address`, `reference` and `staff_name`, which name or locate a person. Other placeholders are free text (`issue`, `findings`, `complaint_summary` and others) and could hold personal details if someone typed them in. The tool description says not to, but the tool can't tell. Is that the right line, or should the tool refuse to fill in free-text placeholders too?
+None.
 
 ### Answered, 16 December 2026
 
+- **Placeholders that describe the case are refused too.** `get_update_wording` used to refuse only `resident_name`, `address`, `reference` and `staff_name`. Free-text placeholders such as `issue`, `findings` and `complaint_summary` could still be filled in, and could hold personal details, such as a resident's health. Once the connector is hosted, those would reach Open Housing's server. The tool now fills in only an allowed list of 15 placeholders: the landlord's own details, dates, a visit's time window, the type of hazard and a job title. Everything else stays as a `{{placeholder}}`. The assistant fills in the case details itself, in its own reply, so they never leave the chat; names, addresses and references are left for the landlord's own system. A placeholder Housing updates adds later is refused until it's added to the list. This matches the spec's "never names, addresses or case details".
 - **Peer comparison in `tsm_results`:** the median for landlords of the same type and size is the right comparison. It stays as it is.
 
 ### Answered, 14 December 2026
