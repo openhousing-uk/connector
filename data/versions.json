@@ -1,21 +1,21 @@
 {
   "operating_model": {
-    "version": "0.3.0",
-    "released": "2026-11-21",
-    "tag": null,
-    "source": "a local build, not a release",
+    "version": "0.4.0",
+    "released": "2026-12-15",
+    "tag": "v0.4.0",
+    "source": "https://github.com/openhousing-uk/open-housing-operating-model/releases/download/v0.4.0/open-housing-operating-model-dist.zip",
     "licence": "CC-BY-4.0",
     "files": {
-      "open-housing-operating-model.json": "cdb55969b49bad36c8eb0ffb14a209b5748134ccc76eb4c51eaa8ed68e6d6e78",
+      "open-housing-operating-model.json": "75e738ca86f36a86d1887072447108c643b6c6559e3147766f2835d71394bb9b",
       "open-housing-components.csv.json": "b5104c6b4e07c44d7525c9fe567ef77ca5a4cc41e8d0033b653ab4d6b74eb6d7",
       "layers--ai-impact.json": "0ebcb7e36d36c2504c9bd7054ce303ba664c605cbaadaaf370cd888717125c82",
       "layers--communications.json": "9e364d457804c38b8507e70d4894e407f960d0329e4264e9c540ae74b55ce65c",
       "layers--data-standards.json": "6c8a1e072b82ccf8a1806e028540f9bd795cd9903bd5920b88dd2b6ce632f1c3",
-      "layers--regulation.json": "4e9a3ec0999f1dd5718da735bf158d3954c1e9ec23b849a1d6d087fb523f91a7",
+      "layers--regulation.json": "5107a02c3623489f14d286f24904870f0af99d536ae6defd5d728d9fc4fe1afc",
       "layers--tsm.json": "4c76d6a2a98f00fd173fd3085c82c62d73c07cbe6d68f6d5b5d439655fe6af2d",
       "layers--tsm-results.json": "3fb59fe7e9646a586a550b3ff23965c6e187ad24745e89eb918aef84b5181469",
       "information--information-model.json": "5c43ee6b6f427cde00840c74ad3ed180d9097f73937eaaa50080371270e3bc9b",
-      "model-for-ai.md.json": "f73d9e185c3f04da3edbe93bdc32b5d9674cfa242fdab43cca829cbbcbb424dc"
+      "model-for-ai.md.json": "9941c2f43a202ec964efb959ed33f285e886c04a0c359a72712c7925a358e774"
     }
   }
 }
