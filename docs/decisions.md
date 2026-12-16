@@ -34,7 +34,7 @@ And, from milestone 1:
 - **`pnpm data:fetch --tag <release>`** saves the files the tools use into `data/operating-model/`, and records the release and each file's checksum in `data/versions.json`. `pnpm check` fails if a file has changed, or if the data didn't come from a release. `--from <folder>` reads a local build instead, for trying out a change before it's released.
 - **The bundled data is the operating model's `v0.4.0` release** (16 December 2026). The first `v0.4.0` release's files still said 0.3.0, because the model's version hadn't been updated first, so `pnpm data:fetch` now refuses a release whose files give a different version from its tag. The model's release workflow now checks the same thing (openhousing-uk/open-housing-operating-model#42), and the release was re-made.
 - **Markdown and CSV are saved as JSON** (the text, or the rows), so every file is imported the same way. Nothing is read from disk or fetched when answering, and the same imports will work on Cloudflare Workers in milestone 3.
-- **Start-up** builds every index in about a fifth of a second. A test checks it stays under one.
+- **Start-up** builds every index in about a fifth of a second. A test checks it stays under one: the fastest of three runs, after one that compiles the TypeScript. A single run on GitHub's machines once took just over a second, while compiling and running alongside the other tests.
 
 ### The tools
 
