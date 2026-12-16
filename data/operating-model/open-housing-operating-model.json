@@ -1,0 +1,5963 @@
+{
+ "meta": {
+  "name": "Open Housing Operating Model",
+  "version": "0.4.0",
+  "released": "2026-12-15",
+  "licence": "CC-BY-4.0",
+  "scope": "A generic housing association in England",
+  "repo_url": "https://github.com/openhousing-uk/open-housing-operating-model",
+  "site_url": "https://operating-model.openhousing.org.uk/"
+ },
+ "services": {
+  "patterns": [
+   {
+    "id": "apply",
+    "name": "Apply",
+    "description": "Ask for something that needs a decision about eligibility or suitability"
+   },
+   {
+    "id": "book",
+    "name": "Book",
+    "description": "Arrange for something to happen at a time that suits"
+   },
+   {
+    "id": "pay",
+    "name": "Pay",
+    "description": "Pay money, or agree how to pay it"
+   },
+   {
+    "id": "request",
+    "name": "Request",
+    "description": "Ask for help, permission or something to be provided"
+   },
+   {
+    "id": "tell",
+    "name": "Tell",
+    "description": "Report something or let the organisation know about a change"
+   },
+   {
+    "id": "check",
+    "name": "Check",
+    "description": "Find out information or the status of something"
+   }
+  ],
+  "users": [
+   {
+    "id": "applicants",
+    "name": "People looking for a home"
+   },
+   {
+    "id": "tenants",
+    "name": "Tenants"
+   },
+   {
+    "id": "owners",
+    "name": "Shared owners and leaseholders"
+   },
+   {
+    "id": "community",
+    "name": "Neighbours, family and the wider community"
+   },
+   {
+    "id": "businesses",
+    "name": "Businesses"
+   },
+   {
+    "id": "colleagues",
+    "name": "Colleagues"
+   }
+  ],
+  "groups": [
+   {
+    "id": "finding-a-home",
+    "name": "Finding a home"
+   },
+   {
+    "id": "moving",
+    "name": "Moving in, moving on"
+   },
+   {
+    "id": "my-home",
+    "name": "Looking after my home"
+   },
+   {
+    "id": "money",
+    "name": "Money"
+   },
+   {
+    "id": "my-tenancy",
+    "name": "My tenancy and details"
+   },
+   {
+    "id": "owning",
+    "name": "Owning my home"
+   },
+   {
+    "id": "where-i-live",
+    "name": "Where I live"
+   },
+   {
+    "id": "support",
+    "name": "Support"
+   },
+   {
+    "id": "having-a-say",
+    "name": "Having a say"
+   },
+   {
+    "id": "working-here",
+    "name": "Working here"
+   }
+  ],
+  "services": [
+   {
+    "code": "S01",
+    "name": "Rent a home",
+    "group": "finding-a-home",
+    "users": [
+     "applicants"
+    ],
+    "goal": "Find a home I can afford and that meets my needs",
+    "requests": [
+     {
+      "code": "S01.1",
+      "name": "Apply to rent a home",
+      "pattern": "apply",
+      "uses": [
+       "02.1",
+       "02.2",
+       "02.3"
+      ],
+      "specialist": []
+     },
+     {
+      "code": "S01.2",
+      "name": "Rent a supported home",
+      "pattern": "apply",
+      "uses": [
+       "09.2.1",
+       "09.2.4",
+       "02.3"
+      ],
+      "specialist": [
+       "supported"
+      ]
+     },
+     {
+      "code": "S01.3",
+      "name": "View a home and accept an offer",
+      "pattern": "book",
+      "uses": [
+       "02.4",
+       "03.5.2"
+      ],
+      "specialist": []
+     },
+     {
+      "code": "S01.4",
+      "name": "Check my housing application",
+      "pattern": "check",
+      "uses": [
+       "02.1.3"
+      ],
+      "specialist": []
+     },
+     {
+      "code": "S01.5",
+      "name": "Update my housing application",
+      "pattern": "tell",
+      "uses": [
+       "02.1.2",
+       "02.1.3",
+       "01.4.2"
+      ],
+      "specialist": []
+     },
+     {
+      "code": "S01.6",
+      "name": "Ask for a review of a housing decision",
+      "pattern": "request",
+      "uses": [
+       "02.1.2",
+       "02.4.4"
+      ],
+      "specialist": []
+     }
+    ],
+    "specialist": []
+   },
+   {
+    "code": "S02",
+    "name": "Buy a home",
+    "group": "finding-a-home",
+    "users": [
+     "applicants"
+    ],
+    "specialist": [
+     "sales"
+    ],
+    "goal": "Buy a home, or part of one, that I can afford",
+    "requests": [
+     {
+      "code": "S02.1",
+      "name": "Buy a shared ownership home",
+      "pattern": "pay",
+      "uses": [
+       "10.1"
+      ],
+      "specialist": []
+     },
+     {
+      "code": "S02.2",
+      "name": "Buy a Rent to Buy home",
+      "pattern": "pay",
+      "uses": [
+       "10.9.3",
+       "10.9.4"
+      ],
+      "specialist": []
+     },
+     {
+      "code": "S02.3",
+      "name": "Buy a home outright",
+      "pattern": "pay",
+      "uses": [
+       "10.9.1",
+       "10.9.2"
+      ],
+      "specialist": []
+     }
+    ]
+   },
+   {
+    "code": "S03",
+    "name": "Rent a commercial property",
+    "group": "finding-a-home",
+    "users": [
+     "businesses"
+    ],
+    "specialist": [
+     "commercial"
+    ],
+    "goal": "Rent and run premises for my business",
+    "requests": [
+     {
+      "code": "S03.1",
+      "name": "Rent a commercial property",
+      "pattern": "apply",
+      "uses": [
+       "13.10.1",
+       "13.10.2"
+      ],
+      "specialist": []
+     },
+     {
+      "code": "S03.2",
+      "name": "Pay my commercial rent",
+      "pattern": "pay",
+      "uses": [
+       "13.10.3"
+      ],
+      "specialist": []
+     },
+     {
+      "code": "S03.3",
+      "name": "Repair my commercial property",
+      "pattern": "book",
+      "uses": [
+       "13.10.4"
+      ],
+      "specialist": []
+     }
+    ]
+   },
+   {
+    "code": "S04",
+    "name": "Move into my new home",
+    "group": "moving",
+    "users": [
+     "tenants"
+    ],
+    "goal": "Move in and get settled quickly",
+    "requests": [
+     {
+      "code": "S04.1",
+      "name": "Sign my tenancy",
+      "pattern": "book",
+      "uses": [
+       "02.5.1",
+       "02.5.2"
+      ],
+      "specialist": []
+     },
+     {
+      "code": "S04.2",
+      "name": "Set up my rent payments",
+      "pattern": "pay",
+      "uses": [
+       "02.5.3",
+       "07.2.1"
+      ],
+      "specialist": []
+     },
+     {
+      "code": "S04.3",
+      "name": "Get help settling in",
+      "pattern": "request",
+      "uses": [
+       "02.6",
+       "02.5.4"
+      ],
+      "specialist": []
+     }
+    ],
+    "specialist": []
+   },
+   {
+    "code": "S05",
+    "name": "Move to a different home",
+    "group": "moving",
+    "users": [
+     "tenants"
+    ],
+    "goal": "Move to a home that suits my needs better",
+    "requests": [
+     {
+      "code": "S05.1",
+      "name": "Exchange my home for another person's",
+      "pattern": "apply",
+      "uses": [
+       "02.7.1",
+       "02.7.2",
+       "02.7.4"
+      ],
+      "specialist": []
+     },
+     {
+      "code": "S05.2",
+      "name": "Ask to transfer to another home",
+      "pattern": "apply",
+      "uses": [
+       "02.7.3"
+      ],
+      "specialist": []
+     }
+    ],
+    "specialist": []
+   },
+   {
+    "code": "S06",
+    "name": "End my tenancy",
+    "group": "moving",
+    "users": [
+     "tenants"
+    ],
+    "goal": "Leave my home without problems or unexpected costs",
+    "requests": [
+     {
+      "code": "S06.1",
+      "name": "End my tenancy",
+      "pattern": "tell",
+      "uses": [
+       "03.1",
+       "07.7.2"
+      ],
+      "specialist": []
+     }
+    ],
+    "specialist": []
+   },
+   {
+    "code": "S07",
+    "name": "Buy my current home",
+    "group": "moving",
+    "users": [
+     "tenants"
+    ],
+    "goal": "Own the home I live in",
+    "requests": [
+     {
+      "code": "S07.1",
+      "name": "Buy my current home",
+      "pattern": "apply",
+      "uses": [
+       "10.8"
+      ],
+      "specialist": []
+     }
+    ],
+    "specialist": []
+   },
+   {
+    "code": "S08",
+    "name": "Repair my home",
+    "group": "my-home",
+    "users": [
+     "tenants"
+    ],
+    "goal": "Get things fixed properly, first time",
+    "requests": [
+     {
+      "code": "S08.1",
+      "name": "Repair my home",
+      "pattern": "book",
+      "uses": [
+       "11.1",
+       "11.2",
+       "11.3",
+       "11.7.1",
+       "11.7.2",
+       "11.8"
+      ],
+      "specialist": []
+     },
+     {
+      "code": "S08.2",
+      "name": "Repair a minor issue in my home",
+      "pattern": "book",
+      "uses": [
+       "11.1.1",
+       "11.2.1",
+       "11.3.1"
+      ],
+      "specialist": []
+     },
+     {
+      "code": "S08.3",
+      "name": "Report an emergency repair",
+      "pattern": "tell",
+      "uses": [
+       "01.6",
+       "11.4"
+      ],
+      "specialist": []
+     },
+     {
+      "code": "S08.4",
+      "name": "Repair damp and mould",
+      "pattern": "book",
+      "uses": [
+       "11.5",
+       "12.9.1",
+       "13.6.9"
+      ],
+      "specialist": []
+     },
+     {
+      "code": "S08.5",
+      "name": "Stop a pest problem",
+      "pattern": "book",
+      "uses": [
+       "05.7"
+      ],
+      "specialist": []
+     },
+     {
+      "code": "S08.6",
+      "name": "Make a disrepair claim",
+      "pattern": "tell",
+      "uses": [
+       "11.6"
+      ],
+      "specialist": []
+     },
+     {
+      "code": "S08.7",
+      "name": "Pay for a repair I'm responsible for",
+      "pattern": "pay",
+      "uses": [
+       "11.9"
+      ],
+      "specialist": []
+     },
+     {
+      "code": "S08.8",
+      "name": "Check or change my repair appointment",
+      "pattern": "book",
+      "uses": [
+       "11.2.1",
+       "11.2.4"
+      ],
+      "specialist": []
+     },
+     {
+      "code": "S08.9",
+      "name": "Check if a repair is my responsibility",
+      "pattern": "check",
+      "uses": [
+       "11.1.4"
+      ],
+      "specialist": []
+     }
+    ],
+    "specialist": []
+   },
+   {
+    "code": "S09",
+    "name": "Keep my home safe",
+    "group": "my-home",
+    "users": [
+     "tenants",
+     "owners"
+    ],
+    "goal": "Know that my home and building are safe",
+    "requests": [
+     {
+      "code": "S09.1",
+      "name": "Service my gas boiler",
+      "pattern": "book",
+      "uses": [
+       "12.1"
+      ],
+      "specialist": []
+     },
+     {
+      "code": "S09.2",
+      "name": "Service my home's electrics",
+      "pattern": "book",
+      "uses": [
+       "12.2"
+      ],
+      "specialist": []
+     },
+     {
+      "code": "S09.3",
+      "name": "Check my smoke and carbon monoxide alarms",
+      "pattern": "book",
+      "uses": [
+       "12.8"
+      ],
+      "specialist": []
+     },
+     {
+      "code": "S09.4",
+      "name": "Check my building is safe",
+      "pattern": "check",
+      "uses": [
+       "12.7.3",
+       "12.7.4",
+       "10.7.2"
+      ],
+      "specialist": []
+     },
+     {
+      "code": "S09.5",
+      "name": "Report a safety concern",
+      "pattern": "tell",
+      "uses": [
+       "12.9"
+      ],
+      "specialist": []
+     },
+     {
+      "code": "S09.6",
+      "name": "Move out while my home is made safe",
+      "pattern": "request",
+      "uses": [
+       "11.4.4",
+       "13.8.3",
+       "02.7.3"
+      ],
+      "specialist": []
+     },
+     {
+      "code": "S09.7",
+      "name": "Get help when an emergency affects my building",
+      "pattern": "tell",
+      "uses": [
+       "01.6",
+       "11.4.3",
+       "22.6.3",
+       "17.6.8"
+      ],
+      "specialist": []
+     }
+    ],
+    "specialist": []
+   },
+   {
+    "code": "S10",
+    "name": "Improve or adapt my home",
+    "group": "my-home",
+    "users": [
+     "tenants"
+    ],
+    "goal": "Have a home that's modern, warm and works for me",
+    "requests": [
+     {
+      "code": "S10.1",
+      "name": "Update my home",
+      "pattern": "book",
+      "uses": [
+       "13.4.2",
+       "13.4.3",
+       "13.4.4",
+       "13.4.5",
+       "17.6.6"
+      ],
+      "specialist": []
+     },
+     {
+      "code": "S10.2",
+      "name": "Make my home warmer and cheaper to heat",
+      "pattern": "book",
+      "uses": [
+       "13.6.2",
+       "13.6.5",
+       "13.6.6",
+       "13.6.7",
+       "13.6.9"
+      ],
+      "specialist": []
+     },
+     {
+      "code": "S10.3",
+      "name": "Make an adaptation to my home",
+      "pattern": "apply",
+      "uses": [
+       "08.7"
+      ],
+      "specialist": []
+     },
+     {
+      "code": "S10.4",
+      "name": "Alter my home",
+      "pattern": "request",
+      "uses": [
+       "04.5.1",
+       "04.5.3"
+      ],
+      "specialist": []
+     },
+     {
+      "code": "S10.5",
+      "name": "Get permission to improve my home",
+      "pattern": "request",
+      "uses": [
+       "04.5.1",
+       "04.5.3"
+      ],
+      "specialist": []
+     }
+    ],
+    "specialist": []
+   },
+   {
+    "code": "S11",
+    "name": "Fix problems in my new home",
+    "group": "my-home",
+    "users": [
+     "owners",
+     "tenants"
+    ],
+    "goal": "Get defects in a newly built home put right",
+    "requests": [
+     {
+      "code": "S11.1",
+      "name": "Fix problems in my new home",
+      "pattern": "book",
+      "uses": [
+       "15.7.2",
+       "15.7.3"
+      ],
+      "specialist": []
+     }
+    ],
+    "specialist": []
+   },
+   {
+    "code": "S12",
+    "name": "Make an insurance claim",
+    "group": "my-home",
+    "users": [
+     "tenants",
+     "owners",
+     "community"
+    ],
+    "goal": "Get compensated when something goes wrong",
+    "requests": [
+     {
+      "code": "S12.1",
+      "name": "Make a claim on insurance",
+      "pattern": "apply",
+      "uses": [
+       "22.2.2",
+       "22.2.3",
+       "22.2.4"
+      ],
+      "specialist": []
+     },
+     {
+      "code": "S12.2",
+      "name": "Get home contents insurance",
+      "pattern": "request",
+      "uses": [
+       "08.1.9"
+      ],
+      "specialist": []
+     }
+    ],
+    "specialist": []
+   },
+   {
+    "code": "S13",
+    "name": "Pay my rent and charges",
+    "group": "money",
+    "users": [
+     "tenants",
+     "owners"
+    ],
+    "goal": "Pay what I owe easily and on time",
+    "requests": [
+     {
+      "code": "S13.1",
+      "name": "Pay a bill",
+      "pattern": "pay",
+      "uses": [
+       "07.1.2",
+       "07.2"
+      ],
+      "specialist": []
+     },
+     {
+      "code": "S13.2",
+      "name": "Pay an overdue bill",
+      "pattern": "pay",
+      "uses": [
+       "07.4.2",
+       "07.4.3",
+       "07.7.1"
+      ],
+      "specialist": []
+     },
+     {
+      "code": "S13.3",
+      "name": "Get a refund",
+      "pattern": "request",
+      "uses": [
+       "07.1.3"
+      ],
+      "specialist": []
+     }
+    ],
+    "specialist": []
+   },
+   {
+    "code": "S14",
+    "name": "Understand what I'm paying",
+    "group": "money",
+    "users": [
+     "tenants",
+     "owners"
+    ],
+    "goal": "Know what I'm paying for and that it's right",
+    "requests": [
+     {
+      "code": "S14.1",
+      "name": "Check my rent account",
+      "pattern": "check",
+      "uses": [
+       "07.1.4",
+       "01.2.1"
+      ],
+      "specialist": []
+     },
+     {
+      "code": "S14.2",
+      "name": "Ask a question about my service charge",
+      "pattern": "check",
+      "uses": [
+       "07.9",
+       "10.6.3"
+      ],
+      "specialist": []
+     },
+     {
+      "code": "S14.3",
+      "name": "Understand my rent increase",
+      "pattern": "check",
+      "uses": [
+       "07.8.3",
+       "17.6.5",
+       "17.6.6"
+      ],
+      "specialist": []
+     }
+    ],
+    "specialist": []
+   },
+   {
+    "code": "S15",
+    "name": "Get help with my finances",
+    "group": "money",
+    "users": [
+     "tenants"
+    ],
+    "goal": "Manage my money and keep my home when times are hard",
+    "requests": [
+     {
+      "code": "S15.1",
+      "name": "Get help with my finances",
+      "pattern": "request",
+      "uses": [
+       "08.1.1",
+       "08.1.2",
+       "08.1.3",
+       "08.1.4"
+      ],
+      "specialist": []
+     },
+     {
+      "code": "S15.2",
+      "name": "Get help with Universal Credit",
+      "pattern": "request",
+      "uses": [
+       "07.3.4",
+       "07.5.1",
+       "07.5.2"
+      ],
+      "specialist": []
+     },
+     {
+      "code": "S15.3",
+      "name": "Get hardship support",
+      "pattern": "apply",
+      "uses": [
+       "08.1.5",
+       "08.1.6"
+      ],
+      "specialist": []
+     },
+     {
+      "code": "S15.4",
+      "name": "Get help if I'm facing eviction",
+      "pattern": "request",
+      "uses": [
+       "07.6",
+       "04.8.1",
+       "08.1.4",
+       "08.3.1"
+      ],
+      "specialist": []
+     }
+    ],
+    "specialist": []
+   },
+   {
+    "code": "S16",
+    "name": "Change my tenancy",
+    "group": "my-tenancy",
+    "users": [
+     "tenants"
+    ],
+    "goal": "Keep my tenancy right for my household",
+    "requests": [
+     {
+      "code": "S16.1",
+      "name": "Change my tenancy type",
+      "pattern": "request",
+      "uses": [
+       "04.1.1",
+       "04.1.2"
+      ],
+      "specialist": []
+     },
+     {
+      "code": "S16.2",
+      "name": "Add or remove someone from my tenancy",
+      "pattern": "request",
+      "uses": [
+       "04.2.2",
+       "04.2.3"
+      ],
+      "specialist": []
+     },
+     {
+      "code": "S16.3",
+      "name": "Take over a tenancy",
+      "pattern": "apply",
+      "uses": [
+       "04.2.1"
+      ],
+      "specialist": []
+     },
+     {
+      "code": "S16.4",
+      "name": "Request permission to keep a pet in my home",
+      "pattern": "request",
+      "uses": [
+       "04.5.2"
+      ],
+      "specialist": []
+     },
+     {
+      "code": "S16.5",
+      "name": "Take in a lodger",
+      "pattern": "request",
+      "uses": [
+       "04.2.4"
+      ],
+      "specialist": []
+     }
+    ],
+    "specialist": []
+   },
+   {
+    "code": "S17",
+    "name": "Sort out a home after someone dies",
+    "group": "my-tenancy",
+    "users": [
+     "community"
+    ],
+    "goal": "Deal with a loved one's home with as little stress as possible",
+    "requests": [
+     {
+      "code": "S17.1",
+      "name": "Tell you someone has died",
+      "pattern": "tell",
+      "uses": [
+       "04.6.2",
+       "04.6.3",
+       "04.6.4"
+      ],
+      "specialist": []
+     }
+    ],
+    "specialist": []
+   },
+   {
+    "code": "S18",
+    "name": "Keep my details up to date",
+    "group": "my-tenancy",
+    "users": [
+     "tenants",
+     "owners"
+    ],
+    "goal": "Be contacted in the way that works for me",
+    "requests": [
+     {
+      "code": "S18.1",
+      "name": "Update my contact details",
+      "pattern": "tell",
+      "uses": [
+       "01.4.2",
+       "01.4.4"
+      ],
+      "specialist": []
+     },
+     {
+      "code": "S18.2",
+      "name": "Tell you I need adjustments or an interpreter",
+      "pattern": "tell",
+      "uses": [
+       "01.4.3",
+       "01.7.1",
+       "01.7.2"
+      ],
+      "specialist": []
+     },
+     {
+      "code": "S18.3",
+      "name": "Let someone act on my behalf",
+      "pattern": "tell",
+      "uses": [
+       "01.4.1",
+       "01.4.4"
+      ],
+      "specialist": []
+     },
+     {
+      "code": "S18.4",
+      "name": "Get help if I can't go online",
+      "pattern": "request",
+      "uses": [
+       "01.5.1",
+       "01.5.4",
+       "08.4.2"
+      ],
+      "specialist": []
+     }
+    ],
+    "specialist": []
+   },
+   {
+    "code": "S19",
+    "name": "Own more of my home or sell it",
+    "group": "owning",
+    "users": [
+     "owners"
+    ],
+    "goal": "Increase my share of my home, or move on",
+    "requests": [
+     {
+      "code": "S19.1",
+      "name": "Buy more shares in my home",
+      "pattern": "apply",
+      "uses": [
+       "10.2"
+      ],
+      "specialist": [
+       "sales"
+      ]
+     },
+     {
+      "code": "S19.2",
+      "name": "Sell my home",
+      "pattern": "apply",
+      "uses": [
+       "10.3.1"
+      ],
+      "specialist": []
+     },
+     {
+      "code": "S19.3",
+      "name": "Extend my lease",
+      "pattern": "apply",
+      "uses": [
+       "10.3.2",
+       "10.3.3"
+      ],
+      "specialist": []
+     }
+    ],
+    "specialist": []
+   },
+   {
+    "code": "S20",
+    "name": "Manage my lease",
+    "group": "owning",
+    "users": [
+     "owners"
+    ],
+    "goal": "Understand and meet the terms of my lease",
+    "requests": [
+     {
+      "code": "S20.1",
+      "name": "Get consent for changes to my home",
+      "pattern": "request",
+      "uses": [
+       "10.4.3"
+      ],
+      "specialist": []
+     },
+     {
+      "code": "S20.2",
+      "name": "Get a sales information pack",
+      "pattern": "request",
+      "uses": [
+       "10.4.2"
+      ],
+      "specialist": []
+     },
+     {
+      "code": "S20.3",
+      "name": "Respond to a major works consultation",
+      "pattern": "tell",
+      "uses": [
+       "10.5",
+       "17.6.6"
+      ],
+      "specialist": []
+     },
+     {
+      "code": "S20.4",
+      "name": "Ask a question about my lease",
+      "pattern": "check",
+      "uses": [
+       "10.4.1"
+      ],
+      "specialist": []
+     },
+     {
+      "code": "S20.5",
+      "name": "Challenge my service charge",
+      "pattern": "request",
+      "uses": [
+       "10.6.3",
+       "22.1.3"
+      ],
+      "specialist": []
+     },
+     {
+      "code": "S20.6",
+      "name": "Take over management of my building",
+      "pattern": "apply",
+      "uses": [
+       "10.4.1",
+       "22.1.4"
+      ],
+      "specialist": []
+     }
+    ],
+    "specialist": []
+   },
+   {
+    "code": "S21",
+    "name": "Look after my neighbourhood",
+    "group": "where-i-live",
+    "users": [
+     "tenants",
+     "owners",
+     "community"
+    ],
+    "goal": "Live somewhere clean, safe and cared for",
+    "requests": [
+     {
+      "code": "S21.1",
+      "name": "Clean my communal area",
+      "pattern": "book",
+      "uses": [
+       "05.2"
+      ],
+      "specialist": []
+     },
+     {
+      "code": "S21.2",
+      "name": "Repair my communal area",
+      "pattern": "book",
+      "uses": [
+       "05.1.2",
+       "05.5.2",
+       "11.1.1"
+      ],
+      "specialist": []
+     },
+     {
+      "code": "S21.3",
+      "name": "Look after communal gardens and land",
+      "pattern": "request",
+      "uses": [
+       "05.3.1",
+       "05.3.2"
+      ],
+      "specialist": []
+     },
+     {
+      "code": "S21.4",
+      "name": "Fix a tree",
+      "pattern": "book",
+      "uses": [
+       "05.3.3"
+      ],
+      "specialist": []
+     },
+     {
+      "code": "S21.5",
+      "name": "Remove fly tipping",
+      "pattern": "tell",
+      "uses": [
+       "05.4.2"
+      ],
+      "specialist": []
+     },
+     {
+      "code": "S21.6",
+      "name": "Remove graffiti",
+      "pattern": "tell",
+      "uses": [
+       "05.2.4"
+      ],
+      "specialist": []
+     },
+     {
+      "code": "S21.7",
+      "name": "Rent a garage or parking space",
+      "pattern": "apply",
+      "uses": [
+       "05.6.1",
+       "05.6.2"
+      ],
+      "specialist": []
+     },
+     {
+      "code": "S21.8",
+      "name": "Book a community room",
+      "pattern": "book",
+      "uses": [
+       "05.5.1"
+      ],
+      "specialist": []
+     }
+    ],
+    "specialist": []
+   },
+   {
+    "code": "S22",
+    "name": "Stop antisocial behaviour",
+    "group": "where-i-live",
+    "users": [
+     "tenants",
+     "owners",
+     "community"
+    ],
+    "goal": "Feel safe and at peace in my home",
+    "requests": [
+     {
+      "code": "S22.1",
+      "name": "Stop antisocial behaviour",
+      "pattern": "tell",
+      "uses": [
+       "06.1",
+       "06.2",
+       "06.3",
+       "06.4",
+       "06.5"
+      ],
+      "specialist": []
+     },
+     {
+      "code": "S22.2",
+      "name": "Ask for an antisocial behaviour case review",
+      "pattern": "request",
+      "uses": [
+       "06.6.3"
+      ],
+      "specialist": []
+     }
+    ],
+    "specialist": []
+   },
+   {
+    "code": "S23",
+    "name": "Get help if I'm being abused or harassed",
+    "group": "where-i-live",
+    "users": [
+     "tenants",
+     "community"
+    ],
+    "goal": "Be safe from abuse and harassment",
+    "requests": [
+     {
+      "code": "S23.1",
+      "name": "Report hate crime",
+      "pattern": "tell",
+      "uses": [
+       "06.7.1"
+      ],
+      "specialist": []
+     },
+     {
+      "code": "S23.2",
+      "name": "Get help with domestic abuse",
+      "pattern": "tell",
+      "uses": [
+       "06.7.2",
+       "06.7.3",
+       "06.7.4"
+      ],
+      "specialist": []
+     }
+    ],
+    "specialist": []
+   },
+   {
+    "code": "S24",
+    "name": "Get involved in my community",
+    "group": "where-i-live",
+    "users": [
+     "tenants",
+     "community"
+    ],
+    "goal": "Help make my area a better place",
+    "requests": [
+     {
+      "code": "S24.1",
+      "name": "Join a community project",
+      "pattern": "apply",
+      "uses": [
+       "05.8.2"
+      ],
+      "specialist": []
+     },
+     {
+      "code": "S24.2",
+      "name": "Suggest something my community needs",
+      "pattern": "tell",
+      "uses": [
+       "05.8.1"
+      ],
+      "specialist": []
+     }
+    ],
+    "specialist": []
+   },
+   {
+    "code": "S25",
+    "name": "Get support to live independently",
+    "group": "support",
+    "users": [
+     "tenants"
+    ],
+    "goal": "Stay well and independent in my home",
+    "requests": [
+     {
+      "code": "S25.1",
+      "name": "Get support to manage my tenancy",
+      "pattern": "request",
+      "uses": [
+       "08.3",
+       "08.5",
+       "08.6"
+      ],
+      "specialist": []
+     },
+     {
+      "code": "S25.2",
+      "name": "Live in retirement or extra care housing",
+      "pattern": "apply",
+      "uses": [
+       "09.1",
+       "09.5.2"
+      ],
+      "specialist": [
+       "older-people"
+      ]
+     },
+     {
+      "code": "S25.3",
+      "name": "Get a personal alarm",
+      "pattern": "request",
+      "uses": [
+       "09.4"
+      ],
+      "specialist": [
+       "older-people"
+      ]
+     },
+     {
+      "code": "S25.4",
+      "name": "Book a guest room",
+      "pattern": "book",
+      "uses": [
+       "09.1.2"
+      ],
+      "specialist": [
+       "older-people"
+      ]
+     },
+     {
+      "code": "S25.5",
+      "name": "Arrange meals or housekeeping",
+      "pattern": "request",
+      "uses": [
+       "09.5.1"
+      ],
+      "specialist": [
+       "older-people"
+      ]
+     }
+    ],
+    "specialist": []
+   },
+   {
+    "code": "S26",
+    "name": "Get help with employment and training",
+    "group": "support",
+    "users": [
+     "tenants"
+    ],
+    "goal": "Find work or build my skills",
+    "requests": [
+     {
+      "code": "S26.1",
+      "name": "Get help with employment and training",
+      "pattern": "request",
+      "uses": [
+       "08.4"
+      ],
+      "specialist": []
+     }
+    ],
+    "specialist": []
+   },
+   {
+    "code": "S27",
+    "name": "Report a safeguarding concern",
+    "group": "support",
+    "users": [
+     "community",
+     "tenants"
+    ],
+    "goal": "Get help for someone who may be at risk",
+    "requests": [
+     {
+      "code": "S27.1",
+      "name": "Report a safeguarding concern",
+      "pattern": "tell",
+      "uses": [
+       "08.2.1",
+       "08.2.2",
+       "08.2.3"
+      ],
+      "specialist": []
+     }
+    ],
+    "specialist": []
+   },
+   {
+    "code": "S28",
+    "name": "Make a complaint",
+    "group": "having-a-say",
+    "users": [
+     "tenants",
+     "owners",
+     "community"
+    ],
+    "goal": "Get things put right when they go wrong",
+    "requests": [
+     {
+      "code": "S28.1",
+      "name": "Make a complaint",
+      "pattern": "tell",
+      "uses": [
+       "14.1",
+       "14.4"
+      ],
+      "specialist": []
+     },
+     {
+      "code": "S28.2",
+      "name": "Escalate my complaint",
+      "pattern": "request",
+      "uses": [
+       "14.2"
+      ],
+      "specialist": []
+     },
+     {
+      "code": "S28.3",
+      "name": "Take my complaint to the Housing Ombudsman",
+      "pattern": "tell",
+      "uses": [
+       "14.3"
+      ],
+      "specialist": []
+     },
+     {
+      "code": "S28.4",
+      "name": "Give a compliment or feedback",
+      "pattern": "tell",
+      "uses": [
+       "01.8.4"
+      ],
+      "specialist": []
+     }
+    ],
+    "specialist": []
+   },
+   {
+    "code": "S29",
+    "name": "Have a say in how things are run",
+    "group": "having-a-say",
+    "users": [
+     "tenants",
+     "owners"
+    ],
+    "goal": "Influence decisions that affect my home and community",
+    "requests": [
+     {
+      "code": "S29.1",
+      "name": "Join a resident panel",
+      "pattern": "apply",
+      "uses": [
+       "14.6.1",
+       "14.6.2"
+      ],
+      "specialist": []
+     },
+     {
+      "code": "S29.2",
+      "name": "Respond to a survey or consultation",
+      "pattern": "tell",
+      "uses": [
+       "14.7.1",
+       "14.6.3",
+       "17.6.6"
+      ],
+      "specialist": []
+     },
+     {
+      "code": "S29.3",
+      "name": "Have a say about regeneration plans",
+      "pattern": "tell",
+      "uses": [
+       "13.8.2",
+       "17.6.5"
+      ],
+      "specialist": []
+     }
+    ],
+    "specialist": []
+   },
+   {
+    "code": "S30",
+    "name": "Get information from my landlord",
+    "group": "having-a-say",
+    "users": [
+     "tenants",
+     "owners"
+    ],
+    "goal": "Understand how my home is managed and what's held about me",
+    "requests": [
+     {
+      "code": "S30.1",
+      "name": "Find published information",
+      "pattern": "check",
+      "uses": [
+       "14.9.1",
+       "14.7.3",
+       "17.6.2"
+      ],
+      "specialist": []
+     },
+     {
+      "code": "S30.2",
+      "name": "Ask for information",
+      "pattern": "request",
+      "uses": [
+       "14.9.2",
+       "14.9.3",
+       "14.9.4",
+       "14.9.5",
+       "14.9.6"
+      ],
+      "specialist": []
+     },
+     {
+      "code": "S30.3",
+      "name": "Get a copy of my personal data",
+      "pattern": "request",
+      "uses": [
+       "22.3.1"
+      ],
+      "specialist": []
+     },
+     {
+      "code": "S30.4",
+      "name": "Get a landlord reference or proof of rent",
+      "pattern": "request",
+      "uses": [
+       "01.3.2"
+      ],
+      "specialist": []
+     },
+     {
+      "code": "S30.5",
+      "name": "Correct or delete my personal data",
+      "pattern": "request",
+      "uses": [
+       "22.3.1",
+       "01.4.2"
+      ],
+      "specialist": []
+     }
+    ],
+    "specialist": []
+   },
+   {
+    "code": "S31",
+    "name": "Start a new job",
+    "group": "working-here",
+    "users": [
+     "colleagues"
+    ],
+    "goal": "Get set up and able to do my job from day one",
+    "requests": [
+     {
+      "code": "S31.1",
+      "name": "Start a new job",
+      "pattern": "request",
+      "uses": [
+       "19.2",
+       "20.1.2"
+      ],
+      "specialist": []
+     }
+    ],
+    "specialist": []
+   },
+   {
+    "code": "S32",
+    "name": "Recruit a new employee",
+    "group": "working-here",
+    "users": [
+     "colleagues"
+    ],
+    "goal": "Get the right person into my team",
+    "requests": [
+     {
+      "code": "S32.1",
+      "name": "Recruit a new employee",
+      "pattern": "request",
+      "uses": [
+       "19.1"
+      ],
+      "specialist": []
+     }
+    ],
+    "specialist": []
+   },
+   {
+    "code": "S33",
+    "name": "Get help with IT",
+    "group": "working-here",
+    "users": [
+     "colleagues"
+    ],
+    "goal": "Get my technology working so I can do my job",
+    "requests": [
+     {
+      "code": "S33.1",
+      "name": "Get help with IT",
+      "pattern": "request",
+      "uses": [
+       "20.1"
+      ],
+      "specialist": []
+     }
+    ],
+    "specialist": []
+   },
+   {
+    "code": "S34",
+    "name": "Get training to help me improve",
+    "group": "working-here",
+    "users": [
+     "colleagues"
+    ],
+    "goal": "Build the skills I need",
+    "requests": [
+     {
+      "code": "S34.1",
+      "name": "Get training to help me improve",
+      "pattern": "request",
+      "uses": [
+       "19.3.1",
+       "19.3.2",
+       "19.3.3"
+      ],
+      "specialist": []
+     }
+    ],
+    "specialist": []
+   },
+   {
+    "code": "S35",
+    "name": "Get help with an absence issue",
+    "group": "working-here",
+    "users": [
+     "colleagues"
+    ],
+    "goal": "Get support when I'm unwell or need time off",
+    "requests": [
+     {
+      "code": "S35.1",
+      "name": "Get help with an absence issue",
+      "pattern": "request",
+      "uses": [
+       "19.5.1"
+      ],
+      "specialist": []
+     }
+    ],
+    "specialist": []
+   },
+   {
+    "code": "S36",
+    "name": "Get help with a conduct issue",
+    "group": "working-here",
+    "users": [
+     "colleagues"
+    ],
+    "goal": "Resolve a conduct issue fairly",
+    "requests": [
+     {
+      "code": "S36.1",
+      "name": "Get help with a conduct issue",
+      "pattern": "request",
+      "uses": [
+       "19.5.3"
+      ],
+      "specialist": []
+     }
+    ],
+    "specialist": []
+   },
+   {
+    "code": "S37",
+    "name": "Get help with a capability issue",
+    "group": "working-here",
+    "users": [
+     "colleagues"
+    ],
+    "goal": "Get support to meet what's expected of me or my team",
+    "requests": [
+     {
+      "code": "S37.1",
+      "name": "Get help with a capability issue",
+      "pattern": "request",
+      "uses": [
+       "19.4.1"
+      ],
+      "specialist": []
+     }
+    ],
+    "specialist": []
+   },
+   {
+    "code": "S38",
+    "name": "Raise a complaint about my employer",
+    "group": "working-here",
+    "users": [
+     "colleagues"
+    ],
+    "goal": "Have a workplace concern heard and resolved",
+    "requests": [
+     {
+      "code": "S38.1",
+      "name": "Raise a complaint about my employer",
+      "pattern": "tell",
+      "uses": [
+       "19.5.2"
+      ],
+      "specialist": []
+     }
+    ],
+    "specialist": []
+   },
+   {
+    "code": "S39",
+    "name": "Raise a concern to an external body",
+    "group": "working-here",
+    "users": [
+     "colleagues"
+    ],
+    "goal": "Report wrongdoing safely",
+    "requests": [
+     {
+      "code": "S39.1",
+      "name": "Raise a concern to an external body",
+      "pattern": "tell",
+      "uses": [
+       "16.8.1"
+      ],
+      "specialist": []
+     }
+    ],
+    "specialist": []
+   },
+   {
+    "code": "S40",
+    "name": "Claim my expenses",
+    "group": "working-here",
+    "users": [
+     "colleagues"
+    ],
+    "goal": "Get paid back for work costs",
+    "requests": [
+     {
+      "code": "S40.1",
+      "name": "Claim my expenses",
+      "pattern": "pay",
+      "uses": [
+       "18.8.3"
+      ],
+      "specialist": []
+     }
+    ],
+    "specialist": []
+   },
+   {
+    "code": "S41",
+    "name": "Give my resignation",
+    "group": "working-here",
+    "users": [
+     "colleagues"
+    ],
+    "goal": "Leave my job smoothly",
+    "requests": [
+     {
+      "code": "S41.1",
+      "name": "Give my resignation",
+      "pattern": "tell",
+      "uses": [
+       "19.8.3"
+      ],
+      "specialist": []
+     }
+    ],
+    "specialist": []
+   },
+   {
+    "code": "S42",
+    "name": "Report tenancy fraud",
+    "group": "where-i-live",
+    "users": [
+     "community",
+     "tenants"
+    ],
+    "goal": "Make sure homes go to the people who need them",
+    "requests": [
+     {
+      "code": "S42.1",
+      "name": "Report tenancy fraud or subletting",
+      "pattern": "tell",
+      "uses": [
+       "04.4.1",
+       "04.4.3"
+      ],
+      "specialist": []
+     }
+    ],
+    "specialist": []
+   }
+  ]
+ },
+ "domains": [
+  {
+   "id": "homes-and-customers",
+   "name": "Homes & Customers",
+   "description": "Front-line delivery to residents and their homes",
+   "function_areas": [
+    {
+     "code": "01",
+     "name": "Customer Contact & Access",
+     "description": "How residents reach the organisation and get enquiries resolved",
+     "functions": [
+      {
+       "code": "01.1",
+       "name": "Contact centre",
+       "activities": [
+        {
+         "code": "01.1.1",
+         "name": "Answer and triage inbound calls"
+        },
+        {
+         "code": "01.1.2",
+         "name": "Log and route service requests"
+        },
+        {
+         "code": "01.1.3",
+         "name": "Resolve enquiries at first point of contact"
+        },
+        {
+         "code": "01.1.4",
+         "name": "Manage call-back and missed contact queues"
+        },
+        {
+         "code": "01.1.5",
+         "name": "Forecast call volumes and staffing"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "01.2",
+       "name": "Digital self-service",
+       "activities": [
+        {
+         "code": "01.2.1",
+         "name": "Manage customer portal registration and verification"
+        },
+        {
+         "code": "01.2.2",
+         "name": "Monitor and respond to web chat and messaging"
+        },
+        {
+         "code": "01.2.3",
+         "name": "Maintain online forms and self-service content"
+        },
+        {
+         "code": "01.2.4",
+         "name": "Analyse portal usage and drop-off"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "01.3",
+       "name": "Written correspondence",
+       "activities": [
+        {
+         "code": "01.3.1",
+         "name": "Triage the shared mailbox"
+        },
+        {
+         "code": "01.3.2",
+         "name": "Draft and send responses to written enquiries"
+        },
+        {
+         "code": "01.3.3",
+         "name": "Track correspondence against response targets"
+        },
+        {
+         "code": "01.3.4",
+         "name": "Scan and index incoming documents"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "01.4",
+       "name": "Customer records",
+       "activities": [
+        {
+         "code": "01.4.1",
+         "name": "Verify identity of customers and representatives"
+        },
+        {
+         "code": "01.4.2",
+         "name": "Maintain household and contact records"
+        },
+        {
+         "code": "01.4.3",
+         "name": "Record vulnerabilities and reasonable adjustments"
+        },
+        {
+         "code": "01.4.4",
+         "name": "Manage consent and communication preferences"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "01.5",
+       "name": "Face-to-face services",
+       "activities": [
+        {
+         "code": "01.5.1",
+         "name": "Run reception and drop-in sessions"
+        },
+        {
+         "code": "01.5.2",
+         "name": "Book appointments with specialist officers"
+        },
+        {
+         "code": "01.5.3",
+         "name": "Process post and documents received"
+        },
+        {
+         "code": "01.5.4",
+         "name": "Visit customers unable to use other channels"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "01.6",
+       "name": "Out-of-hours service",
+       "activities": [
+        {
+         "code": "01.6.1",
+         "name": "Triage out-of-hours emergencies"
+        },
+        {
+         "code": "01.6.2",
+         "name": "Dispatch emergency contractors"
+        },
+        {
+         "code": "01.6.3",
+         "name": "Hand over overnight incidents to day teams"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "01.7",
+       "name": "Accessibility & language support",
+       "activities": [
+        {
+         "code": "01.7.1",
+         "name": "Arrange interpreters and translation"
+        },
+        {
+         "code": "01.7.2",
+         "name": "Provide information in accessible formats"
+        },
+        {
+         "code": "01.7.3",
+         "name": "Maintain accessible communication standards"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "01.8",
+       "name": "Customer insight",
+       "activities": [
+        {
+         "code": "01.8.1",
+         "name": "Run transactional satisfaction surveys"
+        },
+        {
+         "code": "01.8.2",
+         "name": "Analyse contact drivers and failure demand"
+        },
+        {
+         "code": "01.8.3",
+         "name": "Report customer service performance"
+        },
+        {
+         "code": "01.8.4",
+         "name": "Record and share compliments and feedback"
+        }
+       ],
+       "specialist": []
+      }
+     ]
+    },
+    {
+     "code": "02",
+     "name": "Lettings & Allocations",
+     "description": "Matching people to homes and starting tenancies well",
+     "functions": [
+      {
+       "code": "02.1",
+       "name": "Housing applications & nominations",
+       "activities": [
+        {
+         "code": "02.1.1",
+         "name": "Receive and process local authority nominations"
+        },
+        {
+         "code": "02.1.2",
+         "name": "Assess housing applications and eligibility"
+        },
+        {
+         "code": "02.1.3",
+         "name": "Maintain the housing register"
+        },
+        {
+         "code": "02.1.4",
+         "name": "Review and close inactive applications"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "02.2",
+       "name": "Advertising & shortlisting",
+       "activities": [
+        {
+         "code": "02.2.1",
+         "name": "Prepare property adverts"
+        },
+        {
+         "code": "02.2.2",
+         "name": "Publish properties on choice-based lettings schemes"
+        },
+        {
+         "code": "02.2.3",
+         "name": "Shortlist applicants against the allocations policy"
+        },
+        {
+         "code": "02.2.4",
+         "name": "Verify bidder priority and banding"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "02.3",
+       "name": "Pre-tenancy assessment",
+       "activities": [
+        {
+         "code": "02.3.1",
+         "name": "Verify applicant identity and right to rent"
+        },
+        {
+         "code": "02.3.2",
+         "name": "Carry out affordability and income checks"
+        },
+        {
+         "code": "02.3.3",
+         "name": "Assess support needs and tenancy readiness"
+        },
+        {
+         "code": "02.3.4",
+         "name": "Obtain references and previous landlord history"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "02.4",
+       "name": "Viewings & offers",
+       "activities": [
+        {
+         "code": "02.4.1",
+         "name": "Arrange accompanied viewings"
+        },
+        {
+         "code": "02.4.2",
+         "name": "Make and record formal offers"
+        },
+        {
+         "code": "02.4.3",
+         "name": "Manage refusals and re-offers"
+        },
+        {
+         "code": "02.4.4",
+         "name": "Handle offer appeals and reviews"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "02.5",
+       "name": "Tenancy sign-up",
+       "activities": [
+        {
+         "code": "02.5.1",
+         "name": "Prepare tenancy agreement and welcome pack"
+        },
+        {
+         "code": "02.5.2",
+         "name": "Conduct sign-up meeting"
+        },
+        {
+         "code": "02.5.3",
+         "name": "Set up rent account and payment method"
+        },
+        {
+         "code": "02.5.4",
+         "name": "Notify utilities and council tax of new tenancy"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "02.6",
+       "name": "New tenancy support",
+       "activities": [
+        {
+         "code": "02.6.1",
+         "name": "Carry out new tenancy visit"
+        },
+        {
+         "code": "02.6.2",
+         "name": "Resolve early tenancy issues"
+        },
+        {
+         "code": "02.6.3",
+         "name": "Check new tenant satisfaction after six weeks"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "02.7",
+       "name": "Transfers & mutual exchanges",
+       "activities": [
+        {
+         "code": "02.7.1",
+         "name": "Process mutual exchange applications"
+        },
+        {
+         "code": "02.7.2",
+         "name": "Inspect properties for mutual exchange"
+        },
+        {
+         "code": "02.7.3",
+         "name": "Manage internal transfer and management move requests"
+        },
+        {
+         "code": "02.7.4",
+         "name": "Carry out exchange checks with other landlords"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "02.8",
+       "name": "Lettings policy & performance",
+       "activities": [
+        {
+         "code": "02.8.1",
+         "name": "Maintain allocations and lettings policy"
+        },
+        {
+         "code": "02.8.2",
+         "name": "Monitor relet times and lettings outcomes"
+        },
+        {
+         "code": "02.8.3",
+         "name": "Agree and review local lettings plans"
+        }
+       ],
+       "specialist": []
+      }
+     ]
+    },
+    {
+     "code": "03",
+     "name": "Empty Homes",
+     "description": "Turning around empty properties to the lettable standard",
+     "functions": [
+      {
+       "code": "03.1",
+       "name": "Tenancy termination",
+       "activities": [
+        {
+         "code": "03.1.1",
+         "name": "Receive and acknowledge notice to end tenancy"
+        },
+        {
+         "code": "03.1.2",
+         "name": "Carry out pre-termination inspection"
+        },
+        {
+         "code": "03.1.3",
+         "name": "Agree recharges and clearance with outgoing tenant"
+        },
+        {
+         "code": "03.1.4",
+         "name": "Collect keys and confirm end of tenancy"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "03.2",
+       "name": "Void inspection & specification",
+       "activities": [
+        {
+         "code": "03.2.1",
+         "name": "Inspect empty property"
+        },
+        {
+         "code": "03.2.2",
+         "name": "Specify works against the lettable standard"
+        },
+        {
+         "code": "03.2.3",
+         "name": "Estimate void works cost"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "03.3",
+       "name": "Void works delivery",
+       "activities": [
+        {
+         "code": "03.3.1",
+         "name": "Raise and issue void works orders"
+        },
+        {
+         "code": "03.3.2",
+         "name": "Monitor contractor progress on voids"
+        },
+        {
+         "code": "03.3.3",
+         "name": "Manage major void works"
+        },
+        {
+         "code": "03.3.4",
+         "name": "Agree variations to void works"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "03.4",
+       "name": "Void safety & security",
+       "activities": [
+        {
+         "code": "03.4.1",
+         "name": "Complete void gas and electrical safety checks"
+        },
+        {
+         "code": "03.4.2",
+         "name": "Commission asbestos surveys for void works"
+        },
+        {
+         "code": "03.4.3",
+         "name": "Secure empty properties"
+        },
+        {
+         "code": "03.4.4",
+         "name": "Clear items left in empty homes"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "03.5",
+       "name": "Void sign-off & handover",
+       "activities": [
+        {
+         "code": "03.5.1",
+         "name": "Carry out post-works void inspection"
+        },
+        {
+         "code": "03.5.2",
+         "name": "Confirm lettable standard and hand over to lettings"
+        },
+        {
+         "code": "03.5.3",
+         "name": "Update property attributes and EPC data"
+        },
+        {
+         "code": "03.5.4",
+         "name": "Manage void utility accounts and meter readings"
+        },
+        {
+         "code": "03.5.5",
+         "name": "Notify council tax of empty periods"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "03.6",
+       "name": "Void performance",
+       "activities": [
+        {
+         "code": "03.6.1",
+         "name": "Track void durations and costs"
+        },
+        {
+         "code": "03.6.2",
+         "name": "Analyse void causes and recurring defects"
+        },
+        {
+         "code": "03.6.3",
+         "name": "Report rent loss from voids"
+        },
+        {
+         "code": "03.6.4",
+         "name": "Agree void targets with contractors"
+        }
+       ],
+       "specialist": []
+      }
+     ]
+    },
+    {
+     "code": "04",
+     "name": "Tenancy Management",
+     "description": "Managing the tenancy relationship from start to end",
+     "functions": [
+      {
+       "code": "04.1",
+       "name": "Tenancy reviews",
+       "activities": [
+        {
+         "code": "04.1.1",
+         "name": "Manage starter tenancy reviews"
+        },
+        {
+         "code": "04.1.2",
+         "name": "Manage fixed-term tenancy reviews"
+        },
+        {
+         "code": "04.1.3",
+         "name": "Extend or end probationary tenancies"
+        },
+        {
+         "code": "04.1.4",
+         "name": "Maintain tenancy agreement templates"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "04.2",
+       "name": "Tenancy changes",
+       "activities": [
+        {
+         "code": "04.2.1",
+         "name": "Process succession requests"
+        },
+        {
+         "code": "04.2.2",
+         "name": "Process assignments and joint-to-sole changes"
+        },
+        {
+         "code": "04.2.3",
+         "name": "Update household composition"
+        },
+        {
+         "code": "04.2.4",
+         "name": "Approve lodgers and subletting of rooms"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "04.3",
+       "name": "Tenancy breaches",
+       "activities": [
+        {
+         "code": "04.3.1",
+         "name": "Investigate tenancy breaches"
+        },
+        {
+         "code": "04.3.2",
+         "name": "Issue warnings and agreements"
+        },
+        {
+         "code": "04.3.3",
+         "name": "Serve notices for breach"
+        },
+        {
+         "code": "04.3.4",
+         "name": "Prepare breach cases for court"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "04.4",
+       "name": "Tenancy fraud",
+       "activities": [
+        {
+         "code": "04.4.1",
+         "name": "Investigate subletting and fraud referrals"
+        },
+        {
+         "code": "04.4.2",
+         "name": "Carry out tenancy audits"
+        },
+        {
+         "code": "04.4.3",
+         "name": "Recover unlawfully occupied properties"
+        },
+        {
+         "code": "04.4.4",
+         "name": "Run data-matching exercises"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "04.5",
+       "name": "Permissions",
+       "activities": [
+        {
+         "code": "04.5.1",
+         "name": "Process requests for tenant alterations"
+        },
+        {
+         "code": "04.5.2",
+         "name": "Process pet and parking permissions"
+        },
+        {
+         "code": "04.5.3",
+         "name": "Inspect completed tenant alterations"
+        },
+        {
+         "code": "04.5.4",
+         "name": "Remove unauthorised alterations"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "04.6",
+       "name": "Abandonment & deceased tenants",
+       "activities": [
+        {
+         "code": "04.6.1",
+         "name": "Investigate suspected abandonment"
+        },
+        {
+         "code": "04.6.2",
+         "name": "End tenancies following a death"
+        },
+        {
+         "code": "04.6.3",
+         "name": "Liaise with next of kin and executors"
+        },
+        {
+         "code": "04.6.4",
+         "name": "Clear and secure the property"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "04.7",
+       "name": "Patch management",
+       "activities": [
+        {
+         "code": "04.7.1",
+         "name": "Plan patch officer caseloads"
+        },
+        {
+         "code": "04.7.2",
+         "name": "Carry out tenancy visits"
+        },
+        {
+         "code": "04.7.3",
+         "name": "Record visit outcomes and household data"
+        },
+        {
+         "code": "04.7.4",
+         "name": "Provide tenancy advice and information"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "04.8",
+       "name": "Evictions",
+       "activities": [
+        {
+         "code": "04.8.1",
+         "name": "Obtain possession orders"
+        },
+        {
+         "code": "04.8.2",
+         "name": "Apply for bailiff warrants"
+        },
+        {
+         "code": "04.8.3",
+         "name": "Carry out eviction and secure the property"
+        }
+       ],
+       "specialist": []
+      }
+     ]
+    },
+    {
+     "code": "05",
+     "name": "Neighbourhood & Estate Services",
+     "description": "Keeping estates and communal areas clean, safe and well run",
+     "functions": [
+      {
+       "code": "05.1",
+       "name": "Estate inspections",
+       "activities": [
+        {
+         "code": "05.1.1",
+         "name": "Carry out scheduled estate inspections"
+        },
+        {
+         "code": "05.1.2",
+         "name": "Record and action estate defects"
+        },
+        {
+         "code": "05.1.3",
+         "name": "Run resident estate walkabouts"
+        },
+        {
+         "code": "05.1.4",
+         "name": "Publish estate inspection results to residents"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "05.2",
+       "name": "Cleaning & caretaking",
+       "activities": [
+        {
+         "code": "05.2.1",
+         "name": "Schedule communal cleaning"
+        },
+        {
+         "code": "05.2.2",
+         "name": "Monitor cleaning quality"
+        },
+        {
+         "code": "05.2.3",
+         "name": "Manage caretaking rotas"
+        },
+        {
+         "code": "05.2.4",
+         "name": "Arrange deep cleans and graffiti removal"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "05.3",
+       "name": "Grounds maintenance",
+       "activities": [
+        {
+         "code": "05.3.1",
+         "name": "Schedule grounds maintenance"
+        },
+        {
+         "code": "05.3.2",
+         "name": "Monitor grounds contractor quality"
+        },
+        {
+         "code": "05.3.3",
+         "name": "Manage tree surveys and works"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "05.4",
+       "name": "Waste & fly-tipping",
+       "activities": [
+        {
+         "code": "05.4.1",
+         "name": "Manage bin stores and waste contracts"
+        },
+        {
+         "code": "05.4.2",
+         "name": "Remove fly-tipping and bulky items"
+        },
+        {
+         "code": "05.4.3",
+         "name": "Recharge waste removal costs"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "05.5",
+       "name": "Communal facilities",
+       "activities": [
+        {
+         "code": "05.5.1",
+         "name": "Manage community room bookings"
+        },
+        {
+         "code": "05.5.2",
+         "name": "Maintain communal facilities"
+        },
+        {
+         "code": "05.5.3",
+         "name": "Manage door entry and fob access"
+        },
+        {
+         "code": "05.5.4",
+         "name": "Inspect play areas"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "05.6",
+       "name": "Parking & garages",
+       "activities": [
+        {
+         "code": "05.6.1",
+         "name": "Manage garage lettings"
+        },
+        {
+         "code": "05.6.2",
+         "name": "Manage parking permits and enforcement"
+        },
+        {
+         "code": "05.6.3",
+         "name": "Remove abandoned vehicles"
+        },
+        {
+         "code": "05.6.4",
+         "name": "Manage visitor parking"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "05.7",
+       "name": "Pest control",
+       "activities": [
+        {
+         "code": "05.7.1",
+         "name": "Log pest control requests"
+        },
+        {
+         "code": "05.7.2",
+         "name": "Arrange pest treatments"
+        },
+        {
+         "code": "05.7.3",
+         "name": "Prevent recurring infestations"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "05.8",
+       "name": "Community investment",
+       "activities": [
+        {
+         "code": "05.8.1",
+         "name": "Identify community needs"
+        },
+        {
+         "code": "05.8.2",
+         "name": "Deliver community projects and grants"
+        },
+        {
+         "code": "05.8.3",
+         "name": "Manage local partnerships"
+        },
+        {
+         "code": "05.8.4",
+         "name": "Measure social value"
+        },
+        {
+         "code": "05.8.5",
+         "name": "Apply for external community funding"
+        }
+       ],
+       "specialist": []
+      }
+     ]
+    },
+    {
+     "code": "06",
+     "name": "Anti-social Behaviour & Community Safety",
+     "description": "Responding to ASB, hate crime and domestic abuse",
+     "functions": [
+      {
+       "code": "06.1",
+       "name": "ASB reporting & triage",
+       "activities": [
+        {
+         "code": "06.1.1",
+         "name": "Receive and log ASB reports"
+        },
+        {
+         "code": "06.1.2",
+         "name": "Risk-assess victims and cases"
+        },
+        {
+         "code": "06.1.3",
+         "name": "Categorise cases and set response targets"
+        },
+        {
+         "code": "06.1.4",
+         "name": "Close cases and record outcomes"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "06.2",
+       "name": "ASB investigation",
+       "activities": [
+        {
+         "code": "06.2.1",
+         "name": "Gather evidence and witness statements"
+        },
+        {
+         "code": "06.2.2",
+         "name": "Interview alleged perpetrators"
+        },
+        {
+         "code": "06.2.3",
+         "name": "Review noise monitoring and CCTV evidence"
+        },
+        {
+         "code": "06.2.4",
+         "name": "Maintain case action plans"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "06.3",
+       "name": "Victim support",
+       "activities": [
+        {
+         "code": "06.3.1",
+         "name": "Agree support plans with victims"
+        },
+        {
+         "code": "06.3.2",
+         "name": "Keep complainants updated"
+        },
+        {
+         "code": "06.3.3",
+         "name": "Refer to victim support services"
+        },
+        {
+         "code": "06.3.4",
+         "name": "Survey complainant satisfaction"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "06.4",
+       "name": "Early intervention",
+       "activities": [
+        {
+         "code": "06.4.1",
+         "name": "Issue warning letters"
+        },
+        {
+         "code": "06.4.2",
+         "name": "Agree acceptable behaviour contracts"
+        },
+        {
+         "code": "06.4.3",
+         "name": "Arrange mediation"
+        },
+        {
+         "code": "06.4.4",
+         "name": "Carry out joint visits with police"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "06.5",
+       "name": "Legal remedies",
+       "activities": [
+        {
+         "code": "06.5.1",
+         "name": "Apply for injunctions"
+        },
+        {
+         "code": "06.5.2",
+         "name": "Seek closure orders"
+        },
+        {
+         "code": "06.5.3",
+         "name": "Pursue possession on ASB grounds"
+        },
+        {
+         "code": "06.5.4",
+         "name": "Monitor and enforce court orders"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "06.6",
+       "name": "Multi-agency working",
+       "activities": [
+        {
+         "code": "06.6.1",
+         "name": "Attend community safety partnership meetings"
+        },
+        {
+         "code": "06.6.2",
+         "name": "Share information with police and council"
+        },
+        {
+         "code": "06.6.3",
+         "name": "Manage ASB case reviews"
+        },
+        {
+         "code": "06.6.4",
+         "name": "Coordinate with youth services and community groups"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "06.7",
+       "name": "Hate crime & domestic abuse",
+       "activities": [
+        {
+         "code": "06.7.1",
+         "name": "Respond to hate crime reports"
+        },
+        {
+         "code": "06.7.2",
+         "name": "Respond to domestic abuse disclosures"
+        },
+        {
+         "code": "06.7.3",
+         "name": "Arrange management transfers and sanctuary measures"
+        },
+        {
+         "code": "06.7.4",
+         "name": "Refer high-risk cases to MARAC"
+        }
+       ],
+       "specialist": []
+      }
+     ]
+    },
+    {
+     "code": "07",
+     "name": "Income Management",
+     "description": "Collecting rent and service charges and preventing arrears",
+     "functions": [
+      {
+       "code": "07.1",
+       "name": "Rent accounting",
+       "activities": [
+        {
+         "code": "07.1.1",
+         "name": "Post rent and service charge debits"
+        },
+        {
+         "code": "07.1.2",
+         "name": "Allocate payments to accounts"
+        },
+        {
+         "code": "07.1.3",
+         "name": "Process adjustments and refunds"
+        },
+        {
+         "code": "07.1.4",
+         "name": "Reconcile rent accounts"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "07.2",
+       "name": "Payment channels",
+       "activities": [
+        {
+         "code": "07.2.1",
+         "name": "Set up direct debits"
+        },
+        {
+         "code": "07.2.2",
+         "name": "Manage payment cards and channels"
+        },
+        {
+         "code": "07.2.3",
+         "name": "Process failed payments"
+        },
+        {
+         "code": "07.2.4",
+         "name": "Monitor payment channel costs"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "07.3",
+       "name": "Arrears prevention",
+       "activities": [
+        {
+         "code": "07.3.1",
+         "name": "Identify tenants at risk before arrears build"
+        },
+        {
+         "code": "07.3.2",
+         "name": "Contact new tenants at risk"
+        },
+        {
+         "code": "07.3.3",
+         "name": "Run predictive arrears analysis"
+        },
+        {
+         "code": "07.3.4",
+         "name": "Support residents moving onto Universal Credit"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "07.4",
+       "name": "Arrears recovery",
+       "activities": [
+        {
+         "code": "07.4.1",
+         "name": "Contact tenants in arrears"
+        },
+        {
+         "code": "07.4.2",
+         "name": "Agree repayment arrangements"
+        },
+        {
+         "code": "07.4.3",
+         "name": "Monitor arrangements"
+        },
+        {
+         "code": "07.4.4",
+         "name": "Escalate arrears cases"
+        },
+        {
+         "code": "07.4.5",
+         "name": "Segment arrears caseloads and prioritise contact"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "07.5",
+       "name": "Universal Credit & Housing Benefit",
+       "activities": [
+        {
+         "code": "07.5.1",
+         "name": "Verify Universal Credit housing costs"
+        },
+        {
+         "code": "07.5.2",
+         "name": "Apply for managed payments to landlord"
+        },
+        {
+         "code": "07.5.3",
+         "name": "Reconcile Housing Benefit schedules"
+        },
+        {
+         "code": "07.5.4",
+         "name": "Process third-party deductions"
+        },
+        {
+         "code": "07.5.5",
+         "name": "Challenge Housing Benefit overpayments"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "07.6",
+       "name": "Legal action for arrears",
+       "activities": [
+        {
+         "code": "07.6.1",
+         "name": "Serve notices for arrears"
+        },
+        {
+         "code": "07.6.2",
+         "name": "Prepare possession claims"
+        },
+        {
+         "code": "07.6.3",
+         "name": "Attend court hearings"
+        },
+        {
+         "code": "07.6.4",
+         "name": "Enforce suspended possession orders"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "07.7",
+       "name": "Former tenant arrears & recharges",
+       "activities": [
+        {
+         "code": "07.7.1",
+         "name": "Pursue former tenant arrears"
+        },
+        {
+         "code": "07.7.2",
+         "name": "Raise and collect recharges"
+        },
+        {
+         "code": "07.7.3",
+         "name": "Write off irrecoverable debt"
+        },
+        {
+         "code": "07.7.4",
+         "name": "Instruct debt collection agencies"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "07.8",
+       "name": "Rent setting",
+       "activities": [
+        {
+         "code": "07.8.1",
+         "name": "Calculate annual rent increase"
+        },
+        {
+         "code": "07.8.2",
+         "name": "Apply rent standard and caps"
+        },
+        {
+         "code": "07.8.3",
+         "name": "Issue rent increase notices"
+        },
+        {
+         "code": "07.8.4",
+         "name": "Set rents for new lettings"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "07.9",
+       "name": "Service charges",
+       "activities": [
+        {
+         "code": "07.9.1",
+         "name": "Calculate service charge estimates"
+        },
+        {
+         "code": "07.9.2",
+         "name": "Reconcile estimates with actuals"
+        },
+        {
+         "code": "07.9.3",
+         "name": "Issue service charge statements and credits"
+        },
+        {
+         "code": "07.9.4",
+         "name": "Identify service charges eligible for Housing Benefit"
+        }
+       ],
+       "specialist": []
+      }
+     ]
+    },
+    {
+     "code": "08",
+     "name": "Tenancy Sustainment & Wellbeing",
+     "description": "Helping residents stay in their homes and thrive",
+     "functions": [
+      {
+       "code": "08.1",
+       "name": "Money & benefits advice",
+       "activities": [
+        {
+         "code": "08.1.1",
+         "name": "Carry out benefit checks"
+        },
+        {
+         "code": "08.1.2",
+         "name": "Support benefit applications"
+        },
+        {
+         "code": "08.1.3",
+         "name": "Provide budgeting advice"
+        },
+        {
+         "code": "08.1.4",
+         "name": "Refer to debt advice services"
+        },
+        {
+         "code": "08.1.5",
+         "name": "Administer hardship funds"
+        },
+        {
+         "code": "08.1.6",
+         "name": "Provide fuel vouchers"
+        },
+        {
+         "code": "08.1.7",
+         "name": "Advise on energy use"
+        },
+        {
+         "code": "08.1.8",
+         "name": "Run financial inclusion campaigns"
+        },
+        {
+         "code": "08.1.9",
+         "name": "Promote home contents insurance"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "08.2",
+       "name": "Safeguarding",
+       "activities": [
+        {
+         "code": "08.2.1",
+         "name": "Identify and raise safeguarding concerns"
+        },
+        {
+         "code": "08.2.2",
+         "name": "Make safeguarding referrals"
+        },
+        {
+         "code": "08.2.3",
+         "name": "Manage safeguarding cases"
+        },
+        {
+         "code": "08.2.4",
+         "name": "Train colleagues on safeguarding"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "08.3",
+       "name": "Support needs",
+       "activities": [
+        {
+         "code": "08.3.1",
+         "name": "Assess support needs"
+        },
+        {
+         "code": "08.3.2",
+         "name": "Maintain support plans"
+        },
+        {
+         "code": "08.3.3",
+         "name": "Coordinate with health and social care"
+        },
+        {
+         "code": "08.3.4",
+         "name": "Review vulnerability records"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "08.4",
+       "name": "Employment & skills",
+       "activities": [
+        {
+         "code": "08.4.1",
+         "name": "Deliver employment support"
+        },
+        {
+         "code": "08.4.2",
+         "name": "Run training and digital inclusion programmes"
+        },
+        {
+         "code": "08.4.3",
+         "name": "Manage resident apprenticeships"
+        },
+        {
+         "code": "08.4.4",
+         "name": "Track employment outcomes"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "08.5",
+       "name": "Complex needs",
+       "activities": [
+        {
+         "code": "08.5.1",
+         "name": "Respond to mental health crises"
+        },
+        {
+         "code": "08.5.2",
+         "name": "Coordinate multi-agency support"
+        },
+        {
+         "code": "08.5.3",
+         "name": "Refer to specialist services"
+        },
+        {
+         "code": "08.5.4",
+         "name": "Hold multi-agency case conferences"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "08.6",
+       "name": "Hoarding & self-neglect",
+       "activities": [
+        {
+         "code": "08.6.1",
+         "name": "Identify hoarding cases"
+        },
+        {
+         "code": "08.6.2",
+         "name": "Agree hoarding intervention plans"
+        },
+        {
+         "code": "08.6.3",
+         "name": "Coordinate clearance and support"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "08.7",
+       "name": "Aids & adaptations",
+       "activities": [
+        {
+         "code": "08.7.1",
+         "name": "Receive adaptation requests and OT assessments"
+        },
+        {
+         "code": "08.7.2",
+         "name": "Approve and order adaptations"
+        },
+        {
+         "code": "08.7.3",
+         "name": "Install minor adaptations"
+        },
+        {
+         "code": "08.7.4",
+         "name": "Manage Disabled Facilities Grant cases"
+        },
+        {
+         "code": "08.7.5",
+         "name": "Inspect completed adaptations"
+        }
+       ],
+       "specialist": []
+      }
+     ]
+    },
+    {
+     "code": "09",
+     "name": "Supported & Specialist Housing",
+     "description": "Older people's, supported and extra care housing",
+     "functions": [
+      {
+       "code": "09.1",
+       "name": "Retirement housing",
+       "specialist": [
+        "older-people"
+       ],
+       "activities": [
+        {
+         "code": "09.1.1",
+         "name": "Carry out wellbeing checks"
+        },
+        {
+         "code": "09.1.2",
+         "name": "Manage scheme communal facilities"
+        },
+        {
+         "code": "09.1.3",
+         "name": "Run social activities"
+        },
+        {
+         "code": "09.1.4",
+         "name": "Carry out scheme health and safety checks"
+        }
+       ]
+      },
+      {
+       "code": "09.2",
+       "name": "Supported housing",
+       "specialist": [
+        "supported"
+       ],
+       "activities": [
+        {
+         "code": "09.2.1",
+         "name": "Manage referrals to supported schemes"
+        },
+        {
+         "code": "09.2.2",
+         "name": "Deliver key working and support plans"
+        },
+        {
+         "code": "09.2.3",
+         "name": "Plan move-on"
+        },
+        {
+         "code": "09.2.4",
+         "name": "Assess referral risk and suitability"
+        }
+       ]
+      },
+      {
+       "code": "09.3",
+       "name": "Commissioned support contracts",
+       "specialist": [
+        "supported"
+       ],
+       "activities": [
+        {
+         "code": "09.3.1",
+         "name": "Manage commissioned support contracts"
+        },
+        {
+         "code": "09.3.2",
+         "name": "Report outcomes to commissioners"
+        },
+        {
+         "code": "09.3.3",
+         "name": "Bid for support contracts"
+        }
+       ]
+      },
+      {
+       "code": "09.4",
+       "name": "Telecare & alarms",
+       "specialist": [
+        "older-people"
+       ],
+       "activities": [
+        {
+         "code": "09.4.1",
+         "name": "Monitor alarm calls"
+        },
+        {
+         "code": "09.4.2",
+         "name": "Install and maintain telecare equipment"
+        },
+        {
+         "code": "09.4.3",
+         "name": "Respond to alarm activations"
+        },
+        {
+         "code": "09.4.4",
+         "name": "Migrate alarm equipment to digital lines"
+        }
+       ]
+      },
+      {
+       "code": "09.5",
+       "name": "Extra care",
+       "specialist": [
+        "older-people"
+       ],
+       "activities": [
+        {
+         "code": "09.5.1",
+         "name": "Coordinate with care providers"
+        },
+        {
+         "code": "09.5.2",
+         "name": "Manage extra care allocations"
+        },
+        {
+         "code": "09.5.3",
+         "name": "Manage care and support charges"
+        },
+        {
+         "code": "09.5.4",
+         "name": "Review care quality with providers"
+        }
+       ]
+      },
+      {
+       "code": "09.6",
+       "name": "Managing agents",
+       "specialist": [
+        "supported"
+       ],
+       "activities": [
+        {
+         "code": "09.6.1",
+         "name": "Oversee managing agents"
+        },
+        {
+         "code": "09.6.2",
+         "name": "Audit managing agent compliance"
+        },
+        {
+         "code": "09.6.3",
+         "name": "Manage leases with support providers"
+        }
+       ]
+      },
+      {
+       "code": "09.7",
+       "name": "Exempt accommodation",
+       "specialist": [
+        "supported"
+       ],
+       "activities": [
+        {
+         "code": "09.7.1",
+         "name": "Evidence enhanced Housing Benefit claims"
+        },
+        {
+         "code": "09.7.2",
+         "name": "Maintain exempt accommodation standards"
+        },
+        {
+         "code": "09.7.3",
+         "name": "Report to local authorities"
+        },
+        {
+         "code": "09.7.4",
+         "name": "Evidence the support provided"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "code": "10",
+     "name": "Leasehold & Home Ownership",
+     "description": "Shared ownership, leaseholders and home sales",
+     "functions": [
+      {
+       "code": "10.1",
+       "name": "Shared ownership sales",
+       "specialist": [
+        "sales"
+       ],
+       "activities": [
+        {
+         "code": "10.1.1",
+         "name": "Market shared ownership homes"
+        },
+        {
+         "code": "10.1.2",
+         "name": "Assess purchaser eligibility"
+        },
+        {
+         "code": "10.1.3",
+         "name": "Progress sales"
+        },
+        {
+         "code": "10.1.4",
+         "name": "Complete sales"
+        },
+        {
+         "code": "10.1.5",
+         "name": "Respond to sales enquiries"
+        }
+       ]
+      },
+      {
+       "code": "10.2",
+       "name": "Staircasing",
+       "specialist": [
+        "sales"
+       ],
+       "activities": [
+        {
+         "code": "10.2.1",
+         "name": "Process staircasing applications"
+        },
+        {
+         "code": "10.2.2",
+         "name": "Arrange valuations"
+        },
+        {
+         "code": "10.2.3",
+         "name": "Complete staircasing transactions"
+        },
+        {
+         "code": "10.2.4",
+         "name": "Calculate staircasing premiums"
+        }
+       ]
+      },
+      {
+       "code": "10.3",
+       "name": "Resales & lease extensions",
+       "activities": [
+        {
+         "code": "10.3.1",
+         "name": "Manage resales and nominations"
+        },
+        {
+         "code": "10.3.2",
+         "name": "Process lease extensions"
+        },
+        {
+         "code": "10.3.3",
+         "name": "Respond to enfranchisement claims"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "10.4",
+       "name": "Leaseholder services",
+       "activities": [
+        {
+         "code": "10.4.1",
+         "name": "Respond to leasehold enquiries"
+        },
+        {
+         "code": "10.4.2",
+         "name": "Issue pre-sale information packs"
+        },
+        {
+         "code": "10.4.3",
+         "name": "Process leaseholder consents"
+        },
+        {
+         "code": "10.4.4",
+         "name": "Investigate lease breaches"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "10.5",
+       "name": "Section 20 consultation",
+       "activities": [
+        {
+         "code": "10.5.1",
+         "name": "Issue notices of intention"
+        },
+        {
+         "code": "10.5.2",
+         "name": "Consider leaseholder observations"
+        },
+        {
+         "code": "10.5.3",
+         "name": "Issue estimates and award notices"
+        },
+        {
+         "code": "10.5.4",
+         "name": "Consult on long-term agreements"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "10.6",
+       "name": "Leasehold service charges",
+       "activities": [
+        {
+         "code": "10.6.1",
+         "name": "Prepare leasehold service charge budgets"
+        },
+        {
+         "code": "10.6.2",
+         "name": "Issue service charge demands"
+        },
+        {
+         "code": "10.6.3",
+         "name": "Respond to service charge challenges"
+        },
+        {
+         "code": "10.6.4",
+         "name": "Collect ground rent"
+        },
+        {
+         "code": "10.6.5",
+         "name": "Pursue leasehold arrears"
+        },
+        {
+         "code": "10.6.6",
+         "name": "Pursue forfeiture"
+        },
+        {
+         "code": "10.6.7",
+         "name": "Prepare year-end service charge accounts"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "10.7",
+       "name": "Leaseholder building safety",
+       "activities": [
+        {
+         "code": "10.7.1",
+         "name": "Recover remediation costs"
+        },
+        {
+         "code": "10.7.2",
+         "name": "Issue building safety information"
+        },
+        {
+         "code": "10.7.3",
+         "name": "Apply leaseholder protections"
+        },
+        {
+         "code": "10.7.4",
+         "name": "Respond to leaseholder building safety queries"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "10.8",
+       "name": "Right to Buy and Right to Acquire",
+       "activities": [
+        {
+         "code": "10.8.1",
+         "name": "Receive and acknowledge Right to Buy and Right to Acquire applications"
+        },
+        {
+         "code": "10.8.2",
+         "name": "Check eligibility and calculate discount"
+        },
+        {
+         "code": "10.8.3",
+         "name": "Arrange valuations for Right to Buy sales"
+        },
+        {
+         "code": "10.8.4",
+         "name": "Issue offer notices"
+        },
+        {
+         "code": "10.8.5",
+         "name": "Complete Right to Buy and Right to Acquire sales"
+        },
+        {
+         "code": "10.8.6",
+         "name": "Recover discount on early resale"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "10.9",
+       "name": "Market sales & Rent to Buy",
+       "specialist": [
+        "sales"
+       ],
+       "activities": [
+        {
+         "code": "10.9.1",
+         "name": "Market homes for outright sale"
+        },
+        {
+         "code": "10.9.2",
+         "name": "Progress outright sales"
+        },
+        {
+         "code": "10.9.3",
+         "name": "Let Rent to Buy homes"
+        },
+        {
+         "code": "10.9.4",
+         "name": "Manage Rent to Buy purchase options"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "code": "11",
+     "name": "Responsive Repairs",
+     "description": "Day-to-day repairs, damp and mould, and disrepair",
+     "functions": [
+      {
+       "code": "11.1",
+       "name": "Repairs reporting & diagnosis",
+       "activities": [
+        {
+         "code": "11.1.1",
+         "name": "Take repair reports"
+        },
+        {
+         "code": "11.1.2",
+         "name": "Diagnose repair and determine trade"
+        },
+        {
+         "code": "11.1.3",
+         "name": "Assign priority and target time"
+        },
+        {
+         "code": "11.1.4",
+         "name": "Confirm landlord or tenant responsibility"
+        },
+        {
+         "code": "11.1.5",
+         "name": "Capture photos and video of reported repairs"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "11.2",
+       "name": "Scheduling & appointments",
+       "activities": [
+        {
+         "code": "11.2.1",
+         "name": "Book repair appointments"
+        },
+        {
+         "code": "11.2.2",
+         "name": "Optimise operative schedules"
+        },
+        {
+         "code": "11.2.3",
+         "name": "Send appointment reminders"
+        },
+        {
+         "code": "11.2.4",
+         "name": "Rearrange missed appointments"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "11.3",
+       "name": "Repair delivery",
+       "activities": [
+        {
+         "code": "11.3.1",
+         "name": "Attend and complete repairs"
+        },
+        {
+         "code": "11.3.2",
+         "name": "Order materials and manage van stock"
+        },
+        {
+         "code": "11.3.3",
+         "name": "Raise follow-on works"
+        },
+        {
+         "code": "11.3.4",
+         "name": "Record job completion"
+        },
+        {
+         "code": "11.3.5",
+         "name": "Monitor operative productivity"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "11.4",
+       "name": "Emergency repairs",
+       "activities": [
+        {
+         "code": "11.4.1",
+         "name": "Make safe emergency repairs"
+        },
+        {
+         "code": "11.4.2",
+         "name": "Monitor emergency response times"
+        },
+        {
+         "code": "11.4.3",
+         "name": "Manage major incidents such as floods and fires"
+        },
+        {
+         "code": "11.4.4",
+         "name": "Arrange temporary accommodation during major incidents"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "11.5",
+       "name": "Damp & mould",
+       "activities": [
+        {
+         "code": "11.5.1",
+         "name": "Triage damp and mould reports"
+        },
+        {
+         "code": "11.5.2",
+         "name": "Inspect and diagnose cause"
+        },
+        {
+         "code": "11.5.3",
+         "name": "Complete remedial works"
+        },
+        {
+         "code": "11.5.4",
+         "name": "Monitor against Awaab's Law timescales"
+        },
+        {
+         "code": "11.5.5",
+         "name": "Keep residents updated throughout damp cases"
+        },
+        {
+         "code": "11.5.6",
+         "name": "Refer homes for a retrofit assessment when damp has a fabric, heating or ventilation cause"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "11.6",
+       "name": "Disrepair claims",
+       "activities": [
+        {
+         "code": "11.6.1",
+         "name": "Receive pre-action protocol letters"
+        },
+        {
+         "code": "11.6.2",
+         "name": "Inspect and schedule disrepair works"
+        },
+        {
+         "code": "11.6.3",
+         "name": "Manage claims to settlement"
+        },
+        {
+         "code": "11.6.4",
+         "name": "Analyse root causes of disrepair claims"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "11.7",
+       "name": "Repairs contractor management",
+       "activities": [
+        {
+         "code": "11.7.1",
+         "name": "Issue works orders to contractors"
+        },
+        {
+         "code": "11.7.2",
+         "name": "Validate contractor invoices against schedule of rates"
+        },
+        {
+         "code": "11.7.3",
+         "name": "Monitor contractor KPIs"
+        },
+        {
+         "code": "11.7.4",
+         "name": "Approve subcontractors"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "11.8",
+       "name": "Repairs quality",
+       "activities": [
+        {
+         "code": "11.8.1",
+         "name": "Carry out post-inspections"
+        },
+        {
+         "code": "11.8.2",
+         "name": "Manage recalls and right-first-time"
+        },
+        {
+         "code": "11.8.3",
+         "name": "Collect repairs satisfaction"
+        },
+        {
+         "code": "11.8.4",
+         "name": "Analyse repeat repairs"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "11.9",
+       "name": "Rechargeable repairs",
+       "activities": [
+        {
+         "code": "11.9.1",
+         "name": "Identify rechargeable repairs"
+        },
+        {
+         "code": "11.9.2",
+         "name": "Calculate and raise recharges"
+        },
+        {
+         "code": "11.9.3",
+         "name": "Recover recharge debts"
+        }
+       ],
+       "specialist": []
+      }
+     ]
+    },
+    {
+     "code": "12",
+     "name": "Building Safety & Compliance",
+     "description": "The \"Big Six\" and wider landlord safety duties",
+     "functions": [
+      {
+       "code": "12.1",
+       "name": "Gas safety",
+       "activities": [
+        {
+         "code": "12.1.1",
+         "name": "Schedule annual gas safety checks"
+        },
+        {
+         "code": "12.1.2",
+         "name": "Manage access and no-access process"
+        },
+        {
+         "code": "12.1.3",
+         "name": "Record gas safety certificates"
+        },
+        {
+         "code": "12.1.4",
+         "name": "Manage gas servicing contractor"
+        },
+        {
+         "code": "12.1.5",
+         "name": "Carry out gas cappings and uncappings"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "12.2",
+       "name": "Electrical safety",
+       "activities": [
+        {
+         "code": "12.2.1",
+         "name": "Schedule electrical installation testing"
+        },
+        {
+         "code": "12.2.2",
+         "name": "Action electrical remedial works"
+        },
+        {
+         "code": "12.2.3",
+         "name": "Test communal electrics"
+        },
+        {
+         "code": "12.2.4",
+         "name": "Record electrical certificates"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "12.3",
+       "name": "Fire safety",
+       "activities": [
+        {
+         "code": "12.3.1",
+         "name": "Commission fire risk assessments"
+        },
+        {
+         "code": "12.3.2",
+         "name": "Action fire risk assessment recommendations"
+        },
+        {
+         "code": "12.3.3",
+         "name": "Inspect fire doors"
+        },
+        {
+         "code": "12.3.4",
+         "name": "Maintain fire alarms and emergency lighting"
+        },
+        {
+         "code": "12.3.5",
+         "name": "Maintain fire-stopping and compartmentation"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "12.4",
+       "name": "Asbestos",
+       "activities": [
+        {
+         "code": "12.4.1",
+         "name": "Maintain asbestos register"
+        },
+        {
+         "code": "12.4.2",
+         "name": "Commission asbestos surveys"
+        },
+        {
+         "code": "12.4.3",
+         "name": "Manage asbestos removal"
+        },
+        {
+         "code": "12.4.4",
+         "name": "Re-inspect asbestos-containing materials"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "12.5",
+       "name": "Water hygiene",
+       "activities": [
+        {
+         "code": "12.5.1",
+         "name": "Commission legionella risk assessments"
+        },
+        {
+         "code": "12.5.2",
+         "name": "Carry out water temperature monitoring"
+        },
+        {
+         "code": "12.5.3",
+         "name": "Manage water hygiene remedial actions"
+        },
+        {
+         "code": "12.5.4",
+         "name": "Inspect and clean water tanks"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "12.6",
+       "name": "Lift safety",
+       "activities": [
+        {
+         "code": "12.6.1",
+         "name": "Schedule LOLER inspections"
+        },
+        {
+         "code": "12.6.2",
+         "name": "Manage lift servicing and breakdowns"
+        },
+        {
+         "code": "12.6.3",
+         "name": "Action lift inspection findings"
+        },
+        {
+         "code": "12.6.4",
+         "name": "Service stairlifts and hoists"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "12.7",
+       "name": "Higher-risk buildings",
+       "activities": [
+        {
+         "code": "12.7.1",
+         "name": "Register higher-risk buildings"
+        },
+        {
+         "code": "12.7.2",
+         "name": "Maintain safety case reports"
+        },
+        {
+         "code": "12.7.3",
+         "name": "Maintain golden thread information"
+        },
+        {
+         "code": "12.7.4",
+         "name": "Run resident engagement for higher-risk buildings"
+        },
+        {
+         "code": "12.7.5",
+         "name": "Submit mandatory occurrence reports"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "12.8",
+       "name": "Smoke & CO alarms",
+       "activities": [
+        {
+         "code": "12.8.1",
+         "name": "Install and test smoke and carbon monoxide alarms"
+        },
+        {
+         "code": "12.8.2",
+         "name": "Record alarm compliance"
+        },
+        {
+         "code": "12.8.3",
+         "name": "Fit alarms in empty homes before letting"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "12.9",
+       "name": "Housing health & safety",
+       "activities": [
+        {
+         "code": "12.9.1",
+         "name": "Carry out HHSRS assessments"
+        },
+        {
+         "code": "12.9.2",
+         "name": "Remedy category 1 hazards"
+        },
+        {
+         "code": "12.9.3",
+         "name": "Train colleagues on hazard identification"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "12.10",
+       "name": "Compliance assurance",
+       "activities": [
+        {
+         "code": "12.10.1",
+         "name": "Maintain compliance data and certificates"
+        },
+        {
+         "code": "12.10.2",
+         "name": "Report compliance to board"
+        },
+        {
+         "code": "12.10.3",
+         "name": "Audit compliance contractors"
+        },
+        {
+         "code": "12.10.4",
+         "name": "Investigate compliance failures"
+        }
+       ],
+       "specialist": []
+      }
+     ]
+    },
+    {
+     "code": "13",
+     "name": "Asset Management & Investment",
+     "description": "Knowing the stock and investing in it over 30 years",
+     "functions": [
+      {
+       "code": "13.1",
+       "name": "Stock condition",
+       "activities": [
+        {
+         "code": "13.1.1",
+         "name": "Plan stock condition surveys"
+        },
+        {
+         "code": "13.1.2",
+         "name": "Carry out stock condition surveys"
+        },
+        {
+         "code": "13.1.3",
+         "name": "Validate and load survey data"
+        },
+        {
+         "code": "13.1.4",
+         "name": "Commission specialist structural surveys"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "13.2",
+       "name": "Asset data",
+       "activities": [
+        {
+         "code": "13.2.1",
+         "name": "Maintain asset register and attributes"
+        },
+        {
+         "code": "13.2.2",
+         "name": "Maintain component lifecycle data"
+        },
+        {
+         "code": "13.2.3",
+         "name": "Maintain property hierarchy"
+        },
+        {
+         "code": "13.2.4",
+         "name": "Monitor property data quality"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "13.3",
+       "name": "Investment planning",
+       "activities": [
+        {
+         "code": "13.3.1",
+         "name": "Develop 30-year investment plan"
+        },
+        {
+         "code": "13.3.2",
+         "name": "Prioritise investment programmes"
+        },
+        {
+         "code": "13.3.3",
+         "name": "Model investment scenarios"
+        },
+        {
+         "code": "13.3.4",
+         "name": "Align investment plan with financial plan"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "13.4",
+       "name": "Planned works",
+       "activities": [
+        {
+         "code": "13.4.1",
+         "name": "Programme planned component replacements"
+        },
+        {
+         "code": "13.4.2",
+         "name": "Consult residents on planned works"
+        },
+        {
+         "code": "13.4.3",
+         "name": "Manage planned works contractors"
+        },
+        {
+         "code": "13.4.4",
+         "name": "Hand over completed planned works"
+        },
+        {
+         "code": "13.4.5",
+         "name": "Carry out pre-works surveys"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "13.5",
+       "name": "Cyclical maintenance",
+       "activities": [
+        {
+         "code": "13.5.1",
+         "name": "Schedule cyclical decorations"
+        },
+        {
+         "code": "13.5.2",
+         "name": "Schedule gutter clearance and roof inspections"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "13.6",
+       "name": "Decarbonisation & energy",
+       "activities": [
+        {
+         "code": "13.6.1",
+         "name": "Assess energy performance"
+        },
+        {
+         "code": "13.6.2",
+         "name": "Plan retrofit programmes"
+        },
+        {
+         "code": "13.6.3",
+         "name": "Bid for decarbonisation funding"
+        },
+        {
+         "code": "13.6.4",
+         "name": "Monitor post-retrofit performance"
+        },
+        {
+         "code": "13.6.5",
+         "name": "Engage residents on retrofit"
+        },
+        {
+         "code": "13.6.6",
+         "name": "Commission retrofit assessment, coordination and design (PAS 2035)"
+        },
+        {
+         "code": "13.6.7",
+         "name": "Manage retrofit installers and their compliance evidence (PAS 2030)"
+        },
+        {
+         "code": "13.6.8",
+         "name": "Deliver and report on grant-funded retrofit"
+        },
+        {
+         "code": "13.6.9",
+         "name": "Monitor homes with sensors for temperature, humidity and air quality"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "13.7",
+       "name": "Asset strategy",
+       "activities": [
+        {
+         "code": "13.7.1",
+         "name": "Evaluate asset performance"
+        },
+        {
+         "code": "13.7.2",
+         "name": "Identify homes for disposal or regeneration"
+        },
+        {
+         "code": "13.7.3",
+         "name": "Maintain asset management strategy"
+        },
+        {
+         "code": "13.7.4",
+         "name": "Carry out option appraisals for poor-performing homes"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "13.8",
+       "name": "Regeneration",
+       "activities": [
+        {
+         "code": "13.8.1",
+         "name": "Develop regeneration masterplans"
+        },
+        {
+         "code": "13.8.2",
+         "name": "Consult residents on regeneration"
+        },
+        {
+         "code": "13.8.3",
+         "name": "Manage decanting and rehousing"
+        },
+        {
+         "code": "13.8.4",
+         "name": "Manage leaseholder buybacks"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "13.9",
+       "name": "Acquisitions & disposals",
+       "activities": [
+        {
+         "code": "13.9.1",
+         "name": "Appraise stock acquisitions"
+        },
+        {
+         "code": "13.9.2",
+         "name": "Manage property disposals"
+        },
+        {
+         "code": "13.9.3",
+         "name": "Manage stock transfers"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "13.10",
+       "name": "Commercial property",
+       "specialist": [
+        "commercial"
+       ],
+       "activities": [
+        {
+         "code": "13.10.1",
+         "name": "Let commercial units"
+        },
+        {
+         "code": "13.10.2",
+         "name": "Manage commercial leases"
+        },
+        {
+         "code": "13.10.3",
+         "name": "Collect commercial rent and charges"
+        },
+        {
+         "code": "13.10.4",
+         "name": "Arrange repairs to commercial property"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "code": "14",
+     "name": "Complaints & Resident Voice",
+     "description": "Complaints, scrutiny and tenant satisfaction measures",
+     "functions": [
+      {
+       "code": "14.1",
+       "name": "Stage 1 complaints",
+       "activities": [
+        {
+         "code": "14.1.1",
+         "name": "Receive and log complaints"
+        },
+        {
+         "code": "14.1.2",
+         "name": "Acknowledge and assess complaints"
+        },
+        {
+         "code": "14.1.3",
+         "name": "Investigate stage 1 complaints"
+        },
+        {
+         "code": "14.1.4",
+         "name": "Issue stage 1 responses"
+        },
+        {
+         "code": "14.1.5",
+         "name": "Agree complaint extensions with residents"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "14.2",
+       "name": "Stage 2 complaints",
+       "activities": [
+        {
+         "code": "14.2.1",
+         "name": "Review escalation requests"
+        },
+        {
+         "code": "14.2.2",
+         "name": "Investigate stage 2 complaints"
+        },
+        {
+         "code": "14.2.3",
+         "name": "Issue final responses"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "14.3",
+       "name": "Housing Ombudsman",
+       "activities": [
+        {
+         "code": "14.3.1",
+         "name": "Respond to Ombudsman information requests"
+        },
+        {
+         "code": "14.3.2",
+         "name": "Implement Ombudsman determinations"
+        },
+        {
+         "code": "14.3.3",
+         "name": "Publish self-assessment against the Complaint Handling Code"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "14.4",
+       "name": "Remedies & compensation",
+       "activities": [
+        {
+         "code": "14.4.1",
+         "name": "Calculate compensation"
+        },
+        {
+         "code": "14.4.2",
+         "name": "Approve and pay remedies"
+        },
+        {
+         "code": "14.4.3",
+         "name": "Track remedy actions"
+        },
+        {
+         "code": "14.4.4",
+         "name": "Record goodwill payments"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "14.5",
+       "name": "Learning from complaints",
+       "activities": [
+        {
+         "code": "14.5.1",
+         "name": "Analyse complaint themes"
+        },
+        {
+         "code": "14.5.2",
+         "name": "Implement service improvements"
+        },
+        {
+         "code": "14.5.3",
+         "name": "Report learning to board"
+        },
+        {
+         "code": "14.5.4",
+         "name": "Track improvement actions to completion"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "14.6",
+       "name": "Resident engagement & scrutiny",
+       "activities": [
+        {
+         "code": "14.6.1",
+         "name": "Recruit involved residents"
+        },
+        {
+         "code": "14.6.2",
+         "name": "Support resident panels and scrutiny groups"
+        },
+        {
+         "code": "14.6.3",
+         "name": "Run resident consultations"
+        },
+        {
+         "code": "14.6.4",
+         "name": "Respond to scrutiny recommendations"
+        },
+        {
+         "code": "14.6.5",
+         "name": "Report the impact of resident involvement"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "14.7",
+       "name": "Tenant satisfaction measures",
+       "activities": [
+        {
+         "code": "14.7.1",
+         "name": "Run TSM perception survey"
+        },
+        {
+         "code": "14.7.2",
+         "name": "Calculate TSM results"
+        },
+        {
+         "code": "14.7.3",
+         "name": "Publish TSM results"
+        },
+        {
+         "code": "14.7.4",
+         "name": "Analyse drivers of satisfaction"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "14.8",
+       "name": "Member enquiries",
+       "activities": [
+        {
+         "code": "14.8.1",
+         "name": "Log MP and councillor enquiries"
+        },
+        {
+         "code": "14.8.2",
+         "name": "Respond to member enquiries"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "14.9",
+       "name": "Tenant access to information (STAIRs)",
+       "notes": "Request handling is often supported by information governance (22.3).",
+       "references": [
+        "https://www.housing-ombudsman.org.uk/?p=173894"
+       ],
+       "activities": [
+        {
+         "code": "14.9.1",
+         "name": "Maintain and publish the information publication scheme"
+        },
+        {
+         "code": "14.9.2",
+         "name": "Receive, log and acknowledge tenant information requests"
+        },
+        {
+         "code": "14.9.3",
+         "name": "Locate and collate requested information"
+        },
+        {
+         "code": "14.9.4",
+         "name": "Assess requests against refusal grounds"
+        },
+        {
+         "code": "14.9.5",
+         "name": "Redact and issue responses within 30 days"
+        },
+        {
+         "code": "14.9.6",
+         "name": "Review challenges to information decisions"
+        },
+        {
+         "code": "14.9.7",
+         "name": "Report information request volumes and timeliness"
+        }
+       ],
+       "specialist": []
+      }
+     ]
+    },
+    {
+     "code": "15",
+     "name": "Development & New Supply",
+     "description": "Building and acquiring new homes",
+     "functions": [
+      {
+       "code": "15.1",
+       "name": "Land & sites",
+       "activities": [
+        {
+         "code": "15.1.1",
+         "name": "Identify development sites"
+        },
+        {
+         "code": "15.1.2",
+         "name": "Carry out site due diligence"
+        },
+        {
+         "code": "15.1.3",
+         "name": "Negotiate land acquisitions"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "15.2",
+       "name": "Scheme appraisal",
+       "activities": [
+        {
+         "code": "15.2.1",
+         "name": "Build financial appraisals"
+        },
+        {
+         "code": "15.2.2",
+         "name": "Seek investment committee approval"
+        },
+        {
+         "code": "15.2.3",
+         "name": "Manage scheme budgets"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "15.3",
+       "name": "Planning & design",
+       "activities": [
+        {
+         "code": "15.3.1",
+         "name": "Appoint design teams"
+        },
+        {
+         "code": "15.3.2",
+         "name": "Submit planning applications"
+        },
+        {
+         "code": "15.3.3",
+         "name": "Develop employer's requirements"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "15.4",
+       "name": "Grant funding",
+       "activities": [
+        {
+         "code": "15.4.1",
+         "name": "Bid for grant funding"
+        },
+        {
+         "code": "15.4.2",
+         "name": "Manage grant claims and milestones"
+        },
+        {
+         "code": "15.4.3",
+         "name": "Prepare for grant compliance audits"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "15.5",
+       "name": "Construction",
+       "activities": [
+        {
+         "code": "15.5.1",
+         "name": "Procure build contractors"
+        },
+        {
+         "code": "15.5.2",
+         "name": "Manage construction contracts"
+        },
+        {
+         "code": "15.5.3",
+         "name": "Monitor build quality through clerk of works"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "15.6",
+       "name": "Section 106 & partnerships",
+       "activities": [
+        {
+         "code": "15.6.1",
+         "name": "Negotiate Section 106 package deals"
+        },
+        {
+         "code": "15.6.2",
+         "name": "Manage joint ventures"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "15.7",
+       "name": "Handover & defects",
+       "activities": [
+        {
+         "code": "15.7.1",
+         "name": "Manage practical completion and handover"
+        },
+        {
+         "code": "15.7.2",
+         "name": "Manage defects liability period"
+        },
+        {
+         "code": "15.7.3",
+         "name": "Manage new home warranty claims"
+        },
+        {
+         "code": "15.7.4",
+         "name": "Prepare new homes for first let"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "15.8",
+       "name": "Development performance",
+       "activities": [
+        {
+         "code": "15.8.1",
+         "name": "Report development pipeline"
+        },
+        {
+         "code": "15.8.2",
+         "name": "Carry out post-occupancy evaluation"
+        }
+       ],
+       "specialist": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "business-and-enabling",
+   "name": "Business & Enabling",
+   "description": "Corporate functions that run and support the organisation",
+   "function_areas": [
+    {
+     "code": "16",
+     "name": "Governance, Regulation & Risk",
+     "description": "Board, regulator, risk and assurance",
+     "functions": [
+      {
+       "code": "16.1",
+       "name": "Board governance",
+       "activities": [
+        {
+         "code": "16.1.1",
+         "name": "Plan board and committee cycles"
+        },
+        {
+         "code": "16.1.2",
+         "name": "Prepare and circulate board papers"
+        },
+        {
+         "code": "16.1.3",
+         "name": "Minute meetings and track actions"
+        },
+        {
+         "code": "16.1.4",
+         "name": "Recruit and appraise board members"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "16.2",
+       "name": "Regulatory compliance",
+       "activities": [
+        {
+         "code": "16.2.1",
+         "name": "Self-assess against regulatory standards"
+        },
+        {
+         "code": "16.2.2",
+         "name": "Prepare for regulatory inspection"
+        },
+        {
+         "code": "16.2.3",
+         "name": "Submit regulatory returns"
+        },
+        {
+         "code": "16.2.4",
+         "name": "Maintain regulatory compliance register"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "16.3",
+       "name": "Risk management",
+       "activities": [
+        {
+         "code": "16.3.1",
+         "name": "Maintain strategic and operational risk registers"
+        },
+        {
+         "code": "16.3.2",
+         "name": "Run risk workshops"
+        },
+        {
+         "code": "16.3.3",
+         "name": "Report risk to audit committee"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "16.4",
+       "name": "Internal audit",
+       "activities": [
+        {
+         "code": "16.4.1",
+         "name": "Agree internal audit plan"
+        },
+        {
+         "code": "16.4.2",
+         "name": "Coordinate audits"
+        },
+        {
+         "code": "16.4.3",
+         "name": "Track audit actions"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "16.5",
+       "name": "Assurance framework",
+       "activities": [
+        {
+         "code": "16.5.1",
+         "name": "Map assurance across the three lines"
+        },
+        {
+         "code": "16.5.2",
+         "name": "Report assurance to board"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "16.6",
+       "name": "Code of governance",
+       "activities": [
+        {
+         "code": "16.6.1",
+         "name": "Assess against the code of governance"
+        },
+        {
+         "code": "16.6.2",
+         "name": "Maintain standing orders and delegations"
+        },
+        {
+         "code": "16.6.3",
+         "name": "Manage declarations of interest"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "16.7",
+       "name": "Company secretariat",
+       "activities": [
+        {
+         "code": "16.7.1",
+         "name": "Maintain statutory registers"
+        },
+        {
+         "code": "16.7.2",
+         "name": "File statutory returns"
+        },
+        {
+         "code": "16.7.3",
+         "name": "Manage group structure and subsidiaries"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "16.8",
+       "name": "Fraud & whistleblowing",
+       "activities": [
+        {
+         "code": "16.8.1",
+         "name": "Investigate whistleblowing concerns"
+        },
+        {
+         "code": "16.8.2",
+         "name": "Maintain fraud register"
+        },
+        {
+         "code": "16.8.3",
+         "name": "Report fraud to the regulator"
+        }
+       ],
+       "specialist": []
+      }
+     ]
+    },
+    {
+     "code": "17",
+     "name": "Strategy, Performance & Communications",
+     "description": "Direction, performance, change and comms",
+     "functions": [
+      {
+       "code": "17.1",
+       "name": "Corporate strategy",
+       "activities": [
+        {
+         "code": "17.1.1",
+         "name": "Develop corporate strategy"
+        },
+        {
+         "code": "17.1.2",
+         "name": "Prepare annual business plan"
+        },
+        {
+         "code": "17.1.3",
+         "name": "Develop directorate service plans"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "17.2",
+       "name": "Performance management",
+       "activities": [
+        {
+         "code": "17.2.1",
+         "name": "Define KPIs"
+        },
+        {
+         "code": "17.2.2",
+         "name": "Produce performance reports"
+        },
+        {
+         "code": "17.2.3",
+         "name": "Run performance reviews"
+        },
+        {
+         "code": "17.2.4",
+         "name": "Benchmark against peers"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "17.3",
+       "name": "Business intelligence",
+       "activities": [
+        {
+         "code": "17.3.1",
+         "name": "Maintain reporting dashboards"
+        },
+        {
+         "code": "17.3.2",
+         "name": "Analyse customer and stock data"
+        },
+        {
+         "code": "17.3.3",
+         "name": "Produce insight reports"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "17.4",
+       "name": "Value for money",
+       "activities": [
+        {
+         "code": "17.4.1",
+         "name": "Produce VfM metrics"
+        },
+        {
+         "code": "17.4.2",
+         "name": "Prepare VfM statement"
+        },
+        {
+         "code": "17.4.3",
+         "name": "Identify efficiency opportunities"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "17.5",
+       "name": "Change & transformation",
+       "activities": [
+        {
+         "code": "17.5.1",
+         "name": "Manage transformation portfolio"
+        },
+        {
+         "code": "17.5.2",
+         "name": "Run business case process"
+        },
+        {
+         "code": "17.5.3",
+         "name": "Track benefits realisation"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "17.6",
+       "name": "Communications",
+       "activities": [
+        {
+         "code": "17.6.1",
+         "name": "Produce resident newsletters and communications"
+        },
+        {
+         "code": "17.6.2",
+         "name": "Manage website content"
+        },
+        {
+         "code": "17.6.3",
+         "name": "Manage social media"
+        },
+        {
+         "code": "17.6.4",
+         "name": "Run internal communications"
+        },
+        {
+         "code": "17.6.5",
+         "name": "Plan communications for service changes and rent increases"
+        },
+        {
+         "code": "17.6.6",
+         "name": "Write and review resident letters, notices and templates"
+        },
+        {
+         "code": "17.6.7",
+         "name": "Run resident awareness campaigns"
+        },
+        {
+         "code": "17.6.8",
+         "name": "Communicate with residents during major incidents"
+        },
+        {
+         "code": "17.6.9",
+         "name": "Measure whether communications reached and were understood"
+        },
+        {
+         "code": "17.6.10",
+         "name": "Manage brand and visual identity"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "17.7",
+       "name": "Media & public affairs",
+       "activities": [
+        {
+         "code": "17.7.1",
+         "name": "Respond to media enquiries"
+        },
+        {
+         "code": "17.7.2",
+         "name": "Manage reputational incidents"
+        },
+        {
+         "code": "17.7.3",
+         "name": "Engage stakeholders and politicians"
+        }
+       ],
+       "specialist": []
+      }
+     ]
+    },
+    {
+     "code": "18",
+     "name": "Finance & Treasury",
+     "description": "Planning, accounting, treasury and payroll",
+     "functions": [
+      {
+       "code": "18.1",
+       "name": "Financial planning",
+       "activities": [
+        {
+         "code": "18.1.1",
+         "name": "Maintain long-term financial plan"
+        },
+        {
+         "code": "18.1.2",
+         "name": "Run stress testing and mitigation plans"
+        },
+        {
+         "code": "18.1.3",
+         "name": "Prepare annual budget"
+        },
+        {
+         "code": "18.1.4",
+         "name": "Monitor golden rules and covenants"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "18.2",
+       "name": "Management accounts",
+       "activities": [
+        {
+         "code": "18.2.1",
+         "name": "Produce monthly management accounts"
+        },
+        {
+         "code": "18.2.2",
+         "name": "Run budget monitoring with managers"
+        },
+        {
+         "code": "18.2.3",
+         "name": "Forecast outturn"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "18.3",
+       "name": "Financial accounting",
+       "activities": [
+        {
+         "code": "18.3.1",
+         "name": "Close month-end ledgers"
+        },
+        {
+         "code": "18.3.2",
+         "name": "Prepare statutory accounts"
+        },
+        {
+         "code": "18.3.3",
+         "name": "Coordinate external audit"
+        },
+        {
+         "code": "18.3.4",
+         "name": "Prepare SORP disclosures"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "18.4",
+       "name": "Accounts payable",
+       "activities": [
+        {
+         "code": "18.4.1",
+         "name": "Process supplier invoices"
+        },
+        {
+         "code": "18.4.2",
+         "name": "Match invoices to purchase orders"
+        },
+        {
+         "code": "18.4.3",
+         "name": "Run supplier payment runs"
+        },
+        {
+         "code": "18.4.4",
+         "name": "Maintain supplier records"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "18.5",
+       "name": "Accounts receivable",
+       "activities": [
+        {
+         "code": "18.5.1",
+         "name": "Raise sundry invoices"
+        },
+        {
+         "code": "18.5.2",
+         "name": "Chase sundry debtors"
+        },
+        {
+         "code": "18.5.3",
+         "name": "Reconcile receivables"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "18.6",
+       "name": "Treasury",
+       "activities": [
+        {
+         "code": "18.6.1",
+         "name": "Manage cash flow forecasts"
+        },
+        {
+         "code": "18.6.2",
+         "name": "Monitor loan covenants"
+        },
+        {
+         "code": "18.6.3",
+         "name": "Arrange funding and refinancing"
+        },
+        {
+         "code": "18.6.4",
+         "name": "Manage property security and charging"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "18.7",
+       "name": "Tax & VAT",
+       "activities": [
+        {
+         "code": "18.7.1",
+         "name": "Prepare VAT returns"
+        },
+        {
+         "code": "18.7.2",
+         "name": "Manage corporation tax"
+        },
+        {
+         "code": "18.7.3",
+         "name": "Calculate partial exemption"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "18.8",
+       "name": "Payroll & pensions",
+       "activities": [
+        {
+         "code": "18.8.1",
+         "name": "Process monthly payroll"
+        },
+        {
+         "code": "18.8.2",
+         "name": "Manage pension contributions"
+        },
+        {
+         "code": "18.8.3",
+         "name": "Process expenses"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "18.9",
+       "name": "Fixed assets",
+       "activities": [
+        {
+         "code": "18.9.1",
+         "name": "Maintain fixed asset register"
+        },
+        {
+         "code": "18.9.2",
+         "name": "Apply componentisation"
+        },
+        {
+         "code": "18.9.3",
+         "name": "Calculate depreciation and impairment"
+        }
+       ],
+       "specialist": []
+      }
+     ]
+    },
+    {
+     "code": "19",
+     "name": "People & Culture",
+     "description": "Recruiting, developing and supporting colleagues",
+     "functions": [
+      {
+       "code": "19.1",
+       "name": "Recruitment",
+       "activities": [
+        {
+         "code": "19.1.1",
+         "name": "Approve and raise vacancies"
+        },
+        {
+         "code": "19.1.2",
+         "name": "Advertise roles"
+        },
+        {
+         "code": "19.1.3",
+         "name": "Shortlist and interview"
+        },
+        {
+         "code": "19.1.4",
+         "name": "Issue offers and pre-employment checks"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "19.2",
+       "name": "Onboarding",
+       "activities": [
+        {
+         "code": "19.2.1",
+         "name": "Prepare starter contracts"
+        },
+        {
+         "code": "19.2.2",
+         "name": "Run inductions"
+        },
+        {
+         "code": "19.2.3",
+         "name": "Complete probation reviews"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "19.3",
+       "name": "Learning & development",
+       "activities": [
+        {
+         "code": "19.3.1",
+         "name": "Identify training needs"
+        },
+        {
+         "code": "19.3.2",
+         "name": "Deliver mandatory training"
+        },
+        {
+         "code": "19.3.3",
+         "name": "Support professional qualifications"
+        },
+        {
+         "code": "19.3.4",
+         "name": "Track training compliance"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "19.4",
+       "name": "Performance & reward",
+       "activities": [
+        {
+         "code": "19.4.1",
+         "name": "Run appraisals"
+        },
+        {
+         "code": "19.4.2",
+         "name": "Manage pay and grading"
+        },
+        {
+         "code": "19.4.3",
+         "name": "Benchmark reward"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "19.5",
+       "name": "Employee relations",
+       "activities": [
+        {
+         "code": "19.5.1",
+         "name": "Manage absence"
+        },
+        {
+         "code": "19.5.2",
+         "name": "Handle grievances"
+        },
+        {
+         "code": "19.5.3",
+         "name": "Handle disciplinaries"
+        },
+        {
+         "code": "19.5.4",
+         "name": "Consult unions and staff forums"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "19.6",
+       "name": "Workforce planning",
+       "activities": [
+        {
+         "code": "19.6.1",
+         "name": "Maintain establishment and structure"
+        },
+        {
+         "code": "19.6.2",
+         "name": "Plan workforce needs"
+        },
+        {
+         "code": "19.6.3",
+         "name": "Manage restructures and TUPE"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "19.7",
+       "name": "Wellbeing & inclusion",
+       "activities": [
+        {
+         "code": "19.7.1",
+         "name": "Run wellbeing programmes"
+        },
+        {
+         "code": "19.7.2",
+         "name": "Monitor equality, diversity and inclusion data"
+        },
+        {
+         "code": "19.7.3",
+         "name": "Run colleague engagement surveys"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "19.8",
+       "name": "HR administration",
+       "activities": [
+        {
+         "code": "19.8.1",
+         "name": "Maintain HR records"
+        },
+        {
+         "code": "19.8.2",
+         "name": "Process contract changes"
+        },
+        {
+         "code": "19.8.3",
+         "name": "Process leavers and exit interviews"
+        }
+       ],
+       "specialist": []
+      }
+     ]
+    },
+    {
+     "code": "20",
+     "name": "Technology, Data & Digital",
+     "description": "Systems, data, security and digital services",
+     "functions": [
+      {
+       "code": "20.1",
+       "name": "IT service desk",
+       "activities": [
+        {
+         "code": "20.1.1",
+         "name": "Log and resolve IT tickets"
+        },
+        {
+         "code": "20.1.2",
+         "name": "Manage user accounts and access"
+        },
+        {
+         "code": "20.1.3",
+         "name": "Manage devices and equipment"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "20.2",
+       "name": "Infrastructure",
+       "activities": [
+        {
+         "code": "20.2.1",
+         "name": "Manage networks and hosting"
+        },
+        {
+         "code": "20.2.2",
+         "name": "Manage backups and disaster recovery"
+        },
+        {
+         "code": "20.2.3",
+         "name": "Monitor system availability"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "20.3",
+       "name": "Cyber security",
+       "activities": [
+        {
+         "code": "20.3.1",
+         "name": "Monitor security threats"
+        },
+        {
+         "code": "20.3.2",
+         "name": "Run security awareness training"
+        },
+        {
+         "code": "20.3.3",
+         "name": "Manage patching and vulnerabilities"
+        },
+        {
+         "code": "20.3.4",
+         "name": "Respond to cyber incidents"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "20.4",
+       "name": "Business applications",
+       "activities": [
+        {
+         "code": "20.4.1",
+         "name": "Administer the housing management system"
+        },
+        {
+         "code": "20.4.2",
+         "name": "Manage system configuration and upgrades"
+        },
+        {
+         "code": "20.4.3",
+         "name": "Manage application suppliers"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "20.5",
+       "name": "Data management",
+       "activities": [
+        {
+         "code": "20.5.1",
+         "name": "Maintain data standards"
+        },
+        {
+         "code": "20.5.2",
+         "name": "Cleanse and validate data"
+        },
+        {
+         "code": "20.5.3",
+         "name": "Manage master data for properties and people"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "20.6",
+       "name": "Integration & architecture",
+       "activities": [
+        {
+         "code": "20.6.1",
+         "name": "Maintain system integrations"
+        },
+        {
+         "code": "20.6.2",
+         "name": "Maintain enterprise architecture"
+        },
+        {
+         "code": "20.6.3",
+         "name": "Assess new technology"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "20.7",
+       "name": "Digital delivery",
+       "activities": [
+        {
+         "code": "20.7.1",
+         "name": "Gather digital requirements"
+        },
+        {
+         "code": "20.7.2",
+         "name": "Design and build digital services"
+        },
+        {
+         "code": "20.7.3",
+         "name": "Test and release changes"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "20.8",
+       "name": "IT strategy",
+       "activities": [
+        {
+         "code": "20.8.1",
+         "name": "Maintain IT roadmap"
+        },
+        {
+         "code": "20.8.2",
+         "name": "Manage software licences"
+        },
+        {
+         "code": "20.8.3",
+         "name": "Manage IT budget"
+        }
+       ],
+       "specialist": []
+      }
+     ]
+    },
+    {
+     "code": "21",
+     "name": "Procurement & Commercial",
+     "description": "Buying, contracts and suppliers",
+     "functions": [
+      {
+       "code": "21.1",
+       "name": "Procurement planning",
+       "activities": [
+        {
+         "code": "21.1.1",
+         "name": "Maintain procurement pipeline"
+        },
+        {
+         "code": "21.1.2",
+         "name": "Develop procurement strategies"
+        },
+        {
+         "code": "21.1.3",
+         "name": "Engage the market"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "21.2",
+       "name": "Tendering",
+       "activities": [
+        {
+         "code": "21.2.1",
+         "name": "Prepare tender documents"
+        },
+        {
+         "code": "21.2.2",
+         "name": "Run compliant tender processes"
+        },
+        {
+         "code": "21.2.3",
+         "name": "Evaluate bids"
+        },
+        {
+         "code": "21.2.4",
+         "name": "Award contracts and manage standstill"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "21.3",
+       "name": "Contract management",
+       "activities": [
+        {
+         "code": "21.3.1",
+         "name": "Maintain contract register"
+        },
+        {
+         "code": "21.3.2",
+         "name": "Run contract performance reviews"
+        },
+        {
+         "code": "21.3.3",
+         "name": "Manage contract variations"
+        },
+        {
+         "code": "21.3.4",
+         "name": "Manage contract renewals and exits"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "21.4",
+       "name": "Supplier management",
+       "activities": [
+        {
+         "code": "21.4.1",
+         "name": "Onboard suppliers"
+        },
+        {
+         "code": "21.4.2",
+         "name": "Carry out supplier due diligence"
+        },
+        {
+         "code": "21.4.3",
+         "name": "Monitor supplier risk"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "21.5",
+       "name": "Commercial management",
+       "activities": [
+        {
+         "code": "21.5.1",
+         "name": "Value works against contracts"
+        },
+        {
+         "code": "21.5.2",
+         "name": "Agree final accounts"
+        },
+        {
+         "code": "21.5.3",
+         "name": "Resolve commercial disputes"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "21.6",
+       "name": "Social value",
+       "activities": [
+        {
+         "code": "21.6.1",
+         "name": "Set social value requirements"
+        },
+        {
+         "code": "21.6.2",
+         "name": "Monitor social value delivery"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "21.7",
+       "name": "Purchasing",
+       "activities": [
+        {
+         "code": "21.7.1",
+         "name": "Raise purchase orders"
+        },
+        {
+         "code": "21.7.2",
+         "name": "Manage framework call-offs"
+        },
+        {
+         "code": "21.7.3",
+         "name": "Monitor spend compliance"
+        }
+       ],
+       "specialist": []
+      }
+     ]
+    },
+    {
+     "code": "22",
+     "name": "Corporate Services",
+     "description": "Legal, insurance, information, health & safety and premises",
+     "functions": [
+      {
+       "code": "22.1",
+       "name": "Legal services",
+       "activities": [
+        {
+         "code": "22.1.1",
+         "name": "Provide legal advice"
+        },
+        {
+         "code": "22.1.2",
+         "name": "Manage external solicitors"
+        },
+        {
+         "code": "22.1.3",
+         "name": "Manage litigation"
+        },
+        {
+         "code": "22.1.4",
+         "name": "Manage property legal work"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "22.2",
+       "name": "Insurance",
+       "activities": [
+        {
+         "code": "22.2.1",
+         "name": "Arrange insurance cover"
+        },
+        {
+         "code": "22.2.2",
+         "name": "Manage insurance claims"
+        },
+        {
+         "code": "22.2.3",
+         "name": "Handle liability claims"
+        },
+        {
+         "code": "22.2.4",
+         "name": "Handle residents' claims for damage to their belongings"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "22.3",
+       "name": "Information governance",
+       "activities": [
+        {
+         "code": "22.3.1",
+         "name": "Respond to subject access requests"
+        },
+        {
+         "code": "22.3.2",
+         "name": "Manage data breaches"
+        },
+        {
+         "code": "22.3.3",
+         "name": "Maintain records retention"
+        },
+        {
+         "code": "22.3.4",
+         "name": "Carry out data protection impact assessments"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "22.4",
+       "name": "Corporate health & safety",
+       "activities": [
+        {
+         "code": "22.4.1",
+         "name": "Maintain health and safety risk assessments"
+        },
+        {
+         "code": "22.4.2",
+         "name": "Investigate accidents and near misses"
+        },
+        {
+         "code": "22.4.3",
+         "name": "Manage lone working"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "22.5",
+       "name": "Facilities",
+       "activities": [
+        {
+         "code": "22.5.1",
+         "name": "Manage office premises"
+        },
+        {
+         "code": "22.5.2",
+         "name": "Manage fleet vehicles"
+        },
+        {
+         "code": "22.5.3",
+         "name": "Manage office services"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "22.6",
+       "name": "Business continuity",
+       "activities": [
+        {
+         "code": "22.6.1",
+         "name": "Maintain business continuity plans"
+        },
+        {
+         "code": "22.6.2",
+         "name": "Test business continuity arrangements"
+        },
+        {
+         "code": "22.6.3",
+         "name": "Coordinate major incident response"
+        }
+       ],
+       "specialist": []
+      },
+      {
+       "code": "22.7",
+       "name": "Policy management",
+       "activities": [
+        {
+         "code": "22.7.1",
+         "name": "Maintain policy library"
+        },
+        {
+         "code": "22.7.2",
+         "name": "Schedule policy reviews"
+        },
+        {
+         "code": "22.7.3",
+         "name": "Run equality impact assessments"
+        }
+       ],
+       "specialist": []
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

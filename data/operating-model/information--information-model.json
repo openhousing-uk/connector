@@ -1,0 +1,1943 @@
+{
+ "version": "2026.11",
+ "hact_version": "3.5",
+ "groups": [
+  {
+   "id": "people",
+   "name": "People"
+  },
+  {
+   "id": "places",
+   "name": "Places"
+  },
+  {
+   "id": "agreements",
+   "name": "Agreements"
+  },
+  {
+   "id": "money",
+   "name": "Money"
+  },
+  {
+   "id": "work",
+   "name": "Work"
+  },
+  {
+   "id": "feedback",
+   "name": "Feedback"
+  },
+  {
+   "id": "evidence",
+   "name": "Evidence"
+  }
+ ],
+ "entities": [
+  {
+   "id": "person",
+   "name": "Person",
+   "group": "people",
+   "description": "Anyone the landlord deals with: tenant, applicant, household member, leaseholder, contact",
+   "hact": {
+    "coverage": "detailed",
+    "entities": [
+     "Person",
+     "PersonName",
+     "TenantPerson",
+     "ProspectiveTenantPerson",
+     "HouseholdMember",
+     "ServiceUser",
+     "Contact",
+     "Identification"
+    ],
+    "modules": [
+     "Customer data",
+     "Voids and allocations",
+     "Care and support"
+    ]
+   }
+  },
+  {
+   "id": "household",
+   "name": "Household",
+   "group": "people",
+   "description": "The people living together in a home",
+   "hact": {
+    "coverage": "partial",
+    "entities": [
+     "HouseholdMember"
+    ],
+    "modules": [
+     "Voids and allocations"
+    ],
+    "note": "No household entity, members hang off the application or tenancy"
+   }
+  },
+  {
+   "id": "organisation",
+   "name": "Organisation",
+   "group": "people",
+   "description": "Contractors, agencies, councils, support providers, nominating authorities",
+   "hact": {
+    "coverage": "detailed",
+    "entities": [
+     "Organization",
+     "Party",
+     "Contractor",
+     "CareServiceProvider",
+     "NominatingAuthority",
+     "CharityDetails"
+    ],
+    "modules": [
+     "Customer data",
+     "Reactive repairs",
+     "Care and support"
+    ]
+   }
+  },
+  {
+   "id": "contact-preference",
+   "name": "Contact preference and consent",
+   "group": "people",
+   "description": "How and whether someone wants to be contacted, consents given",
+   "hact": {
+    "coverage": "detailed",
+    "entities": [
+     "ContactPreferences",
+     "CommunicationChannel",
+     "Consent",
+     "LastingPowerOfAttorney",
+     "SecurityQuestion"
+    ],
+    "modules": [
+     "Customer data"
+    ]
+   }
+  },
+  {
+   "id": "vulnerability",
+   "name": "Vulnerability and risk flag",
+   "group": "people",
+   "description": "Needs, vulnerabilities and risks to or from a person",
+   "hact": {
+    "coverage": "detailed",
+    "entities": [
+     "VulnerabilityDetails",
+     "AlertRegardingPerson",
+     "AlertRegardingLocation",
+     "CustomerRiskAssessment",
+     "CustomerNeedsAssessment"
+    ],
+    "modules": [
+     "Customer data"
+    ]
+   }
+  },
+  {
+   "id": "interaction",
+   "name": "Interaction",
+   "group": "people",
+   "description": "A contact with the landlord in any channel",
+   "hact": {
+    "coverage": "partial",
+    "entities": [
+     "ContactEvent",
+     "ContactHistory",
+     "Communication"
+    ],
+    "modules": [
+     "Customer data"
+    ],
+    "note": "Recorded as history on the person, no general interaction or channel model"
+   }
+  },
+  {
+   "id": "site",
+   "name": "Site or estate",
+   "group": "places",
+   "description": "Land and the buildings on it",
+   "hact": {
+    "coverage": "detailed",
+    "entities": [
+     "Site",
+     "SpaceGrouping",
+     "GeographicalArea"
+    ],
+    "modules": [
+     "Planned maintenance",
+     "Development handover"
+    ]
+   }
+  },
+  {
+   "id": "building",
+   "name": "Building",
+   "group": "places",
+   "description": "A physical building or block",
+   "hact": {
+    "coverage": "detailed",
+    "entities": [
+     "Property",
+     "Floor",
+     "BuildingSystem"
+    ],
+    "modules": [
+     "Planned maintenance",
+     "Development handover"
+    ],
+    "note": "HACT calls a building a Property"
+   }
+  },
+  {
+   "id": "home",
+   "name": "Home",
+   "group": "places",
+   "description": "A lettable or leased dwelling",
+   "hact": {
+    "coverage": "detailed",
+    "entities": [
+     "Unit",
+     "PhysicalUnitCharacteristics",
+     "PropertyType"
+    ],
+    "modules": [
+     "Most modules"
+    ],
+    "note": "HACT calls a home a Unit"
+   }
+  },
+  {
+   "id": "component",
+   "name": "Asset component",
+   "group": "places",
+   "description": "A kitchen, boiler, roof, lift, alarm and its condition",
+   "hact": {
+    "coverage": "detailed",
+    "entities": [
+     "ComponentAsset",
+     "ComponentAssetType",
+     "ComponentAssetBasket",
+     "ServiceAssessmentOrInspection",
+     "Warranty"
+    ],
+    "modules": [
+     "Planned maintenance",
+     "Development handover"
+    ]
+   }
+  },
+  {
+   "id": "application",
+   "name": "Housing application",
+   "group": "agreements",
+   "description": "A request to be housed or a nomination",
+   "hact": {
+    "coverage": "partial",
+    "entities": [
+     "InitialTenancyApplicationOrNomination",
+     "AffordabilityStatement",
+     "EconomicStatusAndAffordability",
+     "AntiSocialBehaviourBackground"
+    ],
+    "modules": [
+     "Voids and allocations"
+    ],
+    "note": "Covers the first application only, no housing register, bidding, shortlist or transfer"
+   }
+  },
+  {
+   "id": "offer",
+   "name": "Offer",
+   "group": "agreements",
+   "description": "An offer of a specific home to an applicant",
+   "hact": {
+    "coverage": "gap",
+    "entities": [
+     "Listing"
+    ],
+    "modules": [
+     "Voids and allocations"
+    ],
+    "note": "HACT has a property advert (Listing) but no offer, viewing or refusal"
+   }
+  },
+  {
+   "id": "tenancy",
+   "name": "Tenancy or lease",
+   "group": "agreements",
+   "description": "The agreement to occupy a home",
+   "hact": {
+    "coverage": "partial",
+    "entities": [
+     "OccupationAgreement",
+     "Lease",
+     "LeaseResponsibility",
+     "LeaseCharge",
+     "LeaseEventOrRight",
+     "Covenant"
+    ],
+    "modules": [
+     "Income and service charges",
+     "Development handover"
+    ],
+    "note": "Modelled on commercial and long leases, no social tenancy types, tenancy changes, succession or ending"
+   }
+  },
+  {
+   "id": "void",
+   "name": "Void",
+   "group": "agreements",
+   "description": "A period when a home is empty between agreements",
+   "hact": {
+    "coverage": "partial",
+    "entities": [
+     "Void",
+     "VoidIncomeLossStatement"
+    ],
+    "modules": [
+     "Voids and allocations"
+    ],
+    "note": "Records the void and lost income, not the void works process"
+   }
+  },
+  {
+   "id": "rent-account",
+   "name": "Rent account and charges",
+   "group": "money",
+   "description": "What is owed for a home: rent, service charges",
+   "hact": {
+    "coverage": "detailed",
+    "entities": [
+     "Rent",
+     "RentStatement",
+     "ServiceCharge",
+     "RegularChargeSchedule",
+     "RegularChargeDemand",
+     "Indexation"
+    ],
+    "modules": [
+     "Income and service charges"
+    ]
+   }
+  },
+  {
+   "id": "transaction",
+   "name": "Transaction and arrears",
+   "group": "money",
+   "description": "Payments, adjustments and arrears",
+   "hact": {
+    "coverage": "detailed",
+    "entities": [
+     "AccountTransaction",
+     "FinancialEntry",
+     "ArrearsItem",
+     "ArrearsItemAdjustment",
+     "PaymentMethod",
+     "BankAccount"
+    ],
+    "modules": [
+     "Income and service charges"
+    ],
+    "note": "No payment arrangement, Universal Credit or legal action"
+   }
+  },
+  {
+   "id": "case",
+   "name": "Case",
+   "group": "work",
+   "description": "A matter being handled over time: complaint, ASB, damp and mould, safeguarding",
+   "hact": {
+    "coverage": "partial",
+    "entities": [
+     "Complaint",
+     "ComplaintComponent",
+     "CareCaseFile",
+     "ServiceUserIncidentOrEvent"
+    ],
+    "modules": [
+     "Resident feedback and complaints",
+     "Care and support"
+    ],
+    "note": "Complaints and care only, no ASB, damp and mould, hazard, safeguarding or tenancy breach case"
+   }
+  },
+  {
+   "id": "work-order",
+   "name": "Work order",
+   "group": "work",
+   "description": "Work instructed to fix or maintain a home",
+   "hact": {
+    "coverage": "detailed",
+    "entities": [
+     "WorkOrder",
+     "WorkElement",
+     "AdditionalWork",
+     "WorkPriority",
+     "RateScheduleItem",
+     "JobStatusUpdate"
+    ],
+    "modules": [
+     "Reactive repairs",
+     "Planned maintenance"
+    ]
+   }
+  },
+  {
+   "id": "programme",
+   "name": "Programme of work",
+   "group": "work",
+   "description": "Planned or cyclical works across many homes",
+   "hact": {
+    "coverage": "detailed",
+    "entities": [
+     "ProgramOfWork",
+     "ProgramOfWorkItem",
+     "ProgramOfWorkInstruction"
+    ],
+    "modules": [
+     "Planned maintenance"
+    ]
+   }
+  },
+  {
+   "id": "appointment",
+   "name": "Appointment",
+   "group": "work",
+   "description": "A booked visit",
+   "hact": {
+    "coverage": "detailed",
+    "entities": [
+     "Appointment",
+     "AvailableAppointment",
+     "CustomerAppointmentPreference",
+     "WorkOrderAccessInformation",
+     "Keysafe"
+    ],
+    "modules": [
+     "Reactive repairs"
+    ]
+   }
+  },
+  {
+   "id": "inspection",
+   "name": "Inspection or survey",
+   "group": "work",
+   "description": "A visit to assess condition, safety or a hazard",
+   "hact": {
+    "coverage": "partial",
+    "entities": [
+     "ServiceAssessmentOrInspection",
+     "Measurement"
+    ],
+    "modules": [
+     "Planned maintenance"
+    ],
+    "note": "Condition and servicing, no HHSRS hazard assessment, Decent Homes or damp and mould investigation"
+   }
+  },
+  {
+   "id": "certificate",
+   "name": "Compliance certificate",
+   "group": "work",
+   "description": "Proof a safety check was done",
+   "hact": {
+    "coverage": "detailed",
+    "entities": [
+     "Certification",
+     "ComponentCertification",
+     "EnergyPerformanceCertification",
+     "ElectricalInstallationConditionReport"
+    ],
+    "modules": [
+     "Planned maintenance"
+    ],
+    "note": "Fire risk assessment, asbestos and water hygiene only through generic certification"
+   }
+  },
+  {
+   "id": "risk",
+   "name": "Risk",
+   "group": "work",
+   "description": "A risk and how it is managed",
+   "hact": {
+    "coverage": "partial",
+    "entities": [
+     "Risk",
+     "EnvironmentalRisk",
+     "EnvironmentalRiskRegister"
+    ],
+    "modules": [
+     "Environmental"
+    ],
+    "note": "Environmental risks only"
+   }
+  },
+  {
+   "id": "hazard",
+   "name": "Hazard",
+   "group": "work",
+   "description": "A hazard found in a home: what it is, how serious, and when the landlord became aware of it, which starts the Awaab's Law deadlines",
+   "hact": {
+    "coverage": "gap",
+    "entities": [],
+    "modules": [],
+    "note": "No HHSRS hazard or Awaab's Law record"
+   }
+  },
+  {
+   "id": "survey",
+   "name": "Survey and response",
+   "group": "feedback",
+   "description": "Tenant surveys including TSMs",
+   "hact": {
+    "coverage": "detailed",
+    "entities": [
+     "SurveySpecification",
+     "SurveyResponse",
+     "SurveyResults",
+     "FormQuestion",
+     "CustomerSatisfaction"
+    ],
+    "modules": [
+     "Resident feedback and complaints"
+    ]
+   }
+  },
+  {
+   "id": "remedy",
+   "name": "Compensation and remedy",
+   "group": "feedback",
+   "description": "What is offered to put things right",
+   "hact": {
+    "coverage": "detailed",
+    "entities": [
+     "ComplaintCompensation",
+     "ComplaintResolutionProposal",
+     "OmbudsmanDetermination",
+     "OmbudsmanOutcome"
+    ],
+    "modules": [
+     "Resident feedback and complaints"
+    ]
+   }
+  },
+  {
+   "id": "learning-action",
+   "name": "Learning action",
+   "group": "feedback",
+   "description": "An improvement agreed from a complaint or review",
+   "hact": {
+    "coverage": "detailed",
+    "entities": [
+     "LearningActionItem",
+     "ActionItem"
+    ],
+    "modules": [
+     "Resident feedback and complaints"
+    ]
+   }
+  },
+  {
+   "id": "document",
+   "name": "Document",
+   "group": "evidence",
+   "description": "A file, photo or record attached to anything",
+   "hact": {
+    "coverage": "detailed",
+    "entities": [
+     "Attachment",
+     "DocumentReference",
+     "DocumentEntry",
+     "DocumentHistory"
+    ],
+    "modules": [
+     "Most modules"
+    ]
+   }
+  },
+  {
+   "id": "return",
+   "name": "Return or disclosure",
+   "group": "evidence",
+   "description": "A regulatory return or ESG disclosure",
+   "hact": {
+    "coverage": "detailed",
+    "entities": [
+     "ReturnOrDisclosure",
+     "RegulatoryReturn",
+     "ESGSocialHousingSustainabilityReportingStandard",
+     "TCFDDisclosure"
+    ],
+    "modules": [
+     "Regulatory returns",
+     "Environmental"
+    ]
+   }
+  }
+ ],
+ "matrix": [
+  {
+   "function": "01.4",
+   "entity": "person",
+   "use": "CU",
+   "note": "Identity and contact details"
+  },
+  {
+   "function": "01.4",
+   "entity": "household",
+   "use": "CU",
+   "note": ""
+  },
+  {
+   "function": "01.4",
+   "entity": "vulnerability",
+   "use": "CU",
+   "note": "Vulnerabilities and reasonable adjustments"
+  },
+  {
+   "function": "01.4",
+   "entity": "contact-preference",
+   "use": "CU",
+   "note": ""
+  },
+  {
+   "function": "02.1",
+   "entity": "application",
+   "use": "CU",
+   "note": ""
+  },
+  {
+   "function": "02.1",
+   "entity": "person",
+   "use": "CU",
+   "note": "Applicants and their household members"
+  },
+  {
+   "function": "02.1",
+   "entity": "household",
+   "use": "C",
+   "note": "The household to be housed"
+  },
+  {
+   "function": "02.1",
+   "entity": "organisation",
+   "use": "R",
+   "note": "Nominating council"
+  },
+  {
+   "function": "02.1",
+   "entity": "vulnerability",
+   "use": "C",
+   "note": "Needs declared on the application"
+  },
+  {
+   "function": "02.1",
+   "entity": "document",
+   "use": "C",
+   "note": "Proofs and supporting evidence"
+  },
+  {
+   "function": "02.2",
+   "entity": "home",
+   "use": "R",
+   "note": ""
+  },
+  {
+   "function": "02.2",
+   "entity": "void",
+   "use": "R",
+   "note": "When the home will be ready"
+  },
+  {
+   "function": "02.2",
+   "entity": "application",
+   "use": "RU",
+   "note": "Shortlist and priority checks"
+  },
+  {
+   "function": "02.2",
+   "entity": "document",
+   "use": "C",
+   "note": "The advert"
+  },
+  {
+   "function": "02.3",
+   "entity": "person",
+   "use": "U",
+   "note": "Identity and right to rent verified"
+  },
+  {
+   "function": "02.3",
+   "entity": "household",
+   "use": "R",
+   "note": ""
+  },
+  {
+   "function": "02.3",
+   "entity": "application",
+   "use": "U",
+   "note": "Affordability and readiness recorded"
+  },
+  {
+   "function": "02.3",
+   "entity": "vulnerability",
+   "use": "CU",
+   "note": "Support needs"
+  },
+  {
+   "function": "02.3",
+   "entity": "document",
+   "use": "C",
+   "note": "References and checks"
+  },
+  {
+   "function": "02.4",
+   "entity": "offer",
+   "use": "CU",
+   "note": "Offer made and accepted or refused"
+  },
+  {
+   "function": "02.4",
+   "entity": "application",
+   "use": "U",
+   "note": ""
+  },
+  {
+   "function": "02.4",
+   "entity": "appointment",
+   "use": "C",
+   "note": "Accompanied viewing"
+  },
+  {
+   "function": "02.4",
+   "entity": "home",
+   "use": "R",
+   "note": ""
+  },
+  {
+   "function": "02.5",
+   "entity": "tenancy",
+   "use": "C",
+   "note": ""
+  },
+  {
+   "function": "02.5",
+   "entity": "offer",
+   "use": "U",
+   "note": "Accepted"
+  },
+  {
+   "function": "02.5",
+   "entity": "rent-account",
+   "use": "C",
+   "note": ""
+  },
+  {
+   "function": "02.5",
+   "entity": "person",
+   "use": "U",
+   "note": ""
+  },
+  {
+   "function": "02.5",
+   "entity": "household",
+   "use": "U",
+   "note": "Moves into the home"
+  },
+  {
+   "function": "02.5",
+   "entity": "contact-preference",
+   "use": "C",
+   "note": ""
+  },
+  {
+   "function": "02.5",
+   "entity": "void",
+   "use": "U",
+   "note": "Void ends"
+  },
+  {
+   "function": "02.5",
+   "entity": "document",
+   "use": "C",
+   "note": "Tenancy agreement and welcome pack"
+  },
+  {
+   "function": "02.6",
+   "entity": "tenancy",
+   "use": "R",
+   "note": ""
+  },
+  {
+   "function": "02.6",
+   "entity": "household",
+   "use": "U",
+   "note": ""
+  },
+  {
+   "function": "02.6",
+   "entity": "vulnerability",
+   "use": "U",
+   "note": ""
+  },
+  {
+   "function": "02.6",
+   "entity": "appointment",
+   "use": "C",
+   "note": "New tenancy visit"
+  },
+  {
+   "function": "02.6",
+   "entity": "case",
+   "use": "C",
+   "note": "Early tenancy issues"
+  },
+  {
+   "function": "02.6",
+   "entity": "survey",
+   "use": "C",
+   "note": "Six-week satisfaction check"
+  },
+  {
+   "function": "03.1",
+   "entity": "tenancy",
+   "use": "U",
+   "note": "Notice and end date"
+  },
+  {
+   "function": "03.1",
+   "entity": "person",
+   "use": "R",
+   "note": ""
+  },
+  {
+   "function": "03.1",
+   "entity": "household",
+   "use": "R",
+   "note": ""
+  },
+  {
+   "function": "03.1",
+   "entity": "home",
+   "use": "R",
+   "note": ""
+  },
+  {
+   "function": "03.1",
+   "entity": "appointment",
+   "use": "C",
+   "note": "Pre-termination inspection"
+  },
+  {
+   "function": "03.1",
+   "entity": "inspection",
+   "use": "C",
+   "note": "Pre-termination inspection"
+  },
+  {
+   "function": "03.1",
+   "entity": "void",
+   "use": "C",
+   "note": "The void starts when the keys are returned"
+  },
+  {
+   "function": "03.1",
+   "entity": "document",
+   "use": "C",
+   "note": "Notice to end the tenancy"
+  },
+  {
+   "function": "03.2",
+   "entity": "void",
+   "use": "U",
+   "note": "Works specified and costed"
+  },
+  {
+   "function": "03.2",
+   "entity": "home",
+   "use": "R",
+   "note": ""
+  },
+  {
+   "function": "03.2",
+   "entity": "component",
+   "use": "R",
+   "note": ""
+  },
+  {
+   "function": "03.2",
+   "entity": "inspection",
+   "use": "C",
+   "note": "Void inspection"
+  },
+  {
+   "function": "03.2",
+   "entity": "document",
+   "use": "C",
+   "note": "Void works specification"
+  },
+  {
+   "function": "03.3",
+   "entity": "work-order",
+   "use": "CU",
+   "note": ""
+  },
+  {
+   "function": "03.3",
+   "entity": "organisation",
+   "use": "R",
+   "note": "Void works contractor"
+  },
+  {
+   "function": "03.3",
+   "entity": "void",
+   "use": "U",
+   "note": "Works progress"
+  },
+  {
+   "function": "03.4",
+   "entity": "certificate",
+   "use": "C",
+   "note": "Void gas and electrical checks"
+  },
+  {
+   "function": "03.4",
+   "entity": "inspection",
+   "use": "C",
+   "note": "Asbestos survey"
+  },
+  {
+   "function": "03.4",
+   "entity": "work-order",
+   "use": "C",
+   "note": "Securing and clearance"
+  },
+  {
+   "function": "03.4",
+   "entity": "component",
+   "use": "R",
+   "note": ""
+  },
+  {
+   "function": "03.4",
+   "entity": "void",
+   "use": "U",
+   "note": ""
+  },
+  {
+   "function": "12.8",
+   "entity": "certificate",
+   "use": "C",
+   "note": "Smoke and carbon monoxide alarms fitted before letting"
+  },
+  {
+   "function": "12.8",
+   "entity": "component",
+   "use": "U",
+   "note": ""
+  },
+  {
+   "function": "03.5",
+   "entity": "inspection",
+   "use": "C",
+   "note": "Post-works inspection"
+  },
+  {
+   "function": "03.5",
+   "entity": "void",
+   "use": "U",
+   "note": "Ready to let"
+  },
+  {
+   "function": "03.5",
+   "entity": "home",
+   "use": "U",
+   "note": "Property attributes"
+  },
+  {
+   "function": "03.5",
+   "entity": "component",
+   "use": "U",
+   "note": ""
+  },
+  {
+   "function": "03.5",
+   "entity": "certificate",
+   "use": "RU",
+   "note": "Energy performance certificate"
+  },
+  {
+   "function": "03.6",
+   "entity": "void",
+   "use": "R",
+   "note": ""
+  },
+  {
+   "function": "03.6",
+   "entity": "work-order",
+   "use": "R",
+   "note": ""
+  },
+  {
+   "function": "03.6",
+   "entity": "transaction",
+   "use": "R",
+   "note": "Rent lost while empty"
+  },
+  {
+   "function": "13.2",
+   "entity": "home",
+   "use": "CU",
+   "note": ""
+  },
+  {
+   "function": "13.2",
+   "entity": "building",
+   "use": "CU",
+   "note": ""
+  },
+  {
+   "function": "13.2",
+   "entity": "site",
+   "use": "CU",
+   "note": ""
+  },
+  {
+   "function": "13.2",
+   "entity": "component",
+   "use": "CU",
+   "note": ""
+  },
+  {
+   "function": "07.8",
+   "entity": "home",
+   "use": "R",
+   "note": ""
+  },
+  {
+   "function": "07.8",
+   "entity": "rent-account",
+   "use": "U",
+   "note": "Rent and charges set for the new letting"
+  },
+  {
+   "function": "07.1",
+   "entity": "rent-account",
+   "use": "U",
+   "note": ""
+  },
+  {
+   "function": "07.1",
+   "entity": "transaction",
+   "use": "C",
+   "note": "Debits and payments"
+  },
+  {
+   "function": "07.1",
+   "entity": "tenancy",
+   "use": "R",
+   "note": ""
+  },
+  {
+   "function": "07.2",
+   "entity": "rent-account",
+   "use": "U",
+   "note": "Payment method"
+  },
+  {
+   "function": "07.2",
+   "entity": "transaction",
+   "use": "C",
+   "note": ""
+  },
+  {
+   "function": "07.7",
+   "entity": "transaction",
+   "use": "C",
+   "note": "Recharges and former tenant arrears"
+  },
+  {
+   "function": "07.7",
+   "entity": "rent-account",
+   "use": "U",
+   "note": "Former tenant account"
+  },
+  {
+   "function": "07.7",
+   "entity": "organisation",
+   "use": "R",
+   "note": "Debt collection agency"
+  },
+  {
+   "function": "01.1",
+   "entity": "interaction",
+   "use": "C",
+   "note": "Every call"
+  },
+  {
+   "function": "01.1",
+   "entity": "person",
+   "use": "R",
+   "note": "Find the caller"
+  },
+  {
+   "function": "01.1",
+   "entity": "home",
+   "use": "R",
+   "note": "Confirm the address"
+  },
+  {
+   "function": "01.1",
+   "entity": "vulnerability",
+   "use": "R",
+   "note": "Check before advising or booking"
+  },
+  {
+   "function": "01.1",
+   "entity": "work-order",
+   "use": "C",
+   "note": "Repairs raised while on the call"
+  },
+  {
+   "function": "01.1",
+   "entity": "case",
+   "use": "C",
+   "note": "Complaints and damp and mould reports logged"
+  },
+  {
+   "function": "01.2",
+   "entity": "interaction",
+   "use": "C",
+   "note": "Portal and web chat contacts"
+  },
+  {
+   "function": "01.2",
+   "entity": "work-order",
+   "use": "C",
+   "note": "Repairs reported online"
+  },
+  {
+   "function": "01.2",
+   "entity": "document",
+   "use": "C",
+   "note": "Photos uploaded by residents"
+  },
+  {
+   "function": "01.2",
+   "entity": "appointment",
+   "use": "C",
+   "note": "Slots booked online"
+  },
+  {
+   "function": "01.6",
+   "entity": "interaction",
+   "use": "C",
+   "note": "Out-of-hours calls"
+  },
+  {
+   "function": "01.6",
+   "entity": "work-order",
+   "use": "C",
+   "note": "Emergency jobs"
+  },
+  {
+   "function": "01.6",
+   "entity": "hazard",
+   "use": "C",
+   "note": "Emergency hazards reported overnight"
+  },
+  {
+   "function": "11.1",
+   "entity": "work-order",
+   "use": "CU",
+   "note": "Diagnosis, trade, priority and target time"
+  },
+  {
+   "function": "11.1",
+   "entity": "home",
+   "use": "R",
+   "note": "Including whether it's still in a defects period (11.1.6)"
+  },
+  {
+   "function": "11.1",
+   "entity": "component",
+   "use": "R",
+   "note": "Which part of the home has failed"
+  },
+  {
+   "function": "11.1",
+   "entity": "tenancy",
+   "use": "R",
+   "note": "Who is responsible for the repair"
+  },
+  {
+   "function": "11.1",
+   "entity": "document",
+   "use": "C",
+   "note": "Photos and video of the problem"
+  },
+  {
+   "function": "11.1",
+   "entity": "hazard",
+   "use": "C",
+   "note": "When a report suggests a hazard: the Awaab's Law clock starts when the landlord is aware"
+  },
+  {
+   "function": "11.1",
+   "entity": "case",
+   "use": "C",
+   "note": "Damp and mould and other hazard cases"
+  },
+  {
+   "function": "15.7",
+   "entity": "home",
+   "use": "RU",
+   "note": "Defects liability period and warranty dates"
+  },
+  {
+   "function": "15.7",
+   "entity": "work-order",
+   "use": "RU",
+   "note": "Defects passed back to the developer's contractor"
+  },
+  {
+   "function": "15.7",
+   "entity": "organisation",
+   "use": "R",
+   "note": "The contractor or warranty provider responsible"
+  },
+  {
+   "function": "11.2",
+   "entity": "appointment",
+   "use": "CU",
+   "note": ""
+  },
+  {
+   "function": "11.2",
+   "entity": "work-order",
+   "use": "RU",
+   "note": "Access details and target time"
+  },
+  {
+   "function": "11.2",
+   "entity": "contact-preference",
+   "use": "R",
+   "note": "How to send reminders"
+  },
+  {
+   "function": "11.2",
+   "entity": "interaction",
+   "use": "C",
+   "note": "Reminders and rearranged appointments"
+  },
+  {
+   "function": "11.7",
+   "entity": "work-order",
+   "use": "RU",
+   "note": "Issued to the contractor and checked against the schedule of rates"
+  },
+  {
+   "function": "11.7",
+   "entity": "organisation",
+   "use": "R",
+   "note": "Contractor and its performance"
+  },
+  {
+   "function": "11.3",
+   "entity": "work-order",
+   "use": "U",
+   "note": "Completion, materials and any follow-on work"
+  },
+  {
+   "function": "11.3",
+   "entity": "appointment",
+   "use": "U",
+   "note": "Attended or no access"
+  },
+  {
+   "function": "11.3",
+   "entity": "component",
+   "use": "U",
+   "note": "Parts replaced"
+  },
+  {
+   "function": "11.3",
+   "entity": "document",
+   "use": "C",
+   "note": "Completion photos"
+  },
+  {
+   "function": "11.3",
+   "entity": "hazard",
+   "use": "U",
+   "note": "Hazard removed"
+  },
+  {
+   "function": "11.8",
+   "entity": "work-order",
+   "use": "R",
+   "note": "Completed jobs to check"
+  },
+  {
+   "function": "11.8",
+   "entity": "inspection",
+   "use": "C",
+   "note": "Post-inspection"
+  },
+  {
+   "function": "11.8",
+   "entity": "survey",
+   "use": "C",
+   "note": "Repairs satisfaction"
+  },
+  {
+   "function": "11.8",
+   "entity": "learning-action",
+   "use": "C",
+   "note": "Fixes for repeat repairs and recalls"
+  },
+  {
+   "function": "11.5",
+   "entity": "case",
+   "use": "CU",
+   "note": "The damp and mould case from triage to closure"
+  },
+  {
+   "function": "11.5",
+   "entity": "hazard",
+   "use": "CU",
+   "note": "Severity and the Awaab's Law deadlines"
+  },
+  {
+   "function": "11.5",
+   "entity": "inspection",
+   "use": "C",
+   "note": "Investigation and diagnosis of the cause"
+  },
+  {
+   "function": "11.5",
+   "entity": "work-order",
+   "use": "C",
+   "note": "Safety work and remedial works"
+  },
+  {
+   "function": "11.5",
+   "entity": "vulnerability",
+   "use": "R",
+   "note": "Household health and risk factors that raise severity"
+  },
+  {
+   "function": "11.5",
+   "entity": "interaction",
+   "use": "C",
+   "note": "Updates to the resident throughout"
+  },
+  {
+   "function": "11.5",
+   "entity": "document",
+   "use": "C",
+   "note": "Written summary of the investigation to the tenant"
+  },
+  {
+   "function": "12.9",
+   "entity": "inspection",
+   "use": "C",
+   "note": "HHSRS assessment"
+  },
+  {
+   "function": "12.9",
+   "entity": "hazard",
+   "use": "CU",
+   "note": "Hazard category and rating"
+  },
+  {
+   "function": "12.9",
+   "entity": "risk",
+   "use": "C",
+   "note": "Hazards that can't be removed quickly"
+  },
+  {
+   "function": "11.4",
+   "entity": "work-order",
+   "use": "CU",
+   "note": "Make safe within 24 hours"
+  },
+  {
+   "function": "11.4",
+   "entity": "appointment",
+   "use": "C",
+   "note": "Emergency attendance"
+  },
+  {
+   "function": "11.4",
+   "entity": "hazard",
+   "use": "U",
+   "note": "Made safe"
+  },
+  {
+   "function": "08.3",
+   "entity": "vulnerability",
+   "use": "RU",
+   "note": "Support needs that make a hazard more serious"
+  },
+  {
+   "function": "08.3",
+   "entity": "person",
+   "use": "R",
+   "note": ""
+  },
+  {
+   "function": "14.1",
+   "entity": "case",
+   "use": "CU",
+   "note": "Complaint logged, acknowledged and investigated"
+  },
+  {
+   "function": "14.1",
+   "entity": "interaction",
+   "use": "C",
+   "note": "Acknowledgement and response"
+  },
+  {
+   "function": "14.1",
+   "entity": "work-order",
+   "use": "R",
+   "note": "The repair history the complaint is about"
+  },
+  {
+   "function": "14.1",
+   "entity": "remedy",
+   "use": "C",
+   "note": "Putting things right at stage 1"
+  },
+  {
+   "function": "14.1",
+   "entity": "document",
+   "use": "C",
+   "note": "The stage 1 response"
+  },
+  {
+   "function": "14.2",
+   "entity": "case",
+   "use": "RU",
+   "note": "Escalation and final response"
+  },
+  {
+   "function": "14.2",
+   "entity": "remedy",
+   "use": "CU",
+   "note": ""
+  },
+  {
+   "function": "14.2",
+   "entity": "interaction",
+   "use": "C",
+   "note": "Acknowledgement and final response"
+  },
+  {
+   "function": "14.2",
+   "entity": "document",
+   "use": "C",
+   "note": "The final response"
+  },
+  {
+   "function": "14.3",
+   "entity": "case",
+   "use": "R",
+   "note": ""
+  },
+  {
+   "function": "14.3",
+   "entity": "document",
+   "use": "R",
+   "note": "Evidence sent to the Ombudsman"
+  },
+  {
+   "function": "14.3",
+   "entity": "remedy",
+   "use": "RU",
+   "note": "Orders made by the Ombudsman"
+  },
+  {
+   "function": "14.3",
+   "entity": "return",
+   "use": "C",
+   "note": "Self-assessment against the Complaint Handling Code"
+  },
+  {
+   "function": "14.4",
+   "entity": "remedy",
+   "use": "U",
+   "note": "Remedies tracked until complete"
+  },
+  {
+   "function": "14.4",
+   "entity": "transaction",
+   "use": "C",
+   "note": "Compensation paid or credited"
+  },
+  {
+   "function": "14.4",
+   "entity": "rent-account",
+   "use": "U",
+   "note": "Credits against arrears where agreed"
+  },
+  {
+   "function": "14.4",
+   "entity": "work-order",
+   "use": "C",
+   "note": "Repairs promised as part of a remedy"
+  },
+  {
+   "function": "14.5",
+   "entity": "case",
+   "use": "R",
+   "note": "Themes across complaints"
+  },
+  {
+   "function": "14.5",
+   "entity": "learning-action",
+   "use": "CU",
+   "note": "Improvements tracked to completion"
+  },
+  {
+   "function": "14.5",
+   "entity": "return",
+   "use": "C",
+   "note": "Annual complaints report and board reporting"
+  },
+  {
+   "function": "01.8",
+   "entity": "survey",
+   "use": "CU",
+   "note": "Satisfaction surveys"
+  },
+  {
+   "function": "01.8",
+   "entity": "interaction",
+   "use": "R",
+   "note": "Contact drivers and failure demand"
+  },
+  {
+   "function": "01.8",
+   "entity": "case",
+   "use": "R",
+   "note": ""
+  }
+ ],
+ "flows": [
+  {
+   "id": "void-to-relet",
+   "name": "Void to re-let",
+   "summary": "From a tenant giving notice to a new tenant settled in the home.",
+   "stages": [
+    {
+     "name": "End of tenancy",
+     "functions": [
+      "03.1"
+     ]
+    },
+    {
+     "name": "Void works",
+     "functions": [
+      "03.2",
+      "03.4",
+      "12.8",
+      "03.3"
+     ]
+    },
+    {
+     "name": "Ready to let",
+     "functions": [
+      "03.5",
+      "13.2",
+      "07.8"
+     ]
+    },
+    {
+     "name": "Letting",
+     "functions": [
+      "02.1",
+      "02.2",
+      "02.3",
+      "02.4"
+     ]
+    },
+    {
+     "name": "New tenancy",
+     "functions": [
+      "02.5",
+      "07.2",
+      "07.1",
+      "02.6"
+     ]
+    },
+    {
+     "name": "Learning",
+     "functions": [
+      "03.6"
+     ]
+    }
+   ],
+   "supporting": [
+    "01.4",
+    "07.7"
+   ],
+   "handoffs": [
+    {
+     "entity": "household",
+     "from": "01.4",
+     "to": "03.1",
+     "use": "R"
+    },
+    {
+     "entity": "person",
+     "from": "01.4",
+     "to": "03.1",
+     "use": "R"
+    },
+    {
+     "entity": "certificate",
+     "from": "12.8",
+     "to": "03.5",
+     "use": "RU"
+    },
+    {
+     "entity": "component",
+     "from": "12.8",
+     "to": "03.5",
+     "use": "U"
+    },
+    {
+     "entity": "component",
+     "from": "03.5",
+     "to": "13.2",
+     "use": "CU"
+    },
+    {
+     "entity": "home",
+     "from": "03.5",
+     "to": "13.2",
+     "use": "CU"
+    },
+    {
+     "entity": "home",
+     "from": "13.2",
+     "to": "07.8",
+     "use": "R"
+    },
+    {
+     "entity": "person",
+     "from": "01.4",
+     "to": "02.1",
+     "use": "CU"
+    },
+    {
+     "entity": "home",
+     "from": "13.2",
+     "to": "02.2",
+     "use": "R"
+    },
+    {
+     "entity": "void",
+     "from": "03.5",
+     "to": "02.2",
+     "use": "R"
+    },
+    {
+     "entity": "home",
+     "from": "13.2",
+     "to": "02.4",
+     "use": "R"
+    },
+    {
+     "entity": "void",
+     "from": "03.5",
+     "to": "02.5",
+     "use": "U"
+    },
+    {
+     "entity": "rent-account",
+     "from": "02.5",
+     "to": "07.2",
+     "use": "U"
+    },
+    {
+     "entity": "tenancy",
+     "from": "02.5",
+     "to": "07.1",
+     "use": "R"
+    },
+    {
+     "entity": "transaction",
+     "from": "07.1",
+     "to": "03.6",
+     "use": "R"
+    },
+    {
+     "entity": "void",
+     "from": "02.5",
+     "to": "03.6",
+     "use": "R"
+    }
+   ]
+  },
+  {
+   "id": "repairs",
+   "name": "Repairs",
+   "summary": "From a resident reporting something broken to the repair checked and closed, including homes still in a builder's defects period.",
+   "stages": [
+    {
+     "name": "Report",
+     "functions": [
+      "01.1",
+      "01.2",
+      "01.6"
+     ]
+    },
+    {
+     "name": "Diagnose and route",
+     "functions": [
+      "11.1",
+      "15.7"
+     ]
+    },
+    {
+     "name": "Book",
+     "functions": [
+      "11.2"
+     ]
+    },
+    {
+     "name": "Fix",
+     "functions": [
+      "11.7",
+      "11.3"
+     ]
+    },
+    {
+     "name": "Check",
+     "functions": [
+      "11.8"
+     ]
+    }
+   ],
+   "supporting": [
+    "01.4",
+    "13.2"
+   ],
+   "handoffs": [
+    {
+     "entity": "home",
+     "from": "13.2",
+     "to": "01.1",
+     "use": "R"
+    },
+    {
+     "entity": "component",
+     "from": "13.2",
+     "to": "11.1",
+     "use": "R"
+    },
+    {
+     "entity": "home",
+     "from": "13.2",
+     "to": "11.1",
+     "use": "R"
+    },
+    {
+     "entity": "work-order",
+     "from": "01.6",
+     "to": "11.1",
+     "use": "CU"
+    },
+    {
+     "entity": "home",
+     "from": "13.2",
+     "to": "15.7",
+     "use": "RU"
+    },
+    {
+     "entity": "work-order",
+     "from": "11.1",
+     "to": "15.7",
+     "use": "RU"
+    },
+    {
+     "entity": "appointment",
+     "from": "01.2",
+     "to": "11.2",
+     "use": "CU"
+    },
+    {
+     "entity": "contact-preference",
+     "from": "01.4",
+     "to": "11.2",
+     "use": "R"
+    },
+    {
+     "entity": "work-order",
+     "from": "15.7",
+     "to": "11.2",
+     "use": "RU"
+    },
+    {
+     "entity": "component",
+     "from": "13.2",
+     "to": "11.3",
+     "use": "U"
+    }
+   ]
+  },
+  {
+   "id": "damp-and-mould",
+   "name": "Damp and mould",
+   "summary": "From a report of damp and mould to the home made safe, the cause fixed and checked, within Awaab's Law timescales.",
+   "stages": [
+    {
+     "name": "Report",
+     "functions": [
+      "01.1",
+      "11.1"
+     ]
+    },
+    {
+     "name": "Investigate",
+     "functions": [
+      "11.5",
+      "12.9"
+     ]
+    },
+    {
+     "name": "Make safe",
+     "functions": [
+      "11.4"
+     ]
+    },
+    {
+     "name": "Fix the cause",
+     "functions": [
+      "11.2",
+      "11.3"
+     ]
+    },
+    {
+     "name": "Check it's worked",
+     "functions": [
+      "11.8"
+     ]
+    }
+   ],
+   "supporting": [
+    "01.4",
+    "08.3"
+   ],
+   "handoffs": [
+    {
+     "entity": "vulnerability",
+     "from": "08.3",
+     "to": "01.1",
+     "use": "R"
+    },
+    {
+     "entity": "work-order",
+     "from": "01.1",
+     "to": "11.1",
+     "use": "CU"
+    },
+    {
+     "entity": "vulnerability",
+     "from": "08.3",
+     "to": "11.5",
+     "use": "R"
+    },
+    {
+     "entity": "hazard",
+     "from": "11.5",
+     "to": "12.9",
+     "use": "CU"
+    },
+    {
+     "entity": "hazard",
+     "from": "12.9",
+     "to": "11.4",
+     "use": "U"
+    },
+    {
+     "entity": "contact-preference",
+     "from": "01.4",
+     "to": "11.2",
+     "use": "R"
+    }
+   ]
+  },
+  {
+   "id": "complaints",
+   "name": "Complaints",
+   "summary": "From a complaint being made to putting things right and learning from it, under the Complaint Handling Code.",
+   "stages": [
+    {
+     "name": "Receive",
+     "functions": [
+      "01.1",
+      "14.1"
+     ]
+    },
+    {
+     "name": "Escalate",
+     "functions": [
+      "14.2"
+     ]
+    },
+    {
+     "name": "Ombudsman",
+     "functions": [
+      "14.3"
+     ]
+    },
+    {
+     "name": "Put things right",
+     "functions": [
+      "14.4"
+     ]
+    },
+    {
+     "name": "Learn",
+     "functions": [
+      "14.5",
+      "01.8"
+     ]
+    }
+   ],
+   "supporting": [
+    "01.4",
+    "11.3"
+   ],
+   "handoffs": [
+    {
+     "entity": "case",
+     "from": "01.1",
+     "to": "14.1",
+     "use": "CU"
+    },
+    {
+     "entity": "work-order",
+     "from": "01.1",
+     "to": "14.1",
+     "use": "R"
+    },
+    {
+     "entity": "case",
+     "from": "14.2",
+     "to": "01.8",
+     "use": "R"
+    },
+    {
+     "entity": "interaction",
+     "from": "14.2",
+     "to": "01.8",
+     "use": "R"
+    }
+   ]
+  }
+ ]
+}

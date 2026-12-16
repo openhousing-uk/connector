@@ -4,7 +4,7 @@
 
 The Open Housing connector's MCP server is called `openhousing`. It tells assistants:
 
-> The Open Housing connector looks up shared, public knowledge for social landlords in England. Use when_is_it_due for any legal deadline (Awaab's Law, the Complaint Handling Code, STAIRs) instead of working out dates yourself, and what_to_tell_residents and get_update_wording for what to tell a resident and when. Never pass personal data to these tools. Repeat each answer's not_legal_advice note, and give its link so a person can check it.
+> The Open Housing connector looks up shared, public knowledge for social landlords in England. Use when_is_it_due for any legal deadline (Awaab's Law, the Complaint Handling Code, STAIRs) instead of working out dates yourself, and what_to_tell_residents and get_update_wording for what to tell a resident and when. For how a housing association works, use the Open Housing Operating Model tools: search_model and get_model_item for services, functions and activities, with their codes; what_drives_tsm and tsm_results for Tenant Satisfaction Measures; regulation for laws and what's changing; information_flow for handoffs between teams. Quote codes exactly, and never make one up. Never pass personal data to these tools. Repeat each answer's not_legal_advice note, and give its link so a person can check it.
 
 Every tool only looks things up. Each is marked read-only (`readOnlyHint: true`, `destructiveHint: false`, `idempotentHint: true`, `openWorldHint: false`). Each returns structured JSON, matching its output schema, and a short plain-English summary. A problem comes back as a result marked `isError`, saying what's wrong and listing the valid choices.
 
@@ -152,3 +152,261 @@ Gets the template wording for one Housing updates update (an id from what_to_tel
 | `not_legal_advice` | string | yes |  |
 | `not_reviewed` | string or null | yes |  |
 | `versions` | object | yes |  |
+
+## `search_model`: Search the operating model
+
+Searches the Open Housing Operating Model, an open map of what a housing association in England does: services residents use (codes such as S08) and the requests within them (S08.1), function areas (11), functions (11.2) and activities (11.2.3), the components a service needs (component:<id>) and the records in the information model (entity:<id>). Plain word matching over names and descriptions, best match first: use the words people in housing use, such as 'repairs' or 'complaints'. Then call get_model_item with a code for everything the model says about it. Quote codes exactly, and never make one up. Search words only: never pass personal data.
+
+**Inputs**
+
+| Name | Type | Required | Description |
+|---|---|---|---|
+| `query` | string | yes | Words to look for, such as 'damp and mould' or 'rent arrears'. A code also works. |
+| `kinds` | list of `service` or `request` or `function_area` or `function` or `activity` or `component` or `entity` | no | Only these kinds of item. Leave out for all. |
+| `limit` | integer | no | How many to return. Default 10. Default: `10`. |
+
+**Returns** (the fields every result has; answers from Housing clocks and Housing updates carry all their own fields as well)
+
+| Name | Type | Always there | Description |
+|---|---|---|---|
+| `query` | string | yes |  |
+| `results` | list of objects | yes |  |
+| `results[].code` | string | yes | The model's code. Quote it exactly. |
+| `results[].kind` | string | yes |  |
+| `results[].name` | string | yes |  |
+| `results[].description` | string | yes |  |
+| `results[].parent` | string or null | yes |  |
+| `results[].link` | string | yes |  |
+| `total` | number | yes | How many items matched, before the limit |
+| `source` | object | yes |  |
+| `source.name` | string | yes |  |
+| `source.version` | string | yes |  |
+| `source.released` | string | yes |  |
+| `source.release` | string or null | yes | The GitHub release the bundled data came from |
+| `source.licence` | string | yes |  |
+| `source.url` | string | yes |  |
+| `source.note` | string | yes |  |
+
+## `get_model_item`: Get an item from the operating model
+
+Gives everything the Open Housing Operating Model says about one item, by its code: a service (S08), request (S08.1), function area (11), function (11.2), activity (11.2.3), component (component:<id>) or record (entity:<id>). Returns the item, its parents and children, which requests and services rely on it, what each layer says (AI impact, communications, data standards (HACT), regulation, and the Tenant Satisfaction Measures it drives or influences), and its place in the information model: the records it creates, reads and updates, and the information flows it's part of. For a function or area, layer values are counted across its activities. If the code isn't in the model, it says so and gives the closest codes: never use a code it didn't return.
+
+**Inputs**
+
+| Name | Type | Required | Description |
+|---|---|---|---|
+| `code` | string | yes | The item's code, such as S08, 11.2 or 11.2.3, or component:<id> or entity:<id>. Find codes with search_model. |
+
+**Returns** (the fields every result has; answers from Housing clocks and Housing updates carry all their own fields as well)
+
+| Name | Type | Always there | Description |
+|---|---|---|---|
+| `item` | object | yes |  |
+| `item.code` | string | yes | The model's code. Quote it exactly. |
+| `item.kind` | string | yes |  |
+| `item.name` | string | yes |  |
+| `item.description` | string | yes |  |
+| `parents` | list of objects | yes |  |
+| `parents[].code` | string | yes |  |
+| `parents[].name` | string | yes |  |
+| `parents[].kind` | string | yes |  |
+| `children` | list of objects | yes |  |
+| `children[].code` | string | yes |  |
+| `children[].name` | string | yes |  |
+| `link` | string | yes |  |
+| `source` | object | yes |  |
+| `source.name` | string | yes |  |
+| `source.version` | string | yes |  |
+| `source.released` | string | yes |  |
+| `source.release` | string or null | yes | The GitHub release the bundled data came from |
+| `source.licence` | string | yes |  |
+| `source.url` | string | yes |  |
+| `source.note` | string | yes |  |
+
+## `what_drives_tsm`: What drives a Tenant Satisfaction Measure
+
+For one of the 22 Tenant Satisfaction Measures (TSMs) that social landlords in England report, such as TP09 (satisfaction with complaint handling) or RP02 (repairs completed in time), gives the activities the Open Housing Operating Model says drive it (the work directly produces the result) and influence it (the work affects it less directly), with codes and names, grouped by function. It's the model's judgement, not a formula: say so when you use it. For a landlord's published results, use tsm_results.
+
+**Inputs**
+
+| Name | Type | Required | Description |
+|---|---|---|---|
+| `measure` | string | yes | The measure's code, such as TP09, CH01, RP02 or BS01. |
+
+**Returns** (the fields every result has; answers from Housing clocks and Housing updates carry all their own fields as well)
+
+| Name | Type | Always there | Description |
+|---|---|---|---|
+| `measure` | object | yes |  |
+| `measure.id` | string | yes |  |
+| `measure.name` | string | yes |  |
+| `measure.kind` | string | yes |  |
+| `measure.theme` | string | yes |  |
+| `measure.unit` | string | yes |  |
+| `measure.note` | string or null | yes |  |
+| `drives` | list of objects | yes |  |
+| `drives[].code` | string | yes |  |
+| `drives[].name` | string | yes |  |
+| `drives[].function` | string | yes |  |
+| `drives[].function_name` | string | yes |  |
+| `influences` | list of objects | yes |  |
+| `influences[].code` | string | yes |  |
+| `influences[].name` | string | yes |  |
+| `influences[].function` | string | yes |  |
+| `influences[].function_name` | string | yes |  |
+| `functions` | list of objects | yes |  |
+| `functions[].code` | string | yes |  |
+| `functions[].name` | string | yes |  |
+| `functions[].drives` | number | yes |  |
+| `functions[].influences` | number | yes |  |
+| `caveat` | string | yes |  |
+| `layer_version` | string | yes |  |
+| `link` | string | yes |  |
+| `source` | object | yes |  |
+| `source.name` | string | yes |  |
+| `source.version` | string | yes |  |
+| `source.released` | string | yes |  |
+| `source.release` | string or null | yes | The GitHub release the bundled data came from |
+| `source.licence` | string | yes |  |
+| `source.url` | string | yes |  |
+| `source.note` | string | yes |  |
+
+## `regulation`: Laws and regulation in the operating model
+
+The Open Housing Operating Model's register of the laws, regulatory standards and codes that apply to housing associations in England, such as Awaab's Law, the Consumer Standards, STAIRs and the Housing Ombudsman's Complaint Handling Code. Each entry has its status, what's changing and when, the date it was last checked, its source, and the functions it requires or shapes. Give id for one entry in full, with every linked activity. Give changing: true for entries with a change still to come. Not legal advice: always give the source link so a person can check it. For a legal deadline, use when_is_it_due.
+
+**Inputs**
+
+| Name | Type | Required | Description |
+|---|---|---|---|
+| `query` | string | no | Words to look for in titles and summaries, such as 'damp' or 'complaints'. |
+| `changing` | boolean | no | true for entries with a change still to come, false for those with none. |
+| `id` | string | no | One entry's id, from an earlier answer, for all of it. |
+
+**Returns** (the fields every result has; answers from Housing clocks and Housing updates carry all their own fields as well)
+
+| Name | Type | Always there | Description |
+|---|---|---|---|
+| `entries` | list of objects | yes |  |
+| `entries[].id` | string | yes |  |
+| `entries[].title` | string | yes |  |
+| `entries[].type` | string | yes |  |
+| `entries[].enforcer` | string | yes |  |
+| `entries[].status` | string | yes |  |
+| `entries[].in_force_from` | string or null | yes |  |
+| `entries[].summary` | string | yes |  |
+| `entries[].changing` | boolean | yes | Whether a change is dated today or later (or, if it has only a month or year, that month or year is not yet over) |
+| `entries[].changes` | list of objects | yes |  |
+| `entries[].changes[].date` | string | yes |  |
+| `entries[].changes[].certainty` | string | yes |  |
+| `entries[].changes[].summary` | string | yes |  |
+| `entries[].last_checked` | string | yes | When the entry was last checked against its source |
+| `entries[].source` | string or null | yes |  |
+| `entries[].functions` | list of objects | yes |  |
+| `entries[].functions[].code` | string | yes |  |
+| `entries[].functions[].name` | string | yes |  |
+| `today` | string | yes | Today, in London: changing is worked out from it |
+| `register_built` | string | yes | The date this copy of the register was built |
+| `caveat` | string | yes |  |
+| `not_legal_advice` | string | yes |  |
+| `link` | string | yes |  |
+| `source` | object | yes |  |
+| `source.name` | string | yes |  |
+| `source.version` | string | yes |  |
+| `source.released` | string | yes |  |
+| `source.release` | string or null | yes | The GitHub release the bundled data came from |
+| `source.licence` | string | yes |  |
+| `source.url` | string | yes |  |
+| `source.note` | string | yes |  |
+
+## `information_flow`: An information flow in the operating model
+
+The Open Housing Operating Model's information flows: journeys such as a void to a re-let, or a repair, that pass records between teams. Leave flow out to list them. Give a flow's id for its stages, the functions in each, the records (entities) it passes, and every handoff: which record goes from which function to which, and whether it crosses between function areas, where information most often gets lost.
+
+**Inputs**
+
+| Name | Type | Required | Description |
+|---|---|---|---|
+| `flow` | string | no | A flow's id, from the list. Leave out to list the flows. |
+
+**Returns** (the fields every result has; answers from Housing clocks and Housing updates carry all their own fields as well)
+
+| Name | Type | Always there | Description |
+|---|---|---|---|
+| `flows` | list of objects | yes |  |
+| `flows[].id` | string | yes |  |
+| `flows[].name` | string | yes |  |
+| `flows[].summary` | string | yes |  |
+| `stages` | list of objects | no | Only for one flow |
+| `stages[].name` | string | yes |  |
+| `stages[].functions` | list of objects | yes |  |
+| `stages[].functions[].code` | string | yes |  |
+| `stages[].functions[].name` | string | yes |  |
+| `stages[].functions[].function_area` | string or null | yes |  |
+| `supporting` | list of objects | no |  |
+| `supporting[].code` | string | yes |  |
+| `supporting[].name` | string | yes |  |
+| `supporting[].function_area` | string or null | yes |  |
+| `link` | string | yes |  |
+| `information_model_version` | string | yes |  |
+| `source` | object | yes |  |
+| `source.name` | string | yes |  |
+| `source.version` | string | yes |  |
+| `source.released` | string | yes |  |
+| `source.release` | string or null | yes | The GitHub release the bundled data came from |
+| `source.licence` | string | yes |  |
+| `source.url` | string | yes |  |
+| `source.note` | string | yes |  |
+
+## `tsm_results`: A landlord's published TSM results
+
+A social landlord's Tenant Satisfaction Measures results, as published by the Regulator of Social Housing for landlords with 1,000 or more homes, by year. Give the landlord's registration number (such as L4240) or its name. If the name doesn't match one landlord exactly, it returns the closest names to choose from: never guess which one. Each result has its measure, part, unit and tenure, and the median of landlords of the same type and size, worked out by this connector from the same published data. Landlords report these figures themselves, and survey methods differ, so compare with care. For what drives a measure, use what_drives_tsm. Organisation names only: never pass personal data.
+
+**Inputs**
+
+| Name | Type | Required | Description |
+|---|---|---|---|
+| `landlord` | string | yes | The landlord's registration number, such as L4240, or its name. |
+| `measures` | list of string | no | Only these measures, such as ['TP09', 'CH01']. Leave out for all 22. |
+
+**Returns** (the fields every result has; answers from Housing clocks and Housing updates carry all their own fields as well)
+
+| Name | Type | Always there | Description |
+|---|---|---|---|
+| `landlord` | object | yes |  |
+| `landlord.code` | string | yes |  |
+| `landlord.name` | string | yes |  |
+| `landlord.type` | string | yes |  |
+| `landlord.group_size` | string | yes |  |
+| `landlord.region` | string | yes |  |
+| `landlord.publication_url` | string | yes |  |
+| `matched_by` | `code` or `name` or `words` | yes | How the landlord was found: its registration number, its exact name, or the only landlord whose name has all the words given |
+| `years` | list of string | yes |  |
+| `results` | list of objects | yes |  |
+| `results[].key` | string | yes | The measure and part, such as TP09 or CH01.1 |
+| `results[].measure` | string | yes |  |
+| `results[].measure_name` | string | yes |  |
+| `results[].part` | string or null | yes |  |
+| `results[].unit` | string | yes |  |
+| `results[].tenure` | string | yes |  |
+| `results[].tenure_name` | string | yes |  |
+| `results[].by_year` | object | yes |  |
+| `peers` | string | yes | Who the peer median compares with |
+| `data_source` | object | yes |  |
+| `data_source.publisher` | string | yes |  |
+| `data_source.licence` | string | yes |  |
+| `data_source.licence_url` | string | yes |  |
+| `data_source.years` | list of objects | yes |  |
+| `data_source.years[].year` | string | yes |  |
+| `data_source.years[].page` | string | yes |  |
+| `data_source.years[].updated` | string | yes |  |
+| `caveat` | string | yes |  |
+| `link` | string | yes |  |
+| `source` | object | yes |  |
+| `source.name` | string | yes |  |
+| `source.version` | string | yes |  |
+| `source.released` | string | yes |  |
+| `source.release` | string or null | yes | The GitHub release the bundled data came from |
+| `source.licence` | string | yes |  |
+| `source.url` | string | yes |  |
+| `source.note` | string | yes |  |
