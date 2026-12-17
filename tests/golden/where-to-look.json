@@ -1,0 +1,7414 @@
+{
+ "source": "https://operating-model.openhousing.org.uk/where-to-look.html",
+ "version": "0.5.1",
+ "recorded": "2026-12-17",
+ "measures": [
+  {
+   "measure": "TP01",
+   "worse": "lower",
+   "links": [],
+   "moves_with": [
+    [
+     "TP04",
+     0.939,
+     351
+    ],
+    [
+     "TP06",
+     0.916,
+     351
+    ],
+    [
+     "TP05",
+     0.881,
+     351
+    ],
+    [
+     "TP08",
+     0.875,
+     351
+    ],
+    [
+     "TP02",
+     0.873,
+     351
+    ]
+   ],
+   "represented_by": "TP01",
+   "shares_functions": [],
+   "questions": {
+    "status": "draft",
+    "reviewed_by": "",
+    "items": [
+     [
+      "Which other measures moved with overall satisfaction this year, and which didn't?",
+      "Your TSM results for this year and last, for all 22 measures"
+     ],
+     [
+      "How does overall satisfaction differ between tenants who had a repair, made a complaint or reported anti-social behaviour in the last year, and those who didn't?",
+      "Survey responses linked to repairs, complaints and ASB case records for each respondent"
+     ],
+     [
+      "Does satisfaction differ by area, type of home, age of tenant or length of tenancy?",
+      "Survey responses with property, area and household details"
+     ],
+     [
+      "What do the free-text comments of dissatisfied tenants talk about most?",
+      "Free-text survey comments, coded by theme"
+     ],
+     [
+      "Did anything change in how the survey was carried out, such as the method, timing, contractor or response rate?",
+      "Survey method statements for both years, and response rates"
+     ],
+     [
+      "Which groups of tenants are under-represented among the people who answered?",
+      "The profile of respondents compared with the profile of all tenants"
+     ]
+    ]
+   },
+   "readings": [
+    [
+     "TP04",
+     "strongly",
+     "Landlords with better TP01 results tend to have better TP04 results."
+    ],
+    [
+     "TP06",
+     "strongly",
+     "Landlords with better TP01 results tend to have better TP06 results."
+    ],
+    [
+     "TP05",
+     "strongly",
+     "Landlords with better TP01 results tend to have better TP05 results."
+    ],
+    [
+     "TP08",
+     "strongly",
+     "Landlords with better TP01 results tend to have better TP08 results."
+    ],
+    [
+     "TP02",
+     "strongly",
+     "Landlords with better TP01 results tend to have better TP02 results."
+    ]
+   ]
+  },
+  {
+   "measure": "TP02",
+   "worse": "lower",
+   "links": [
+    [
+     "11.1",
+     "drives"
+    ],
+    [
+     "11.2",
+     "drives"
+    ],
+    [
+     "11.3",
+     "drives"
+    ],
+    [
+     "11.4",
+     "drives"
+    ],
+    [
+     "11.8",
+     "drives"
+    ],
+    [
+     "01.1",
+     "influences"
+    ],
+    [
+     "11.5",
+     "influences"
+    ],
+    [
+     "11.7",
+     "influences"
+    ]
+   ],
+   "moves_with": [
+    [
+     "TP03",
+     0.947,
+     350
+    ],
+    [
+     "TP01",
+     0.873,
+     351
+    ],
+    [
+     "TP04",
+     0.869,
+     351
+    ],
+    [
+     "TP06",
+     0.792,
+     351
+    ],
+    [
+     "TP05",
+     0.775,
+     351
+    ]
+   ],
+   "represented_by": "TP02",
+   "shares_functions": [
+    [
+     "RP02",
+     [
+      "11.2",
+      "11.3",
+      "11.4",
+      "11.1",
+      "11.7"
+     ]
+    ],
+    [
+     "TP03",
+     [
+      "11.2",
+      "11.3",
+      "11.4",
+      "11.7"
+     ]
+    ],
+    [
+     "TP04",
+     [
+      "11.5",
+      "11.3"
+     ]
+    ],
+    [
+     "TP09",
+     [
+      "11.1",
+      "11.3"
+     ]
+    ],
+    [
+     "CH01",
+     [
+      "11.3"
+     ]
+    ],
+    [
+     "CH02",
+     [
+      "11.7"
+     ]
+    ],
+    [
+     "NM01",
+     [
+      "01.1"
+     ]
+    ],
+    [
+     "TP05",
+     [
+      "11.5"
+     ]
+    ],
+    [
+     "TP07",
+     [
+      "11.2"
+     ]
+    ],
+    [
+     "TP08",
+     [
+      "01.1"
+     ]
+    ]
+   ],
+   "questions": {
+    "status": "draft",
+    "reviewed_by": "",
+    "items": [
+     [
+      "How does satisfaction differ between tenants whose last repair was fixed first time and those who needed more than one visit?",
+      "Survey responses linked to each respondent's repairs history, with first-time fix and repeat visit flags"
+     ],
+     [
+      "Which trades, contractors or areas have the lowest repairs satisfaction?",
+      "Transactional repairs satisfaction by trade, contractor and patch"
+     ],
+     [
+      "How many repairs had a missed or rearranged appointment, and did satisfaction differ for those?",
+      "Appointment records with missed and rearranged flags, linked to satisfaction"
+     ],
+     [
+      "Do satisfied and dissatisfied tenants differ in how often they had to chase their repair?",
+      "Contact records for repairs (calls, emails, portal messages) linked to each job"
+     ],
+     [
+      "Has the mix of repairs changed, such as more damp and mould or more major works?",
+      "Repairs volumes by type and priority for this year and last"
+     ]
+    ]
+   },
+   "readings": [
+    [
+     "TP03",
+     "strongly",
+     "Landlords with better TP02 results tend to have better TP03 results."
+    ],
+    [
+     "TP01",
+     "strongly",
+     "Landlords with better TP02 results tend to have better TP01 results."
+    ],
+    [
+     "TP04",
+     "strongly",
+     "Landlords with better TP02 results tend to have better TP04 results."
+    ],
+    [
+     "TP06",
+     "strongly",
+     "Landlords with better TP02 results tend to have better TP06 results."
+    ],
+    [
+     "TP05",
+     "strongly",
+     "Landlords with better TP02 results tend to have better TP05 results."
+    ]
+   ]
+  },
+  {
+   "measure": "TP03",
+   "worse": "lower",
+   "links": [
+    [
+     "11.2",
+     "drives"
+    ],
+    [
+     "11.3",
+     "drives"
+    ],
+    [
+     "11.4",
+     "influences"
+    ],
+    [
+     "11.7",
+     "influences"
+    ]
+   ],
+   "moves_with": [
+    [
+     "TP02",
+     0.947,
+     350
+    ],
+    [
+     "TP01",
+     0.848,
+     350
+    ],
+    [
+     "TP04",
+     0.825,
+     350
+    ],
+    [
+     "TP06",
+     0.766,
+     350
+    ],
+    [
+     "TP05",
+     0.729,
+     350
+    ]
+   ],
+   "represented_by": "TP03",
+   "shares_functions": [
+    [
+     "RP02",
+     [
+      "11.2",
+      "11.3",
+      "11.4",
+      "11.7"
+     ]
+    ],
+    [
+     "TP02",
+     [
+      "11.2",
+      "11.3",
+      "11.4",
+      "11.7"
+     ]
+    ],
+    [
+     "CH01",
+     [
+      "11.3"
+     ]
+    ],
+    [
+     "CH02",
+     [
+      "11.7"
+     ]
+    ],
+    [
+     "TP04",
+     [
+      "11.3"
+     ]
+    ],
+    [
+     "TP07",
+     [
+      "11.2"
+     ]
+    ],
+    [
+     "TP09",
+     [
+      "11.3"
+     ]
+    ]
+   ],
+   "questions": {
+    "status": "draft",
+    "reviewed_by": "",
+    "items": [
+     [
+      "How long did repairs take from report to completion, by priority, compared with last year?",
+      "Repairs log with report and completion dates and priority"
+     ],
+     [
+      "How many repairs waited for materials, a second trade or a follow-on job?",
+      "Job records with follow-on and materials-delay reasons"
+     ],
+     [
+      "Do tenants who were told a realistic date up front rate the time taken better?",
+      "Appointment and target dates given to tenants, linked to satisfaction"
+     ],
+     [
+      "Which kinds of repair take longest, and are they the same ones tenants are least satisfied with?",
+      "Completion times by repair type, linked to transactional satisfaction"
+     ],
+     [
+      "Do your repairs timescale figures (RP02) and tenants' views of time taken tell the same story?",
+      "RP02 by month alongside transactional satisfaction with time taken"
+     ]
+    ]
+   },
+   "readings": [
+    [
+     "TP02",
+     "strongly",
+     "Landlords with better TP03 results tend to have better TP02 results."
+    ],
+    [
+     "TP01",
+     "strongly",
+     "Landlords with better TP03 results tend to have better TP01 results."
+    ],
+    [
+     "TP04",
+     "strongly",
+     "Landlords with better TP03 results tend to have better TP04 results."
+    ],
+    [
+     "TP06",
+     "strongly",
+     "Landlords with better TP03 results tend to have better TP06 results."
+    ],
+    [
+     "TP05",
+     "strongly",
+     "Landlords with better TP03 results tend to have better TP05 results."
+    ]
+   ]
+  },
+  {
+   "measure": "TP04",
+   "worse": "lower",
+   "links": [
+    [
+     "11.5",
+     "drives"
+    ],
+    [
+     "13.4",
+     "drives"
+    ],
+    [
+     "13.5",
+     "drives"
+    ],
+    [
+     "03.3",
+     "influences"
+    ],
+    [
+     "11.3",
+     "influences"
+    ],
+    [
+     "13.1",
+     "influences"
+    ],
+    [
+     "13.3",
+     "influences"
+    ]
+   ],
+   "moves_with": [
+    [
+     "TP01",
+     0.939,
+     351
+    ],
+    [
+     "TP05",
+     0.925,
+     351
+    ],
+    [
+     "TP06",
+     0.907,
+     351
+    ],
+    [
+     "TP08",
+     0.896,
+     351
+    ],
+    [
+     "TP02",
+     0.869,
+     351
+    ]
+   ],
+   "represented_by": "TP04",
+   "shares_functions": [
+    [
+     "RP01",
+     [
+      "13.1",
+      "13.3",
+      "13.4",
+      "03.3"
+     ]
+    ],
+    [
+     "TP02",
+     [
+      "11.3",
+      "11.5"
+     ]
+    ],
+    [
+     "CH01",
+     [
+      "11.3"
+     ]
+    ],
+    [
+     "RP02",
+     [
+      "11.3"
+     ]
+    ],
+    [
+     "TP03",
+     [
+      "11.3"
+     ]
+    ],
+    [
+     "TP05",
+     [
+      "11.5"
+     ]
+    ],
+    [
+     "TP07",
+     [
+      "13.4"
+     ]
+    ],
+    [
+     "TP09",
+     [
+      "11.3"
+     ]
+    ]
+   ],
+   "questions": {
+    "status": "draft",
+    "reviewed_by": "",
+    "items": [
+     [
+      "How does satisfaction differ between homes that have and haven't had planned works recently?",
+      "Planned works history by home, linked to survey responses"
+     ],
+     [
+      "Are tenants in homes with old or failing components (kitchens, bathrooms, windows, roofs) less satisfied?",
+      "Stock condition data on component age and condition, linked to survey responses"
+     ],
+     [
+      "How many homes have open damp and mould cases or category 1 hazards, and how satisfied are those tenants?",
+      "Damp and mould case log and HHSRS records, linked to survey responses"
+     ],
+     [
+      "How up to date is your stock condition data, and which homes haven't been surveyed for five years or more?",
+      "Stock condition survey dates by home"
+     ],
+     [
+      "Were planned programmes delayed or cut back this year?",
+      "Planned works programme, planned against delivered"
+     ]
+    ]
+   },
+   "readings": [
+    [
+     "TP01",
+     "strongly",
+     "Landlords with better TP04 results tend to have better TP01 results."
+    ],
+    [
+     "TP05",
+     "strongly",
+     "Landlords with better TP04 results tend to have better TP05 results."
+    ],
+    [
+     "TP06",
+     "strongly",
+     "Landlords with better TP04 results tend to have better TP06 results."
+    ],
+    [
+     "TP08",
+     "strongly",
+     "Landlords with better TP04 results tend to have better TP08 results."
+    ],
+    [
+     "TP02",
+     "strongly",
+     "Landlords with better TP04 results tend to have better TP02 results."
+    ]
+   ]
+  },
+  {
+   "measure": "TP05",
+   "worse": "lower",
+   "links": [
+    [
+     "11.5",
+     "drives"
+    ],
+    [
+     "12.1",
+     "drives"
+    ],
+    [
+     "12.2",
+     "drives"
+    ],
+    [
+     "12.3",
+     "drives"
+    ],
+    [
+     "12.8",
+     "drives"
+    ],
+    [
+     "12.9",
+     "drives"
+    ],
+    [
+     "12.7",
+     "influences"
+    ],
+    [
+     "12.10",
+     "influences"
+    ]
+   ],
+   "moves_with": [
+    [
+     "TP04",
+     0.925,
+     351
+    ],
+    [
+     "TP08",
+     0.901,
+     351
+    ],
+    [
+     "TP01",
+     0.881,
+     351
+    ],
+    [
+     "TP06",
+     0.87,
+     351
+    ],
+    [
+     "TP07",
+     0.828,
+     351
+    ]
+   ],
+   "represented_by": "TP05",
+   "shares_functions": [
+    [
+     "BS01",
+     [
+      "12.1",
+      "12.10"
+     ]
+    ],
+    [
+     "BS02",
+     [
+      "12.3",
+      "12.10"
+     ]
+    ],
+    [
+     "BS03",
+     [
+      "12.10"
+     ]
+    ],
+    [
+     "BS04",
+     [
+      "12.10"
+     ]
+    ],
+    [
+     "BS05",
+     [
+      "12.10"
+     ]
+    ],
+    [
+     "TP02",
+     [
+      "11.5"
+     ]
+    ],
+    [
+     "TP04",
+     [
+      "11.5"
+     ]
+    ]
+   ],
+   "questions": {
+    "status": "draft",
+    "reviewed_by": "",
+    "items": [
+     [
+      "How many homes had an overdue gas, electrical, fire, water or lift check at any point in the year?",
+      "Compliance records with due and completed dates for each check"
+     ],
+     [
+      "How does satisfaction with safety differ for tenants with open damp and mould cases or outstanding safety actions?",
+      "Damp and mould cases and outstanding remedial actions, linked to survey responses"
+     ],
+     [
+      "Do tenants in blocks with fire safety works, cladding issues or building safety cases feel less safe?",
+      "Building safety and fire risk assessment actions by block, linked to survey responses"
+     ],
+     [
+      "How many no-access cases for safety checks went on for longer than your process allows?",
+      "No-access logs for safety checks, with dates and outcomes"
+     ],
+     [
+      "Do tenants know what safety checks you've done in their home and when?",
+      "Survey comments, or a follow-up question about safety information"
+     ]
+    ]
+   },
+   "readings": [
+    [
+     "TP04",
+     "strongly",
+     "Landlords with better TP05 results tend to have better TP04 results."
+    ],
+    [
+     "TP08",
+     "strongly",
+     "Landlords with better TP05 results tend to have better TP08 results."
+    ],
+    [
+     "TP01",
+     "strongly",
+     "Landlords with better TP05 results tend to have better TP01 results."
+    ],
+    [
+     "TP06",
+     "strongly",
+     "Landlords with better TP05 results tend to have better TP06 results."
+    ],
+    [
+     "TP07",
+     "strongly",
+     "Landlords with better TP05 results tend to have better TP07 results."
+    ]
+   ]
+  },
+  {
+   "measure": "TP06",
+   "worse": "lower",
+   "links": [
+    [
+     "14.5",
+     "drives"
+    ],
+    [
+     "14.6",
+     "drives"
+    ],
+    [
+     "01.8",
+     "influences"
+    ],
+    [
+     "14.7",
+     "influences"
+    ]
+   ],
+   "moves_with": [
+    [
+     "TP08",
+     0.932,
+     351
+    ],
+    [
+     "TP01",
+     0.916,
+     351
+    ],
+    [
+     "TP04",
+     0.907,
+     351
+    ],
+    [
+     "TP07",
+     0.872,
+     351
+    ],
+    [
+     "TP05",
+     0.87,
+     351
+    ]
+   ],
+   "represented_by": "TP06",
+   "shares_functions": [
+    [
+     "CH01",
+     [
+      "14.5"
+     ]
+    ],
+    [
+     "TP09",
+     [
+      "14.5"
+     ]
+    ]
+   ],
+   "questions": {
+    "status": "draft",
+    "reviewed_by": "",
+    "items": [
+     [
+      "How many tenants took part in consultation, scrutiny or panels, and how many were told what changed as a result?",
+      "Engagement records, and records of feedback to participants"
+     ],
+     [
+      "Which recommendations from scrutiny or resident panels were agreed, and how many were carried out?",
+      "Scrutiny recommendations log with decisions and completion"
+     ],
+     [
+      "Does satisfaction differ between tenants who made a complaint and those who didn't?",
+      "Survey responses linked to complaint records"
+     ],
+     [
+      "What did you change because of complaints this year, and did you tell tenants?",
+      "Learning from complaints log, and published \"you said, we did\" updates"
+     ],
+     [
+      "Do tenants who've had a recent visit from a housing officer feel more listened to?",
+      "Patch visit records linked to survey responses"
+     ]
+    ]
+   },
+   "readings": [
+    [
+     "TP08",
+     "strongly",
+     "Landlords with better TP06 results tend to have better TP08 results."
+    ],
+    [
+     "TP01",
+     "strongly",
+     "Landlords with better TP06 results tend to have better TP01 results."
+    ],
+    [
+     "TP04",
+     "strongly",
+     "Landlords with better TP06 results tend to have better TP04 results."
+    ],
+    [
+     "TP07",
+     "strongly",
+     "Landlords with better TP06 results tend to have better TP07 results."
+    ],
+    [
+     "TP05",
+     "strongly",
+     "Landlords with better TP06 results tend to have better TP05 results."
+    ]
+   ]
+  },
+  {
+   "measure": "TP07",
+   "worse": "lower",
+   "links": [
+    [
+     "01.3",
+     "drives"
+    ],
+    [
+     "17.6",
+     "drives"
+    ],
+    [
+     "01.2",
+     "influences"
+    ],
+    [
+     "11.2",
+     "influences"
+    ],
+    [
+     "13.4",
+     "influences"
+    ]
+   ],
+   "moves_with": [
+    [
+     "TP11",
+     0.9,
+     351
+    ],
+    [
+     "TP08",
+     0.887,
+     351
+    ],
+    [
+     "TP06",
+     0.872,
+     351
+    ],
+    [
+     "TP04",
+     0.841,
+     351
+    ],
+    [
+     "TP05",
+     0.828,
+     351
+    ]
+   ],
+   "represented_by": "TP07",
+   "shares_functions": [
+    [
+     "RP01",
+     [
+      "13.4"
+     ]
+    ],
+    [
+     "RP02",
+     [
+      "11.2"
+     ]
+    ],
+    [
+     "TP02",
+     [
+      "11.2"
+     ]
+    ],
+    [
+     "TP03",
+     [
+      "11.2"
+     ]
+    ],
+    [
+     "TP04",
+     [
+      "13.4"
+     ]
+    ]
+   ],
+   "questions": {
+    "status": "draft",
+    "reviewed_by": "",
+    "items": [
+     [
+      "Which kinds of news did tenants hear about late or not at all, such as rent changes, works or service changes?",
+      "Survey free-text comments, and your communications plan for the year"
+     ],
+     [
+      "How many tenants have up-to-date contact details and communication preferences on record?",
+      "Customer records with contact details, consent and preferences"
+     ],
+     [
+      "Do tenants who mostly use the portal, phone or post differ in how informed they feel?",
+      "Contact channel use by tenant, linked to survey responses"
+     ],
+     [
+      "Were residents kept updated on their repairs, damp and mould cases and complaints?",
+      "Update messages sent per case, against your service standards"
+     ],
+     [
+      "How many letters and notices were checked for plain English and accessibility before they went out?",
+      "Communications review records and accessible format requests"
+     ]
+    ]
+   },
+   "readings": [
+    [
+     "TP11",
+     "strongly",
+     "Landlords with better TP07 results tend to have better TP11 results."
+    ],
+    [
+     "TP08",
+     "strongly",
+     "Landlords with better TP07 results tend to have better TP08 results."
+    ],
+    [
+     "TP06",
+     "strongly",
+     "Landlords with better TP07 results tend to have better TP06 results."
+    ],
+    [
+     "TP04",
+     "strongly",
+     "Landlords with better TP07 results tend to have better TP04 results."
+    ],
+    [
+     "TP05",
+     "strongly",
+     "Landlords with better TP07 results tend to have better TP05 results."
+    ]
+   ]
+  },
+  {
+   "measure": "TP08",
+   "worse": "lower",
+   "links": [
+    [
+     "01.1",
+     "drives"
+    ],
+    [
+     "01.5",
+     "drives"
+    ],
+    [
+     "04.7",
+     "drives"
+    ],
+    [
+     "01.7",
+     "influences"
+    ],
+    [
+     "06.3",
+     "influences"
+    ],
+    [
+     "14.1",
+     "influences"
+    ]
+   ],
+   "moves_with": [
+    [
+     "TP06",
+     0.932,
+     351
+    ],
+    [
+     "TP05",
+     0.901,
+     351
+    ],
+    [
+     "TP04",
+     0.896,
+     351
+    ],
+    [
+     "TP07",
+     0.887,
+     351
+    ],
+    [
+     "TP01",
+     0.875,
+     351
+    ]
+   ],
+   "represented_by": "TP08",
+   "shares_functions": [
+    [
+     "CH01",
+     [
+      "14.1"
+     ]
+    ],
+    [
+     "CH02",
+     [
+      "14.1"
+     ]
+    ],
+    [
+     "NM01",
+     [
+      "01.1"
+     ]
+    ],
+    [
+     "TP02",
+     [
+      "01.1"
+     ]
+    ],
+    [
+     "TP09",
+     [
+      "14.1"
+     ]
+    ],
+    [
+     "TP12",
+     [
+      "06.3"
+     ]
+    ]
+   ],
+   "questions": {
+    "status": "draft",
+    "reviewed_by": "",
+    "items": [
+     [
+      "Does agreement differ by ethnicity, age, disability or other protected characteristics?",
+      "Survey responses with equality data, where tenants chose to give it"
+     ],
+     [
+      "How many tenants have a vulnerability or reasonable adjustment recorded, and was it followed?",
+      "Vulnerability and reasonable adjustment records, and case notes"
+     ],
+     [
+      "What share of complaints mention staff attitude, being ignored or not being believed?",
+      "Complaints coded by theme"
+     ],
+     [
+      "Do tenants in arrears, enforcement or ASB cases feel they're treated less fairly?",
+      "Survey responses linked to arrears, enforcement and ASB case records"
+     ],
+     [
+      "Has turnover or vacancy in front-line roles changed in the areas with the lowest agreement?",
+      "Staffing and turnover by team and patch"
+     ]
+    ]
+   },
+   "readings": [
+    [
+     "TP06",
+     "strongly",
+     "Landlords with better TP08 results tend to have better TP06 results."
+    ],
+    [
+     "TP05",
+     "strongly",
+     "Landlords with better TP08 results tend to have better TP05 results."
+    ],
+    [
+     "TP04",
+     "strongly",
+     "Landlords with better TP08 results tend to have better TP04 results."
+    ],
+    [
+     "TP07",
+     "strongly",
+     "Landlords with better TP08 results tend to have better TP07 results."
+    ],
+    [
+     "TP01",
+     "strongly",
+     "Landlords with better TP08 results tend to have better TP01 results."
+    ]
+   ]
+  },
+  {
+   "measure": "TP09",
+   "worse": "lower",
+   "links": [
+    [
+     "14.1",
+     "drives"
+    ],
+    [
+     "14.2",
+     "drives"
+    ],
+    [
+     "14.4",
+     "drives"
+    ],
+    [
+     "11.1",
+     "influences"
+    ],
+    [
+     "11.3",
+     "influences"
+    ],
+    [
+     "14.3",
+     "influences"
+    ],
+    [
+     "14.5",
+     "influences"
+    ]
+   ],
+   "moves_with": [
+    [
+     "TP01",
+     0.75,
+     351
+    ],
+    [
+     "TP06",
+     0.749,
+     351
+    ],
+    [
+     "TP04",
+     0.716,
+     351
+    ],
+    [
+     "TP08",
+     0.706,
+     351
+    ],
+    [
+     "TP02",
+     0.65,
+     351
+    ]
+   ],
+   "represented_by": "TP09",
+   "shares_functions": [
+    [
+     "CH01",
+     [
+      "14.1",
+      "14.2",
+      "11.3",
+      "14.5"
+     ]
+    ],
+    [
+     "CH02",
+     [
+      "14.1",
+      "14.2"
+     ]
+    ],
+    [
+     "RP02",
+     [
+      "11.3",
+      "11.1"
+     ]
+    ],
+    [
+     "TP02",
+     [
+      "11.1",
+      "11.3"
+     ]
+    ],
+    [
+     "TP03",
+     [
+      "11.3"
+     ]
+    ],
+    [
+     "TP04",
+     [
+      "11.3"
+     ]
+    ],
+    [
+     "TP06",
+     [
+      "14.5"
+     ]
+    ],
+    [
+     "TP08",
+     [
+      "14.1"
+     ]
+    ]
+   ],
+   "questions": {
+    "status": "draft",
+    "reviewed_by": "",
+    "items": [
+     [
+      "What share of complaints are about repairs? Has it changed?",
+      "Complaints log coded by service area, for this year and last"
+     ],
+     [
+      "How many stage 1 responses met the Complaint Handling Code timescales? Did satisfaction differ for those that didn't?",
+      "Complaint log with dates and outcomes, linked to survey responses"
+     ],
+     [
+      "Did the complainant get what was promised in the remedy?",
+      "Remedy tracking, with promised and completed actions"
+     ],
+     [
+      "How many complaints were escalated to stage 2 or the Housing Ombudsman, and why?",
+      "Escalation records with reasons, and Ombudsman cases and determinations"
+     ],
+     [
+      "Were complaints recognised and logged the first time the resident expressed dissatisfaction?",
+      "Contact records and the complaint log, to compare when dissatisfaction was first raised with when a complaint was opened"
+     ],
+     [
+      "How many tenants who answered this question made more than one complaint in the year?",
+      "Complaint log linked to survey responses"
+     ]
+    ]
+   },
+   "readings": [
+    [
+     "TP01",
+     "strongly",
+     "Landlords with better TP09 results tend to have better TP01 results."
+    ],
+    [
+     "TP06",
+     "strongly",
+     "Landlords with better TP09 results tend to have better TP06 results."
+    ],
+    [
+     "TP04",
+     "strongly",
+     "Landlords with better TP09 results tend to have better TP04 results."
+    ],
+    [
+     "TP08",
+     "strongly",
+     "Landlords with better TP09 results tend to have better TP08 results."
+    ],
+    [
+     "TP02",
+     "moderately",
+     "Landlords with better TP09 results tend to have better TP02 results."
+    ]
+   ]
+  },
+  {
+   "measure": "TP10",
+   "worse": "lower",
+   "links": [
+    [
+     "05.2",
+     "drives"
+    ],
+    [
+     "05.3",
+     "drives"
+    ],
+    [
+     "05.5",
+     "drives"
+    ],
+    [
+     "05.1",
+     "influences"
+    ],
+    [
+     "05.4",
+     "influences"
+    ]
+   ],
+   "moves_with": [
+    [
+     "TP08",
+     0.761,
+     351
+    ],
+    [
+     "TP11",
+     0.76,
+     351
+    ],
+    [
+     "TP06",
+     0.752,
+     351
+    ],
+    [
+     "TP07",
+     0.746,
+     351
+    ],
+    [
+     "TP04",
+     0.735,
+     351
+    ]
+   ],
+   "represented_by": "TP10",
+   "shares_functions": [
+    [
+     "TP11",
+     [
+      "05.1",
+      "05.4"
+     ]
+    ]
+   ],
+   "questions": {
+    "status": "draft",
+    "reviewed_by": "",
+    "items": [
+     [
+      "Which blocks or estates have the lowest satisfaction, and what did their last estate inspections find?",
+      "Survey responses by block or estate, and estate inspection results"
+     ],
+     [
+      "Were cleaning and grounds visits carried out as scheduled?",
+      "Cleaning and grounds maintenance schedules against visits completed"
+     ],
+     [
+      "How quickly were communal repairs, fly-tipping and graffiti dealt with?",
+      "Communal repairs and estate job logs with report and completion dates"
+     ],
+     [
+      "Are your contractor quality scores consistent with what tenants say?",
+      "Contractor quality monitoring results by block, alongside survey responses"
+     ],
+     [
+      "Do tenants know what service they pay for through their service charge, and when it happens?",
+      "Service charge schedules and published service standards"
+     ]
+    ]
+   },
+   "readings": [
+    [
+     "TP08",
+     "strongly",
+     "Landlords with better TP10 results tend to have better TP08 results."
+    ],
+    [
+     "TP11",
+     "strongly",
+     "Landlords with better TP10 results tend to have better TP11 results."
+    ],
+    [
+     "TP06",
+     "strongly",
+     "Landlords with better TP10 results tend to have better TP06 results."
+    ],
+    [
+     "TP07",
+     "strongly",
+     "Landlords with better TP10 results tend to have better TP07 results."
+    ],
+    [
+     "TP04",
+     "strongly",
+     "Landlords with better TP10 results tend to have better TP04 results."
+    ]
+   ]
+  },
+  {
+   "measure": "TP11",
+   "worse": "lower",
+   "links": [
+    [
+     "05.8",
+     "drives"
+    ],
+    [
+     "05.1",
+     "influences"
+    ],
+    [
+     "05.4",
+     "influences"
+    ],
+    [
+     "13.8",
+     "influences"
+    ]
+   ],
+   "moves_with": [
+    [
+     "TP07",
+     0.9,
+     351
+    ],
+    [
+     "TP08",
+     0.851,
+     351
+    ],
+    [
+     "TP12",
+     0.847,
+     351
+    ],
+    [
+     "TP06",
+     0.814,
+     351
+    ],
+    [
+     "TP10",
+     0.76,
+     351
+    ]
+   ],
+   "represented_by": "TP11",
+   "shares_functions": [
+    [
+     "TP10",
+     [
+      "05.1",
+      "05.4"
+     ]
+    ]
+   ],
+   "questions": {
+    "status": "draft",
+    "reviewed_by": "",
+    "items": [
+     [
+      "Which neighbourhoods have the lowest satisfaction, and how much did you invest in each?",
+      "Survey responses by neighbourhood, and community investment spend by area"
+     ],
+     [
+      "Do tenants in areas with high ASB or poor estate conditions rate your contribution lower?",
+      "ASB case rates and estate inspection results by area, linked to survey responses"
+     ],
+     [
+      "How many community projects, partnerships or grants did you deliver, and did tenants hear about them?",
+      "Community investment records, and the communications that went with them"
+     ],
+     [
+      "Have regeneration, decanting or disposals affected some neighbourhoods this year?",
+      "Regeneration and asset programmes by area"
+     ],
+     [
+      "Do tenants in shared estates with other landlords know which landlord is responsible for what?",
+      "Estate ownership and management agreements, and survey free-text comments"
+     ]
+    ]
+   },
+   "readings": [
+    [
+     "TP07",
+     "strongly",
+     "Landlords with better TP11 results tend to have better TP07 results."
+    ],
+    [
+     "TP08",
+     "strongly",
+     "Landlords with better TP11 results tend to have better TP08 results."
+    ],
+    [
+     "TP12",
+     "strongly",
+     "Landlords with better TP11 results tend to have better TP12 results."
+    ],
+    [
+     "TP06",
+     "strongly",
+     "Landlords with better TP11 results tend to have better TP06 results."
+    ],
+    [
+     "TP10",
+     "strongly",
+     "Landlords with better TP11 results tend to have better TP10 results."
+    ]
+   ]
+  },
+  {
+   "measure": "TP12",
+   "worse": "lower",
+   "links": [
+    [
+     "06.1",
+     "drives"
+    ],
+    [
+     "06.2",
+     "drives"
+    ],
+    [
+     "06.3",
+     "drives"
+    ],
+    [
+     "06.4",
+     "drives"
+    ],
+    [
+     "06.5",
+     "influences"
+    ],
+    [
+     "06.6",
+     "influences"
+    ],
+    [
+     "06.7",
+     "influences"
+    ]
+   ],
+   "moves_with": [
+    [
+     "TP11",
+     0.847,
+     351
+    ],
+    [
+     "TP07",
+     0.808,
+     351
+    ],
+    [
+     "TP06",
+     0.797,
+     351
+    ],
+    [
+     "TP08",
+     0.785,
+     351
+    ],
+    [
+     "TP05",
+     0.709,
+     351
+    ]
+   ],
+   "represented_by": "TP12",
+   "shares_functions": [
+    [
+     "NM01",
+     [
+      "06.1",
+      "06.7"
+     ]
+    ],
+    [
+     "TP08",
+     [
+      "06.3"
+     ]
+    ]
+   ],
+   "questions": {
+    "status": "draft",
+    "reviewed_by": "",
+    "items": [
+     [
+      "How long did ASB cases take from report to first contact, and to closure?",
+      "ASB case log with dates for report, first contact and closure"
+     ],
+     [
+      "How many reporters were kept updated as agreed in their action plan?",
+      "ASB case notes and contact records against action plans"
+     ],
+     [
+      "How many cases were closed without the reporter agreeing they were resolved?",
+      "Case closure records with the reporter's view"
+     ],
+     [
+      "Does satisfaction differ for cases with a risk assessment or a support referral?",
+      "Risk assessments and victim support referrals, linked to satisfaction"
+     ],
+     [
+      "Are tenants who live near open or long-running cases less satisfied, even if they didn't report anything?",
+      "ASB cases by location, linked to survey responses"
+     ]
+    ]
+   },
+   "readings": [
+    [
+     "TP11",
+     "strongly",
+     "Landlords with better TP12 results tend to have better TP11 results."
+    ],
+    [
+     "TP07",
+     "strongly",
+     "Landlords with better TP12 results tend to have better TP07 results."
+    ],
+    [
+     "TP06",
+     "strongly",
+     "Landlords with better TP12 results tend to have better TP06 results."
+    ],
+    [
+     "TP08",
+     "strongly",
+     "Landlords with better TP12 results tend to have better TP08 results."
+    ],
+    [
+     "TP05",
+     "strongly",
+     "Landlords with better TP12 results tend to have better TP05 results."
+    ]
+   ]
+  },
+  {
+   "measure": "CH01",
+   "worse": "unclear",
+   "links": [
+    [
+     "14.1",
+     "drives"
+    ],
+    [
+     "14.2",
+     "drives"
+    ],
+    [
+     "11.3",
+     "influences"
+    ],
+    [
+     "14.5",
+     "influences"
+    ]
+   ],
+   "moves_with": [
+    [
+     "TP03",
+     -0.507,
+     350
+    ],
+    [
+     "TP02",
+     -0.496,
+     351
+    ],
+    [
+     "TP01",
+     -0.429,
+     351
+    ],
+    [
+     "TP04",
+     -0.385,
+     351
+    ],
+    [
+     "TP05",
+     -0.354,
+     351
+    ]
+   ],
+   "represented_by": "CH01.1 Stage one",
+   "shares_functions": [
+    [
+     "TP09",
+     [
+      "14.1",
+      "14.2",
+      "11.3",
+      "14.5"
+     ]
+    ],
+    [
+     "CH02",
+     [
+      "14.1",
+      "14.2"
+     ]
+    ],
+    [
+     "RP02",
+     [
+      "11.3"
+     ]
+    ],
+    [
+     "TP02",
+     [
+      "11.3"
+     ]
+    ],
+    [
+     "TP03",
+     [
+      "11.3"
+     ]
+    ],
+    [
+     "TP04",
+     [
+      "11.3"
+     ]
+    ],
+    [
+     "TP06",
+     [
+      "14.5"
+     ]
+    ],
+    [
+     "TP08",
+     [
+      "14.1"
+     ]
+    ]
+   ],
+   "questions": {
+    "status": "draft",
+    "reviewed_by": "",
+    "items": [
+     [
+      "How has the number of complaints at each stage changed, month by month?",
+      "Complaint log with stage and date"
+     ],
+     [
+      "What share of complaints are about repairs, damp and mould, or communication?",
+      "Complaints coded by service area and theme"
+     ],
+     [
+      "Is dissatisfaction being logged as a complaint consistently across teams and channels?",
+      "Contact records and the complaint log, by team and channel"
+     ],
+     [
+      "How many complaints are repeat complaints from the same household?",
+      "Complaint log linked to household records"
+     ],
+     [
+      "How do your complaint numbers compare with landlords of similar size and type, and why might they differ?",
+      "Your CH01 results with the published results for comparable landlords"
+     ]
+    ]
+   },
+   "readings": [
+    [
+     "TP03",
+     "moderately",
+     "Landlords with a higher CH01 figure tend to have a lower TP03 figure."
+    ],
+    [
+     "TP02",
+     "moderately",
+     "Landlords with a higher CH01 figure tend to have a lower TP02 figure."
+    ],
+    [
+     "TP01",
+     "moderately",
+     "Landlords with a higher CH01 figure tend to have a lower TP01 figure."
+    ],
+    [
+     "TP04",
+     "weakly",
+     "Landlords with a higher CH01 figure tend to have a lower TP04 figure."
+    ],
+    [
+     "TP05",
+     "weakly",
+     "Landlords with a higher CH01 figure tend to have a lower TP05 figure."
+    ]
+   ]
+  },
+  {
+   "measure": "CH02",
+   "worse": "lower",
+   "links": [
+    [
+     "14.1",
+     "drives"
+    ],
+    [
+     "14.2",
+     "drives"
+    ],
+    [
+     "11.7",
+     "influences"
+    ]
+   ],
+   "moves_with": [
+    [
+     "TP09",
+     0.452,
+     351
+    ],
+    [
+     "RP01",
+     -0.416,
+     348
+    ],
+    [
+     "TP01",
+     0.385,
+     351
+    ],
+    [
+     "TP05",
+     0.38,
+     351
+    ],
+    [
+     "TP04",
+     0.378,
+     351
+    ]
+   ],
+   "represented_by": "CH02.1 Stage one",
+   "shares_functions": [
+    [
+     "CH01",
+     [
+      "14.1",
+      "14.2"
+     ]
+    ],
+    [
+     "TP09",
+     [
+      "14.1",
+      "14.2"
+     ]
+    ],
+    [
+     "RP02",
+     [
+      "11.7"
+     ]
+    ],
+    [
+     "TP02",
+     [
+      "11.7"
+     ]
+    ],
+    [
+     "TP03",
+     [
+      "11.7"
+     ]
+    ],
+    [
+     "TP08",
+     [
+      "14.1"
+     ]
+    ]
+   ],
+   "questions": {
+    "status": "draft",
+    "reviewed_by": "",
+    "items": [
+     [
+      "Which stage, team or service area misses the Complaint Handling Code timescales most often?",
+      "Complaint log with stage, team, service area and dates"
+     ],
+     [
+      "How many responses were late because the investigation was waiting for another team or a contractor?",
+      "Complaint case notes with reasons for delay"
+     ],
+     [
+      "How many extensions were agreed with the resident, and were they within the Code's limits?",
+      "Extension records with dates and the resident's agreement"
+     ],
+     [
+      "Is the complaint clock started when the complaint is first made, or when it's logged?",
+      "Contact records and the complaint log, comparing first contact with the logged date"
+     ],
+     [
+      "Do complaint handlers have the time they need, compared with the number of open cases?",
+      "Open cases per complaint handler, by month"
+     ]
+    ]
+   },
+   "readings": [
+    [
+     "TP09",
+     "moderately",
+     "Landlords with better CH02 results tend to have better TP09 results."
+    ],
+    [
+     "RP01",
+     "moderately",
+     "Landlords with better CH02 results tend to have better RP01 results."
+    ],
+    [
+     "TP01",
+     "weakly",
+     "Landlords with better CH02 results tend to have better TP01 results."
+    ],
+    [
+     "TP05",
+     "weakly",
+     "Landlords with better CH02 results tend to have better TP05 results."
+    ],
+    [
+     "TP04",
+     "weakly",
+     "Landlords with better CH02 results tend to have better TP04 results."
+    ]
+   ]
+  },
+  {
+   "measure": "NM01",
+   "worse": "unclear",
+   "links": [
+    [
+     "06.1",
+     "drives"
+    ],
+    [
+     "06.7",
+     "drives"
+    ],
+    [
+     "01.1",
+     "influences"
+    ]
+   ],
+   "moves_with": [
+    [
+     "TP06",
+     0.114,
+     351
+    ],
+    [
+     "TP08",
+     0.087,
+     351
+    ],
+    [
+     "TP09",
+     0.072,
+     351
+    ],
+    [
+     "TP11",
+     0.07,
+     351
+    ],
+    [
+     "CH01",
+     -0.056,
+     351
+    ]
+   ],
+   "represented_by": "NM01.1 All ASB cases",
+   "shares_functions": [
+    [
+     "TP12",
+     [
+      "06.1",
+      "06.7"
+     ]
+    ],
+    [
+     "TP02",
+     [
+      "01.1"
+     ]
+    ],
+    [
+     "TP08",
+     [
+      "01.1"
+     ]
+    ]
+   ],
+   "questions": {
+    "status": "draft",
+    "reviewed_by": "",
+    "items": [
+     [
+      "How has the number of new ASB cases and hate incidents changed, month by month and by area?",
+      "ASB case log with category, date and area"
+     ],
+     [
+      "Are reports of ASB being logged as cases consistently across teams and channels?",
+      "Contact records and the ASB case log, by team and channel"
+     ],
+     [
+      "Has the way you categorise ASB or count cases changed since last year?",
+      "Your ASB policy and recording guidance for both years"
+     ],
+     [
+      "Which areas have the most cases, and do they match what police and the council see?",
+      "ASB cases by area, and partners' data shared through community safety partnerships"
+     ],
+     [
+      "How many cases involve repeat reporters or the same alleged perpetrators?",
+      "ASB case log linked to household records"
+     ]
+    ]
+   },
+   "readings": [
+    [
+     "TP06",
+     "barely",
+     "Landlords with a higher NM01 figure tend to have a higher TP06 figure."
+    ],
+    [
+     "TP08",
+     "barely",
+     "Landlords with a higher NM01 figure tend to have a higher TP08 figure."
+    ],
+    [
+     "TP09",
+     "barely",
+     "Landlords with a higher NM01 figure tend to have a higher TP09 figure."
+    ],
+    [
+     "TP11",
+     "barely",
+     "Landlords with a higher NM01 figure tend to have a higher TP11 figure."
+    ],
+    [
+     "CH01",
+     "barely",
+     "Landlords with a higher NM01 figure tend to have a lower CH01 figure."
+    ]
+   ]
+  },
+  {
+   "measure": "RP01",
+   "worse": "higher",
+   "links": [
+    [
+     "13.1",
+     "drives"
+    ],
+    [
+     "13.3",
+     "drives"
+    ],
+    [
+     "13.4",
+     "drives"
+    ],
+    [
+     "03.3",
+     "influences"
+    ],
+    [
+     "13.2",
+     "influences"
+    ]
+   ],
+   "moves_with": [
+    [
+     "TP06",
+     -0.478,
+     348
+    ],
+    [
+     "TP08",
+     -0.475,
+     348
+    ],
+    [
+     "TP04",
+     -0.458,
+     348
+    ],
+    [
+     "TP09",
+     -0.456,
+     348
+    ],
+    [
+     "TP05",
+     -0.452,
+     348
+    ]
+   ],
+   "represented_by": "RP01",
+   "shares_functions": [
+    [
+     "TP04",
+     [
+      "13.4",
+      "03.3",
+      "13.1",
+      "13.3"
+     ]
+    ],
+    [
+     "BS01",
+     [
+      "13.2"
+     ]
+    ],
+    [
+     "BS02",
+     [
+      "13.2"
+     ]
+    ],
+    [
+     "BS03",
+     [
+      "13.2"
+     ]
+    ],
+    [
+     "BS04",
+     [
+      "13.2"
+     ]
+    ],
+    [
+     "BS05",
+     [
+      "13.2"
+     ]
+    ],
+    [
+     "TP07",
+     [
+      "13.4"
+     ]
+    ]
+   ],
+   "questions": {
+    "status": "draft",
+    "reviewed_by": "",
+    "items": [
+     [
+      "Why does each home fail the Decent Homes Standard? Is it a category 1 hazard, disrepair, old components or thermal comfort?",
+      "Stock condition data with the reason for each failure"
+     ],
+     [
+      "How many failing homes are already in this year's or next year's planned works programme?",
+      "Planned works programme, linked to failing homes"
+     ],
+     [
+      "How many homes haven't had a stock condition survey for five years or more?",
+      "Stock condition survey dates by home"
+     ],
+     [
+      "How many homes have tenants refused works, and how are those recorded?",
+      "Refusal records and how they're treated in your Decent Homes reporting"
+     ],
+     [
+      "Has the result changed because homes got worse, or because your data got better?",
+      "Stock condition survey volumes and data changes for this year and last"
+     ]
+    ]
+   },
+   "readings": [
+    [
+     "TP06",
+     "moderately",
+     "Landlords with better RP01 results tend to have better TP06 results."
+    ],
+    [
+     "TP08",
+     "moderately",
+     "Landlords with better RP01 results tend to have better TP08 results."
+    ],
+    [
+     "TP04",
+     "moderately",
+     "Landlords with better RP01 results tend to have better TP04 results."
+    ],
+    [
+     "TP09",
+     "moderately",
+     "Landlords with better RP01 results tend to have better TP09 results."
+    ],
+    [
+     "TP05",
+     "moderately",
+     "Landlords with better RP01 results tend to have better TP05 results."
+    ]
+   ]
+  },
+  {
+   "measure": "RP02",
+   "worse": "lower",
+   "links": [
+    [
+     "11.2",
+     "drives"
+    ],
+    [
+     "11.3",
+     "drives"
+    ],
+    [
+     "11.4",
+     "drives"
+    ],
+    [
+     "11.1",
+     "influences"
+    ],
+    [
+     "11.7",
+     "influences"
+    ]
+   ],
+   "moves_with": [
+    [
+     "TP03",
+     0.346,
+     348
+    ],
+    [
+     "TP02",
+     0.273,
+     349
+    ],
+    [
+     "TP01",
+     0.255,
+     349
+    ],
+    [
+     "CH01",
+     -0.244,
+     349
+    ],
+    [
+     "TP06",
+     0.211,
+     349
+    ]
+   ],
+   "represented_by": "RP02.1 Non-emergency repairs",
+   "shares_functions": [
+    [
+     "TP02",
+     [
+      "11.1",
+      "11.2",
+      "11.3",
+      "11.4",
+      "11.7"
+     ]
+    ],
+    [
+     "TP03",
+     [
+      "11.2",
+      "11.3",
+      "11.4",
+      "11.7"
+     ]
+    ],
+    [
+     "TP09",
+     [
+      "11.1",
+      "11.3"
+     ]
+    ],
+    [
+     "CH01",
+     [
+      "11.3"
+     ]
+    ],
+    [
+     "CH02",
+     [
+      "11.7"
+     ]
+    ],
+    [
+     "TP04",
+     [
+      "11.3"
+     ]
+    ],
+    [
+     "TP07",
+     [
+      "11.2"
+     ]
+    ]
+   ],
+   "questions": {
+    "status": "draft",
+    "reviewed_by": "",
+    "items": [
+     [
+      "Which trades, contractors or areas miss the target timescale most often?",
+      "Repairs log with completion against target, by trade, contractor and area"
+     ],
+     [
+      "How many repairs were late because of no access, materials or a follow-on job?",
+      "Job records with reasons for delay"
+     ],
+     [
+      "Are priorities set consistently when repairs are reported?",
+      "Repairs log with priority set at report and at completion"
+     ],
+     [
+      "How many emergency repairs were made safe in time, but needed a follow-on job that was late?",
+      "Emergency and follow-on job records"
+     ],
+     [
+      "How has the number of repairs on order changed, month by month?",
+      "Open repairs by month and priority"
+     ]
+    ]
+   },
+   "readings": [
+    [
+     "TP03",
+     "weakly",
+     "Landlords with better RP02 results tend to have better TP03 results."
+    ],
+    [
+     "TP02",
+     "weakly",
+     "Landlords with better RP02 results tend to have better TP02 results."
+    ],
+    [
+     "TP01",
+     "weakly",
+     "Landlords with better RP02 results tend to have better TP01 results."
+    ],
+    [
+     "CH01",
+     "weakly",
+     "Landlords with a higher RP02 figure tend to have a lower CH01 figure."
+    ],
+    [
+     "TP06",
+     "weakly",
+     "Landlords with better RP02 results tend to have better TP06 results."
+    ]
+   ]
+  },
+  {
+   "measure": "BS01",
+   "worse": "lower",
+   "links": [
+    [
+     "12.1",
+     "drives"
+    ],
+    [
+     "12.10",
+     "influences"
+    ],
+    [
+     "13.2",
+     "influences"
+    ]
+   ],
+   "moves_with": [
+    [
+     "TP02",
+     0.317,
+     351
+    ],
+    [
+     "TP01",
+     0.316,
+     351
+    ],
+    [
+     "TP04",
+     0.314,
+     351
+    ],
+    [
+     "BS05",
+     0.307,
+     348
+    ],
+    [
+     "TP03",
+     0.306,
+     350
+    ]
+   ],
+   "represented_by": "BS01",
+   "shares_functions": [
+    [
+     "BS02",
+     [
+      "12.10",
+      "13.2"
+     ]
+    ],
+    [
+     "BS03",
+     [
+      "12.10",
+      "13.2"
+     ]
+    ],
+    [
+     "BS04",
+     [
+      "12.10",
+      "13.2"
+     ]
+    ],
+    [
+     "BS05",
+     [
+      "12.10",
+      "13.2"
+     ]
+    ],
+    [
+     "TP05",
+     [
+      "12.1",
+      "12.10"
+     ]
+    ],
+    [
+     "RP01",
+     [
+      "13.2"
+     ]
+    ]
+   ],
+   "questions": {
+    "status": "draft",
+    "reviewed_by": "",
+    "items": [
+     [
+      "How many homes had an overdue gas safety check during the year, not just at year end?",
+      "Gas safety records with due and completed dates for each home"
+     ],
+     [
+      "How many of those were no-access cases, and how long did each one take to resolve?",
+      "No-access logs with dates, actions taken and outcomes"
+     ],
+     [
+      "Is every home with a gas supply on your gas safety programme?",
+      "Asset register of gas appliances and supplies, reconciled with the servicing programme"
+     ],
+     [
+      "Are certificates checked and loaded quickly, and how many were missing or wrong?",
+      "Certificate records with dates loaded and audit results"
+     ],
+     [
+      "How does your contractor perform against its targets?",
+      "Gas servicing contractor KPIs"
+     ]
+    ]
+   },
+   "readings": [
+    [
+     "TP02",
+     "weakly",
+     "Landlords with better BS01 results tend to have better TP02 results."
+    ],
+    [
+     "TP01",
+     "weakly",
+     "Landlords with better BS01 results tend to have better TP01 results."
+    ],
+    [
+     "TP04",
+     "weakly",
+     "Landlords with better BS01 results tend to have better TP04 results."
+    ],
+    [
+     "BS05",
+     "weakly",
+     "Landlords with better BS01 results tend to have better BS05 results."
+    ],
+    [
+     "TP03",
+     "weakly",
+     "Landlords with better BS01 results tend to have better TP03 results."
+    ]
+   ]
+  },
+  {
+   "measure": "BS02",
+   "worse": "lower",
+   "links": [
+    [
+     "12.3",
+     "drives"
+    ],
+    [
+     "12.10",
+     "influences"
+    ],
+    [
+     "13.2",
+     "influences"
+    ]
+   ],
+   "moves_with": [
+    [
+     "BS05",
+     0.407,
+     349
+    ],
+    [
+     "BS04",
+     0.401,
+     353
+    ],
+    [
+     "TP02",
+     0.295,
+     351
+    ],
+    [
+     "BS03",
+     0.29,
+     348
+    ],
+    [
+     "TP03",
+     0.276,
+     350
+    ]
+   ],
+   "represented_by": "BS02",
+   "shares_functions": [
+    [
+     "BS01",
+     [
+      "12.10",
+      "13.2"
+     ]
+    ],
+    [
+     "BS03",
+     [
+      "12.10",
+      "13.2"
+     ]
+    ],
+    [
+     "BS04",
+     [
+      "12.10",
+      "13.2"
+     ]
+    ],
+    [
+     "BS05",
+     [
+      "12.10",
+      "13.2"
+     ]
+    ],
+    [
+     "TP05",
+     [
+      "12.3",
+      "12.10"
+     ]
+    ],
+    [
+     "RP01",
+     [
+      "13.2"
+     ]
+    ]
+   ],
+   "questions": {
+    "status": "draft",
+    "reviewed_by": "",
+    "items": [
+     [
+      "Does every building that needs a fire risk assessment have an in-date one?",
+      "Asset register of buildings needing an assessment, with assessment dates"
+     ],
+     [
+      "How many high-risk actions from fire risk assessments are overdue?",
+      "Fire risk assessment action log with risk rating and due dates"
+     ],
+     [
+      "Are fire door inspections in higher-risk and other multi-occupied buildings done on time?",
+      "Fire door inspection records against the required frequency"
+     ],
+     [
+      "Has the number of buildings needing an assessment changed, for example through new homes or better data?",
+      "Asset register changes for this year and last"
+     ],
+     [
+      "How quickly are new assessments loaded and actions raised?",
+      "Dates of assessments, loading and action creation"
+     ]
+    ]
+   },
+   "readings": [
+    [
+     "BS05",
+     "moderately",
+     "Landlords with better BS02 results tend to have better BS05 results."
+    ],
+    [
+     "BS04",
+     "moderately",
+     "Landlords with better BS02 results tend to have better BS04 results."
+    ],
+    [
+     "TP02",
+     "weakly",
+     "Landlords with better BS02 results tend to have better TP02 results."
+    ],
+    [
+     "BS03",
+     "weakly",
+     "Landlords with better BS02 results tend to have better BS03 results."
+    ],
+    [
+     "TP03",
+     "weakly",
+     "Landlords with better BS02 results tend to have better TP03 results."
+    ]
+   ]
+  },
+  {
+   "measure": "BS03",
+   "worse": "lower",
+   "links": [
+    [
+     "12.4",
+     "drives"
+    ],
+    [
+     "12.10",
+     "influences"
+    ],
+    [
+     "13.2",
+     "influences"
+    ]
+   ],
+   "moves_with": [
+    [
+     "BS04",
+     0.299,
+     346
+    ],
+    [
+     "BS02",
+     0.29,
+     348
+    ],
+    [
+     "BS05",
+     0.269,
+     341
+    ],
+    [
+     "BS01",
+     0.19,
+     348
+    ],
+    [
+     "CH02",
+     0.183,
+     347
+    ]
+   ],
+   "represented_by": "BS03",
+   "shares_functions": [
+    [
+     "BS01",
+     [
+      "12.10",
+      "13.2"
+     ]
+    ],
+    [
+     "BS02",
+     [
+      "12.10",
+      "13.2"
+     ]
+    ],
+    [
+     "BS04",
+     [
+      "12.10",
+      "13.2"
+     ]
+    ],
+    [
+     "BS05",
+     [
+      "12.10",
+      "13.2"
+     ]
+    ],
+    [
+     "RP01",
+     [
+      "13.2"
+     ]
+    ],
+    [
+     "TP05",
+     [
+      "12.10"
+     ]
+    ]
+   ],
+   "questions": {
+    "status": "draft",
+    "reviewed_by": "",
+    "items": [
+     [
+      "Does every communal area that needs an asbestos management survey have one?",
+      "Asset register of communal areas, reconciled with asbestos surveys"
+     ],
+     [
+      "Are re-inspections of asbestos-containing materials on time?",
+      "Asbestos register with re-inspection due and completed dates"
+     ],
+     [
+      "Are refurbishment and demolition surveys done before works in homes?",
+      "Works orders linked to asbestos survey records"
+     ],
+     [
+      "How many asbestos removal actions are overdue?",
+      "Asbestos action log with due dates"
+     ],
+     [
+      "Has the number of buildings in scope changed, through new homes or better data?",
+      "Asset register changes for this year and last"
+     ]
+    ]
+   },
+   "readings": [
+    [
+     "BS04",
+     "weakly",
+     "Landlords with better BS03 results tend to have better BS04 results."
+    ],
+    [
+     "BS02",
+     "weakly",
+     "Landlords with better BS03 results tend to have better BS02 results."
+    ],
+    [
+     "BS05",
+     "weakly",
+     "Landlords with better BS03 results tend to have better BS05 results."
+    ],
+    [
+     "BS01",
+     "barely",
+     "Landlords with better BS03 results tend to have better BS01 results."
+    ],
+    [
+     "CH02",
+     "barely",
+     "Landlords with better BS03 results tend to have better CH02 results."
+    ]
+   ]
+  },
+  {
+   "measure": "BS04",
+   "worse": "lower",
+   "links": [
+    [
+     "12.5",
+     "drives"
+    ],
+    [
+     "12.10",
+     "influences"
+    ],
+    [
+     "13.2",
+     "influences"
+    ]
+   ],
+   "moves_with": [
+    [
+     "BS02",
+     0.401,
+     353
+    ],
+    [
+     "BS05",
+     0.369,
+     348
+    ],
+    [
+     "BS03",
+     0.299,
+     346
+    ],
+    [
+     "BS01",
+     0.278,
+     352
+    ],
+    [
+     "CH01",
+     -0.237,
+     348
+    ]
+   ],
+   "represented_by": "BS04",
+   "shares_functions": [
+    [
+     "BS01",
+     [
+      "12.10",
+      "13.2"
+     ]
+    ],
+    [
+     "BS02",
+     [
+      "12.10",
+      "13.2"
+     ]
+    ],
+    [
+     "BS03",
+     [
+      "12.10",
+      "13.2"
+     ]
+    ],
+    [
+     "BS05",
+     [
+      "12.10",
+      "13.2"
+     ]
+    ],
+    [
+     "RP01",
+     [
+      "13.2"
+     ]
+    ],
+    [
+     "TP05",
+     [
+      "12.10"
+     ]
+    ]
+   ],
+   "questions": {
+    "status": "draft",
+    "reviewed_by": "",
+    "items": [
+     [
+      "Does every building that needs a legionella risk assessment have an in-date one?",
+      "Asset register of buildings with water systems, with assessment dates"
+     ],
+     [
+      "Is water temperature monitoring done and recorded as often as the assessment says?",
+      "Water monitoring logs against the required frequency"
+     ],
+     [
+      "How many remedial actions from water risk assessments are overdue?",
+      "Water hygiene action log with due dates"
+     ],
+     [
+      "Are empty homes flushed and checked before they're let?",
+      "Void works records with water hygiene checks"
+     ],
+     [
+      "Has the number of buildings in scope changed, through new homes or better data?",
+      "Asset register changes for this year and last"
+     ]
+    ]
+   },
+   "readings": [
+    [
+     "BS02",
+     "moderately",
+     "Landlords with better BS04 results tend to have better BS02 results."
+    ],
+    [
+     "BS05",
+     "weakly",
+     "Landlords with better BS04 results tend to have better BS05 results."
+    ],
+    [
+     "BS03",
+     "weakly",
+     "Landlords with better BS04 results tend to have better BS03 results."
+    ],
+    [
+     "BS01",
+     "weakly",
+     "Landlords with better BS04 results tend to have better BS01 results."
+    ],
+    [
+     "CH01",
+     "weakly",
+     "Landlords with a higher BS04 figure tend to have a lower CH01 figure."
+    ]
+   ]
+  },
+  {
+   "measure": "BS05",
+   "worse": "lower",
+   "links": [
+    [
+     "12.6",
+     "drives"
+    ],
+    [
+     "12.10",
+     "influences"
+    ],
+    [
+     "13.2",
+     "influences"
+    ]
+   ],
+   "moves_with": [
+    [
+     "BS02",
+     0.407,
+     349
+    ],
+    [
+     "BS04",
+     0.369,
+     348
+    ],
+    [
+     "TP02",
+     0.307,
+     344
+    ],
+    [
+     "BS01",
+     0.307,
+     348
+    ],
+    [
+     "CH01",
+     -0.297,
+     344
+    ]
+   ],
+   "represented_by": "BS05",
+   "shares_functions": [
+    [
+     "BS01",
+     [
+      "12.10",
+      "13.2"
+     ]
+    ],
+    [
+     "BS02",
+     [
+      "12.10",
+      "13.2"
+     ]
+    ],
+    [
+     "BS03",
+     [
+      "12.10",
+      "13.2"
+     ]
+    ],
+    [
+     "BS04",
+     [
+      "12.10",
+      "13.2"
+     ]
+    ],
+    [
+     "RP01",
+     [
+      "13.2"
+     ]
+    ],
+    [
+     "TP05",
+     [
+      "12.10"
+     ]
+    ]
+   ],
+   "questions": {
+    "status": "draft",
+    "reviewed_by": "",
+    "items": [
+     [
+      "Does every passenger lift and lifting device have an in-date thorough examination (LOLER)?",
+      "Asset register of lifts and lifting equipment, with examination dates"
+     ],
+     [
+      "How many lift breakdowns were there, and how long did residents wait for each to be fixed?",
+      "Lift breakdown and repair logs"
+     ],
+     [
+      "How many actions from lift examinations are overdue?",
+      "Lift examination action log with due dates"
+     ],
+     [
+      "Are stairlifts and hoists in tenants' homes on the programme?",
+      "Aids and adaptations records reconciled with the lift servicing programme"
+     ],
+     [
+      "How does your lift contractor perform against its targets?",
+      "Lift contractor KPIs"
+     ]
+    ]
+   },
+   "readings": [
+    [
+     "BS02",
+     "moderately",
+     "Landlords with better BS05 results tend to have better BS02 results."
+    ],
+    [
+     "BS04",
+     "weakly",
+     "Landlords with better BS05 results tend to have better BS04 results."
+    ],
+    [
+     "TP02",
+     "weakly",
+     "Landlords with better BS05 results tend to have better TP02 results."
+    ],
+    [
+     "BS01",
+     "weakly",
+     "Landlords with better BS05 results tend to have better BS01 results."
+    ],
+    [
+     "CH01",
+     "weakly",
+     "Landlords with a higher BS05 figure tend to have a lower CH01 figure."
+    ]
+   ]
+  }
+ ],
+ "landlords": [
+  {
+   "landlord": "L4240",
+   "measure": "TP09",
+   "year": "2025-26",
+   "previous_year": "2024-25",
+   "by_compare": {
+    "all": {
+     "name": "all landlords",
+     "compared": 356,
+     "bottom": [
+      {
+       "m": "BS02",
+       "k": "BS02",
+       "v": 94.9,
+       "prev": 99.5,
+       "n": 356,
+       "med": 100,
+       "q": 0,
+       "d": -4.6,
+       "change": "down 4.6 percentage points"
+      },
+      {
+       "m": "BS05",
+       "k": "BS05",
+       "v": 89.6,
+       "prev": 83.7,
+       "n": 349,
+       "med": 100,
+       "q": 0,
+       "d": 5.9,
+       "change": "up 5.9 percentage points"
+      },
+      {
+       "m": "TP02",
+       "k": "TP02",
+       "v": 61.8,
+       "prev": 63.7,
+       "n": 351,
+       "med": 76,
+       "q": 0,
+       "d": -1.9,
+       "change": "down 1.9 percentage points"
+      },
+      {
+       "m": "BS01",
+       "k": "BS01",
+       "v": 98.9,
+       "prev": 96.9,
+       "n": 355,
+       "med": 99.9,
+       "q": 0,
+       "d": 2,
+       "change": "up 2.0 percentage points"
+      },
+      {
+       "m": "TP01",
+       "k": "TP01",
+       "v": 59.7,
+       "prev": 60.7,
+       "n": 351,
+       "med": 74.2,
+       "q": 0,
+       "d": -1,
+       "change": "down 1.0 percentage points"
+      },
+      {
+       "m": "RP02",
+       "k": "RP02.2",
+       "v": 83.2,
+       "prev": 85.3,
+       "n": 350,
+       "med": 96.15,
+       "q": 0,
+       "d": -2.1,
+       "change": "down 2.1 percentage points"
+      },
+      {
+       "m": "TP03",
+       "k": "TP03",
+       "v": 59.4,
+       "prev": 61.1,
+       "n": 350,
+       "med": 72.9,
+       "q": 0,
+       "d": -1.7,
+       "change": "down 1.7 percentage points"
+      },
+      {
+       "m": "RP02",
+       "k": "RP02.1",
+       "v": 68,
+       "prev": 73.9,
+       "n": 350,
+       "med": 85.3,
+       "q": 0,
+       "d": -5.9,
+       "change": "down 5.9 percentage points"
+      },
+      {
+       "m": "BS04",
+       "k": "BS04",
+       "v": 97.9,
+       "prev": 92.6,
+       "n": 353,
+       "med": 100,
+       "q": 0,
+       "d": 5.3,
+       "change": "up 5.3 percentage points"
+      },
+      {
+       "m": "TP05",
+       "k": "TP05",
+       "v": 69,
+       "prev": 71.8,
+       "n": 351,
+       "med": 79.3,
+       "q": 0,
+       "d": -2.8,
+       "change": "down 2.8 percentage points"
+      },
+      {
+       "m": "TP08",
+       "k": "TP08",
+       "v": 68.7,
+       "prev": 69.3,
+       "n": 351,
+       "med": 79.3,
+       "q": 0,
+       "d": -0.6,
+       "change": "down 0.6 percentage points"
+      },
+      {
+       "m": "TP07",
+       "k": "TP07",
+       "v": 64.3,
+       "prev": 66.9,
+       "n": 351,
+       "med": 73.6,
+       "q": 0,
+       "d": -2.6,
+       "change": "down 2.6 percentage points"
+      },
+      {
+       "m": "TP04",
+       "k": "TP04",
+       "v": 64.8,
+       "prev": 63.8,
+       "n": 351,
+       "med": 74.4,
+       "q": 0,
+       "d": 1,
+       "change": "up 1.0 percentage points"
+      },
+      {
+       "m": "TP06",
+       "k": "TP06",
+       "v": 53.2,
+       "prev": 54.6,
+       "n": 351,
+       "med": 63.8,
+       "q": 0,
+       "d": -1.4,
+       "change": "down 1.4 percentage points"
+      },
+      {
+       "m": "TP11",
+       "k": "TP11",
+       "v": 57.9,
+       "prev": 56.8,
+       "n": 351,
+       "med": 67,
+       "q": 0,
+       "d": 1.1,
+       "change": "up 1.1 percentage points"
+      },
+      {
+       "m": "BS03",
+       "k": "BS03",
+       "v": 99.9,
+       "prev": 99.6,
+       "n": 348,
+       "med": 100,
+       "q": 0,
+       "d": 0.3,
+       "change": "up 0.3 percentage points"
+      }
+     ],
+     "fell": [
+      {
+       "m": "RP02",
+       "k": "RP02.1",
+       "v": 68,
+       "prev": 73.9,
+       "n": 350,
+       "med": 85.3,
+       "q": 0,
+       "d": -5.9,
+       "change": "down 5.9 percentage points"
+      },
+      {
+       "m": "BS02",
+       "k": "BS02",
+       "v": 94.9,
+       "prev": 99.5,
+       "n": 356,
+       "med": 100,
+       "q": 0,
+       "d": -4.6,
+       "change": "down 4.6 percentage points"
+      }
+     ],
+     "moved": [
+      {
+       "m": "CH01",
+       "k": "CH01.1",
+       "v": 239.4,
+       "prev": 199.9,
+       "n": 351,
+       "med": 56.8,
+       "q": null,
+       "d": 39.5,
+       "change": "up 39.5 per 1,000 homes (20%)"
+      },
+      {
+       "m": "CH01",
+       "k": "CH01.2",
+       "v": 90.1,
+       "prev": 47.1,
+       "n": 351,
+       "med": 12,
+       "q": null,
+       "d": 43,
+       "change": "up 43.0 per 1,000 homes (91%)"
+      },
+      {
+       "m": "NM01",
+       "k": "NM01.1",
+       "v": 31.9,
+       "prev": 37.5,
+       "n": 356,
+       "med": 35.7,
+       "q": null,
+       "d": -5.6,
+       "change": "down 5.6 per 1,000 homes (15%)"
+      },
+      {
+       "m": "NM01",
+       "k": "NM01.2",
+       "v": 8.4,
+       "prev": 8.7,
+       "n": 356,
+       "med": 0.7,
+       "q": null,
+       "d": -0.3,
+       "change": "down 0.3 per 1,000 homes (3%)"
+      }
+     ]
+    },
+    "size": {
+     "name": "landlords with 5,000-40,000 homes",
+     "compared": 209,
+     "bottom": [
+      {
+       "m": "BS05",
+       "k": "BS05",
+       "v": 89.6,
+       "prev": 83.7,
+       "n": 208,
+       "med": 100,
+       "q": 0,
+       "d": 5.9,
+       "change": "up 5.9 percentage points"
+      },
+      {
+       "m": "BS02",
+       "k": "BS02",
+       "v": 94.9,
+       "prev": 99.5,
+       "n": 209,
+       "med": 100,
+       "q": 0,
+       "d": -4.6,
+       "change": "down 4.6 percentage points"
+      },
+      {
+       "m": "TP02",
+       "k": "TP02",
+       "v": 61.8,
+       "prev": 63.7,
+       "n": 208,
+       "med": 75.95,
+       "q": 0,
+       "d": -1.9,
+       "change": "down 1.9 percentage points"
+      },
+      {
+       "m": "TP01",
+       "k": "TP01",
+       "v": 59.7,
+       "prev": 60.7,
+       "n": 208,
+       "med": 73.19999999999999,
+       "q": 0,
+       "d": -1,
+       "change": "down 1.0 percentage points"
+      },
+      {
+       "m": "BS01",
+       "k": "BS01",
+       "v": 98.9,
+       "prev": 96.9,
+       "n": 209,
+       "med": 100,
+       "q": 0,
+       "d": 2,
+       "change": "up 2.0 percentage points"
+      },
+      {
+       "m": "RP02",
+       "k": "RP02.2",
+       "v": 83.2,
+       "prev": 85.3,
+       "n": 206,
+       "med": 96.65,
+       "q": 0,
+       "d": -2.1,
+       "change": "down 2.1 percentage points"
+      },
+      {
+       "m": "TP03",
+       "k": "TP03",
+       "v": 59.4,
+       "prev": 61.1,
+       "n": 208,
+       "med": 72.64999999999995,
+       "q": 0,
+       "d": -1.7,
+       "change": "down 1.7 percentage points"
+      },
+      {
+       "m": "BS04",
+       "k": "BS04",
+       "v": 97.9,
+       "prev": 92.6,
+       "n": 208,
+       "med": 100,
+       "q": 0,
+       "d": 5.3,
+       "change": "up 5.3 percentage points"
+      },
+      {
+       "m": "TP05",
+       "k": "TP05",
+       "v": 69,
+       "prev": 71.8,
+       "n": 208,
+       "med": 79,
+       "q": 0,
+       "d": -2.8,
+       "change": "down 2.8 percentage points"
+      },
+      {
+       "m": "TP08",
+       "k": "TP08",
+       "v": 68.7,
+       "prev": 69.3,
+       "n": 208,
+       "med": 78.95,
+       "q": 0,
+       "d": -0.6,
+       "change": "down 0.6 percentage points"
+      },
+      {
+       "m": "TP07",
+       "k": "TP07",
+       "v": 64.3,
+       "prev": 66.9,
+       "n": 208,
+       "med": 73.25,
+       "q": 0,
+       "d": -2.6,
+       "change": "down 2.6 percentage points"
+      },
+      {
+       "m": "RP02",
+       "k": "RP02.1",
+       "v": 68,
+       "prev": 73.9,
+       "n": 206,
+       "med": 85.15,
+       "q": 0,
+       "d": -5.9,
+       "change": "down 5.9 percentage points"
+      },
+      {
+       "m": "TP04",
+       "k": "TP04",
+       "v": 64.8,
+       "prev": 63.8,
+       "n": 208,
+       "med": 73.69999999999999,
+       "q": 0,
+       "d": 1,
+       "change": "up 1.0 percentage points"
+      },
+      {
+       "m": "TP06",
+       "k": "TP06",
+       "v": 53.2,
+       "prev": 54.6,
+       "n": 208,
+       "med": 63.1,
+       "q": 0,
+       "d": -1.4,
+       "change": "down 1.4 percentage points"
+      },
+      {
+       "m": "TP11",
+       "k": "TP11",
+       "v": 57.9,
+       "prev": 56.8,
+       "n": 208,
+       "med": 66.6,
+       "q": 0,
+       "d": 1.1,
+       "change": "up 1.1 percentage points"
+      },
+      {
+       "m": "BS03",
+       "k": "BS03",
+       "v": 99.9,
+       "prev": 99.6,
+       "n": 207,
+       "med": 100,
+       "q": 0,
+       "d": 0.3,
+       "change": "up 0.3 percentage points"
+      }
+     ],
+     "fell": [
+      {
+       "m": "RP02",
+       "k": "RP02.1",
+       "v": 68,
+       "prev": 73.9,
+       "n": 206,
+       "med": 85.15,
+       "q": 0,
+       "d": -5.9,
+       "change": "down 5.9 percentage points"
+      },
+      {
+       "m": "BS02",
+       "k": "BS02",
+       "v": 94.9,
+       "prev": 99.5,
+       "n": 209,
+       "med": 100,
+       "q": 0,
+       "d": -4.6,
+       "change": "down 4.6 percentage points"
+      }
+     ],
+     "moved": [
+      {
+       "m": "CH01",
+       "k": "CH01.1",
+       "v": 239.4,
+       "prev": 199.9,
+       "n": 208,
+       "med": 57.05,
+       "q": null,
+       "d": 39.5,
+       "change": "up 39.5 per 1,000 homes (20%)"
+      },
+      {
+       "m": "CH01",
+       "k": "CH01.2",
+       "v": 90.1,
+       "prev": 47.1,
+       "n": 208,
+       "med": 12.25,
+       "q": null,
+       "d": 43,
+       "change": "up 43.0 per 1,000 homes (91%)"
+      },
+      {
+       "m": "NM01",
+       "k": "NM01.1",
+       "v": 31.9,
+       "prev": 37.5,
+       "n": 209,
+       "med": 38.9,
+       "q": null,
+       "d": -5.6,
+       "change": "down 5.6 per 1,000 homes (15%)"
+      },
+      {
+       "m": "NM01",
+       "k": "NM01.2",
+       "v": 8.4,
+       "prev": 8.7,
+       "n": 209,
+       "med": 0.7,
+       "q": null,
+       "d": -0.3,
+       "change": "down 0.3 per 1,000 homes (3%)"
+      }
+     ]
+    },
+    "type": {
+     "name": "other housing associations",
+     "compared": 196,
+     "bottom": [
+      {
+       "m": "BS02",
+       "k": "BS02",
+       "v": 94.9,
+       "prev": 99.5,
+       "n": 196,
+       "med": 100,
+       "q": 0,
+       "d": -4.6,
+       "change": "down 4.6 percentage points"
+      },
+      {
+       "m": "BS05",
+       "k": "BS05",
+       "v": 89.6,
+       "prev": 83.7,
+       "n": 191,
+       "med": 100,
+       "q": 0,
+       "d": 5.9,
+       "change": "up 5.9 percentage points"
+      },
+      {
+       "m": "TP01",
+       "k": "TP01",
+       "v": 59.7,
+       "prev": 60.7,
+       "n": 191,
+       "med": 76.9,
+       "q": 0,
+       "d": -1,
+       "change": "down 1.0 percentage points"
+      },
+      {
+       "m": "TP02",
+       "k": "TP02",
+       "v": 61.8,
+       "prev": 63.7,
+       "n": 191,
+       "med": 77.7,
+       "q": 0,
+       "d": -1.9,
+       "change": "down 1.9 percentage points"
+      },
+      {
+       "m": "TP08",
+       "k": "TP08",
+       "v": 68.7,
+       "prev": 69.3,
+       "n": 191,
+       "med": 82.2,
+       "q": 0,
+       "d": -0.6,
+       "change": "down 0.6 percentage points"
+      },
+      {
+       "m": "BS01",
+       "k": "BS01",
+       "v": 98.9,
+       "prev": 96.9,
+       "n": 195,
+       "med": 100,
+       "q": 0,
+       "d": 2,
+       "change": "up 2.0 percentage points"
+      },
+      {
+       "m": "TP05",
+       "k": "TP05",
+       "v": 69,
+       "prev": 71.8,
+       "n": 191,
+       "med": 82,
+       "q": 0,
+       "d": -2.8,
+       "change": "down 2.8 percentage points"
+      },
+      {
+       "m": "RP02",
+       "k": "RP02.2",
+       "v": 83.2,
+       "prev": 85.3,
+       "n": 191,
+       "med": 96.6,
+       "q": 0,
+       "d": -2.1,
+       "change": "down 2.1 percentage points"
+      },
+      {
+       "m": "TP07",
+       "k": "TP07",
+       "v": 64.3,
+       "prev": 66.9,
+       "n": 191,
+       "med": 77.3,
+       "q": 0,
+       "d": -2.6,
+       "change": "down 2.6 percentage points"
+      },
+      {
+       "m": "TP06",
+       "k": "TP06",
+       "v": 53.2,
+       "prev": 54.6,
+       "n": 191,
+       "med": 68.8,
+       "q": 0,
+       "d": -1.4,
+       "change": "down 1.4 percentage points"
+      },
+      {
+       "m": "RP02",
+       "k": "RP02.1",
+       "v": 68,
+       "prev": 73.9,
+       "n": 191,
+       "med": 85.2,
+       "q": 0,
+       "d": -5.9,
+       "change": "down 5.9 percentage points"
+      },
+      {
+       "m": "BS04",
+       "k": "BS04",
+       "v": 97.9,
+       "prev": 92.6,
+       "n": 193,
+       "med": 100,
+       "q": 0,
+       "d": 5.3,
+       "change": "up 5.3 percentage points"
+      },
+      {
+       "m": "TP03",
+       "k": "TP03",
+       "v": 59.4,
+       "prev": 61.1,
+       "n": 191,
+       "med": 73.9,
+       "q": 0,
+       "d": -1.7,
+       "change": "down 1.7 percentage points"
+      },
+      {
+       "m": "TP04",
+       "k": "TP04",
+       "v": 64.8,
+       "prev": 63.8,
+       "n": 191,
+       "med": 77.2,
+       "q": 0,
+       "d": 1,
+       "change": "up 1.0 percentage points"
+      },
+      {
+       "m": "TP11",
+       "k": "TP11",
+       "v": 57.9,
+       "prev": 56.8,
+       "n": 191,
+       "med": 69.7,
+       "q": 0,
+       "d": 1.1,
+       "change": "up 1.1 percentage points"
+      },
+      {
+       "m": "TP09",
+       "k": "TP09",
+       "v": 32.3,
+       "prev": 30.9,
+       "n": 191,
+       "med": 41.7,
+       "q": 0,
+       "d": 1.4,
+       "change": "up 1.4 percentage points"
+      },
+      {
+       "m": "CH02",
+       "k": "CH02.1",
+       "v": 85.4,
+       "prev": 70.2,
+       "n": 191,
+       "med": 96.1,
+       "q": 0,
+       "d": 15.2,
+       "change": "up 15.2 percentage points"
+      },
+      {
+       "m": "CH02",
+       "k": "CH02.2",
+       "v": 81.7,
+       "prev": 73.7,
+       "n": 191,
+       "med": 96.2,
+       "q": 0,
+       "d": 8,
+       "change": "up 8.0 percentage points"
+      },
+      {
+       "m": "TP10",
+       "k": "TP10",
+       "v": 64.6,
+       "prev": 61.5,
+       "n": 191,
+       "med": 71.6,
+       "q": 0,
+       "d": 3.1,
+       "change": "up 3.1 percentage points"
+      },
+      {
+       "m": "TP12",
+       "k": "TP12",
+       "v": 57.2,
+       "prev": 55.6,
+       "n": 191,
+       "med": 64,
+       "q": 0,
+       "d": 1.6,
+       "change": "up 1.6 percentage points"
+      },
+      {
+       "m": "BS03",
+       "k": "BS03",
+       "v": 99.9,
+       "prev": 99.6,
+       "n": 188,
+       "med": 100,
+       "q": 0,
+       "d": 0.3,
+       "change": "up 0.3 percentage points"
+      }
+     ],
+     "fell": [
+      {
+       "m": "RP02",
+       "k": "RP02.1",
+       "v": 68,
+       "prev": 73.9,
+       "n": 191,
+       "med": 85.2,
+       "q": 0,
+       "d": -5.9,
+       "change": "down 5.9 percentage points"
+      },
+      {
+       "m": "BS02",
+       "k": "BS02",
+       "v": 94.9,
+       "prev": 99.5,
+       "n": 196,
+       "med": 100,
+       "q": 0,
+       "d": -4.6,
+       "change": "down 4.6 percentage points"
+      }
+     ],
+     "moved": [
+      {
+       "m": "CH01",
+       "k": "CH01.1",
+       "v": 239.4,
+       "prev": 199.9,
+       "n": 191,
+       "med": 61.1,
+       "q": null,
+       "d": 39.5,
+       "change": "up 39.5 per 1,000 homes (20%)"
+      },
+      {
+       "m": "CH01",
+       "k": "CH01.2",
+       "v": 90.1,
+       "prev": 47.1,
+       "n": 191,
+       "med": 12.9,
+       "q": null,
+       "d": 43,
+       "change": "up 43.0 per 1,000 homes (91%)"
+      },
+      {
+       "m": "NM01",
+       "k": "NM01.1",
+       "v": 31.9,
+       "prev": 37.5,
+       "n": 196,
+       "med": 34.9,
+       "q": null,
+       "d": -5.6,
+       "change": "down 5.6 per 1,000 homes (15%)"
+      },
+      {
+       "m": "NM01",
+       "k": "NM01.2",
+       "v": 8.4,
+       "prev": 8.7,
+       "n": 196,
+       "med": 0.8,
+       "q": null,
+       "d": -0.3,
+       "change": "down 0.3 per 1,000 homes (3%)"
+      }
+     ]
+    }
+   },
+   "table": [
+    {
+     "caption": "A2Dominion Housing Group Limited: TP09, compared with all landlords",
+     "rows": [
+      {
+       "year": "2024/25",
+       "Result": "30.9%",
+       "Change": "–",
+       "Quarter": "Lower middle",
+       "Middle of group": "35.5%",
+       "Landlords": "354",
+       "Sector median": "35.5%"
+      },
+      {
+       "year": "2025/26",
+       "Result": "32.3%",
+       "Change": "▲ up 1.4 points",
+       "Quarter": "Lower middle",
+       "Middle of group": "37.4%",
+       "Landlords": "351",
+       "Sector median": "37.4%"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "landlord": "LH4087",
+   "measure": "CH02",
+   "year": "2025-26",
+   "previous_year": "2024-25",
+   "by_compare": {
+    "all": {
+     "name": "all landlords",
+     "compared": 356,
+     "bottom": [
+      {
+       "m": "CH02",
+       "k": "CH02.1",
+       "v": 40.4,
+       "prev": 30,
+       "n": 351,
+       "med": 93.8,
+       "q": 0,
+       "d": 10.4,
+       "change": "up 10.4 percentage points"
+      },
+      {
+       "m": "BS02",
+       "k": "BS02",
+       "v": 98.1,
+       "prev": 97.3,
+       "n": 356,
+       "med": 100,
+       "q": 0,
+       "d": 0.8,
+       "change": "up 0.8 percentage points"
+      },
+      {
+       "m": "TP09",
+       "k": "TP09",
+       "v": 26,
+       "prev": 25.5,
+       "n": 351,
+       "med": 37.4,
+       "q": 0,
+       "d": 0.5,
+       "change": "up 0.5 percentage points"
+      },
+      {
+       "m": "TP04",
+       "k": "TP04",
+       "v": 63.2,
+       "prev": 61.9,
+       "n": 351,
+       "med": 74.4,
+       "q": 0,
+       "d": 1.3,
+       "change": "up 1.3 percentage points"
+      },
+      {
+       "m": "TP02",
+       "k": "TP02",
+       "v": 66.1,
+       "prev": 63.7,
+       "n": 351,
+       "med": 76,
+       "q": 0,
+       "d": 2.4,
+       "change": "up 2.4 percentage points"
+      },
+      {
+       "m": "BS04",
+       "k": "BS04",
+       "v": 99.1,
+       "prev": 98.5,
+       "n": 353,
+       "med": 100,
+       "q": 0,
+       "d": 0.6,
+       "change": "up 0.6 percentage points"
+      },
+      {
+       "m": "CH02",
+       "k": "CH02.2",
+       "v": 66.4,
+       "prev": 48.5,
+       "n": 351,
+       "med": 93.2,
+       "q": 0,
+       "d": 17.9,
+       "change": "up 17.9 percentage points"
+      },
+      {
+       "m": "TP10",
+       "k": "TP10",
+       "v": 60.8,
+       "prev": 58.9,
+       "n": 351,
+       "med": 69.5,
+       "q": 0,
+       "d": 1.9,
+       "change": "up 1.9 percentage points"
+      },
+      {
+       "m": "BS03",
+       "k": "BS03",
+       "v": 99.7,
+       "prev": 97.7,
+       "n": 348,
+       "med": 100,
+       "q": 0,
+       "d": 2,
+       "change": "up 2.0 percentage points"
+      },
+      {
+       "m": "TP05",
+       "k": "TP05",
+       "v": 72.7,
+       "prev": 69.8,
+       "n": 351,
+       "med": 79.3,
+       "q": 0,
+       "d": 2.9,
+       "change": "up 2.9 percentage points"
+      },
+      {
+       "m": "BS05",
+       "k": "BS05",
+       "v": 98.5,
+       "prev": 97.6,
+       "n": 349,
+       "med": 100,
+       "q": 0,
+       "d": 0.9,
+       "change": "up 0.9 percentage points"
+      },
+      {
+       "m": "TP01",
+       "k": "TP01",
+       "v": 65.8,
+       "prev": 63.7,
+       "n": 351,
+       "med": 74.2,
+       "q": 0,
+       "d": 2.1,
+       "change": "up 2.1 percentage points"
+      },
+      {
+       "m": "TP03",
+       "k": "TP03",
+       "v": 65.4,
+       "prev": 63.9,
+       "n": 350,
+       "med": 72.9,
+       "q": 0,
+       "d": 1.5,
+       "change": "up 1.5 percentage points"
+      },
+      {
+       "m": "TP08",
+       "k": "TP08",
+       "v": 75,
+       "prev": 73.8,
+       "n": 351,
+       "med": 79.3,
+       "q": 0,
+       "d": 1.2,
+       "change": "up 1.2 percentage points"
+      }
+     ],
+     "fell": [],
+     "moved": [
+      {
+       "m": "CH01",
+       "k": "CH01.1",
+       "v": 62.2,
+       "prev": 52.7,
+       "n": 351,
+       "med": 56.8,
+       "q": null,
+       "d": 9.5,
+       "change": "up 9.5 per 1,000 homes (18%)"
+      },
+      {
+       "m": "CH01",
+       "k": "CH01.2",
+       "v": 23.8,
+       "prev": 20.4,
+       "n": 351,
+       "med": 12,
+       "q": null,
+       "d": 3.4,
+       "change": "up 3.4 per 1,000 homes (17%)"
+      },
+      {
+       "m": "NM01",
+       "k": "NM01.1",
+       "v": 92.1,
+       "prev": 105.1,
+       "n": 356,
+       "med": 35.7,
+       "q": null,
+       "d": -13,
+       "change": "down 13.0 per 1,000 homes (12%)"
+      },
+      {
+       "m": "NM01",
+       "k": "NM01.2",
+       "v": 3.2,
+       "prev": 2.3,
+       "n": 356,
+       "med": 0.7,
+       "q": null,
+       "d": 0.9,
+       "change": "up 0.9 per 1,000 homes (39%)"
+      }
+     ]
+    },
+    "size": {
+     "name": "landlords with >40,000 homes",
+     "compared": 19,
+     "bottom": [
+      {
+       "m": "CH02",
+       "k": "CH02.1",
+       "v": 40.4,
+       "prev": 30,
+       "n": 19,
+       "med": 90.8,
+       "q": 0,
+       "d": 10.4,
+       "change": "up 10.4 percentage points"
+      },
+      {
+       "m": "CH02",
+       "k": "CH02.2",
+       "v": 66.4,
+       "prev": 48.5,
+       "n": 19,
+       "med": 86.3,
+       "q": 0,
+       "d": 17.9,
+       "change": "up 17.9 percentage points"
+      },
+      {
+       "m": "TP09",
+       "k": "TP09",
+       "v": 26,
+       "prev": 25.5,
+       "n": 19,
+       "med": 30.4,
+       "q": 0,
+       "d": 0.5,
+       "change": "up 0.5 percentage points"
+      },
+      {
+       "m": "BS02",
+       "k": "BS02",
+       "v": 98.1,
+       "prev": 97.3,
+       "n": 19,
+       "med": 99.4,
+       "q": 0,
+       "d": 0.8,
+       "change": "up 0.8 percentage points"
+      },
+      {
+       "m": "TP10",
+       "k": "TP10",
+       "v": 60.8,
+       "prev": 58.9,
+       "n": 19,
+       "med": 64.9,
+       "q": 0,
+       "d": 1.9,
+       "change": "up 1.9 percentage points"
+      },
+      {
+       "m": "RP02",
+       "k": "RP02.1",
+       "v": 78,
+       "prev": 76.3,
+       "n": 19,
+       "med": 82.5,
+       "q": 0,
+       "d": 1.7,
+       "change": "up 1.7 percentage points"
+      }
+     ],
+     "fell": [],
+     "moved": [
+      {
+       "m": "CH01",
+       "k": "CH01.1",
+       "v": 62.2,
+       "prev": 52.7,
+       "n": 19,
+       "med": 79.4,
+       "q": null,
+       "d": 9.5,
+       "change": "up 9.5 per 1,000 homes (18%)"
+      },
+      {
+       "m": "CH01",
+       "k": "CH01.2",
+       "v": 23.8,
+       "prev": 20.4,
+       "n": 19,
+       "med": 23.7,
+       "q": null,
+       "d": 3.4,
+       "change": "up 3.4 per 1,000 homes (17%)"
+      },
+      {
+       "m": "NM01",
+       "k": "NM01.1",
+       "v": 92.1,
+       "prev": 105.1,
+       "n": 19,
+       "med": 44.7,
+       "q": null,
+       "d": -13,
+       "change": "down 13.0 per 1,000 homes (12%)"
+      },
+      {
+       "m": "NM01",
+       "k": "NM01.2",
+       "v": 3.2,
+       "prev": 2.3,
+       "n": 19,
+       "med": 0.9,
+       "q": null,
+       "d": 0.9,
+       "change": "up 0.9 per 1,000 homes (39%)"
+      }
+     ]
+    },
+    "type": {
+     "name": "other housing associations",
+     "compared": 196,
+     "bottom": [
+      {
+       "m": "CH02",
+       "k": "CH02.1",
+       "v": 40.4,
+       "prev": 30,
+       "n": 191,
+       "med": 96.1,
+       "q": 0,
+       "d": 10.4,
+       "change": "up 10.4 percentage points"
+      },
+      {
+       "m": "TP09",
+       "k": "TP09",
+       "v": 26,
+       "prev": 25.5,
+       "n": 191,
+       "med": 41.7,
+       "q": 0,
+       "d": 0.5,
+       "change": "up 0.5 percentage points"
+      },
+      {
+       "m": "CH02",
+       "k": "CH02.2",
+       "v": 66.4,
+       "prev": 48.5,
+       "n": 191,
+       "med": 96.2,
+       "q": 0,
+       "d": 17.9,
+       "change": "up 17.9 percentage points"
+      },
+      {
+       "m": "TP04",
+       "k": "TP04",
+       "v": 63.2,
+       "prev": 61.9,
+       "n": 191,
+       "med": 77.2,
+       "q": 0,
+       "d": 1.3,
+       "change": "up 1.3 percentage points"
+      },
+      {
+       "m": "TP10",
+       "k": "TP10",
+       "v": 60.8,
+       "prev": 58.9,
+       "n": 191,
+       "med": 71.6,
+       "q": 0,
+       "d": 1.9,
+       "change": "up 1.9 percentage points"
+      },
+      {
+       "m": "BS02",
+       "k": "BS02",
+       "v": 98.1,
+       "prev": 97.3,
+       "n": 196,
+       "med": 100,
+       "q": 0,
+       "d": 0.8,
+       "change": "up 0.8 percentage points"
+      },
+      {
+       "m": "TP02",
+       "k": "TP02",
+       "v": 66.1,
+       "prev": 63.7,
+       "n": 191,
+       "med": 77.7,
+       "q": 0,
+       "d": 2.4,
+       "change": "up 2.4 percentage points"
+      },
+      {
+       "m": "TP05",
+       "k": "TP05",
+       "v": 72.7,
+       "prev": 69.8,
+       "n": 191,
+       "med": 82,
+       "q": 0,
+       "d": 2.9,
+       "change": "up 2.9 percentage points"
+      },
+      {
+       "m": "RP01",
+       "k": "RP01",
+       "v": 1.2,
+       "prev": 0.6,
+       "n": 193,
+       "med": 0.1,
+       "q": 0,
+       "d": 0.6,
+       "change": "up 0.6 percentage points"
+      },
+      {
+       "m": "TP01",
+       "k": "TP01",
+       "v": 65.8,
+       "prev": 63.7,
+       "n": 191,
+       "med": 76.9,
+       "q": 0,
+       "d": 2.1,
+       "change": "up 2.1 percentage points"
+      },
+      {
+       "m": "BS04",
+       "k": "BS04",
+       "v": 99.1,
+       "prev": 98.5,
+       "n": 193,
+       "med": 100,
+       "q": 0,
+       "d": 0.6,
+       "change": "up 0.6 percentage points"
+      },
+      {
+       "m": "TP08",
+       "k": "TP08",
+       "v": 75,
+       "prev": 73.8,
+       "n": 191,
+       "med": 82.2,
+       "q": 0,
+       "d": 1.2,
+       "change": "up 1.2 percentage points"
+      },
+      {
+       "m": "TP07",
+       "k": "TP07",
+       "v": 69.3,
+       "prev": 69.1,
+       "n": 191,
+       "med": 77.3,
+       "q": 0,
+       "d": 0.2,
+       "change": "up 0.2 percentage points"
+      },
+      {
+       "m": "BS03",
+       "k": "BS03",
+       "v": 99.7,
+       "prev": 97.7,
+       "n": 188,
+       "med": 100,
+       "q": 0,
+       "d": 2,
+       "change": "up 2.0 percentage points"
+      },
+      {
+       "m": "TP03",
+       "k": "TP03",
+       "v": 65.4,
+       "prev": 63.9,
+       "n": 191,
+       "med": 73.9,
+       "q": 0,
+       "d": 1.5,
+       "change": "up 1.5 percentage points"
+      },
+      {
+       "m": "TP06",
+       "k": "TP06",
+       "v": 60.1,
+       "prev": 57.1,
+       "n": 191,
+       "med": 68.8,
+       "q": 0,
+       "d": 3,
+       "change": "up 3.0 percentage points"
+      },
+      {
+       "m": "BS05",
+       "k": "BS05",
+       "v": 98.5,
+       "prev": 97.6,
+       "n": 191,
+       "med": 100,
+       "q": 0,
+       "d": 0.9,
+       "change": "up 0.9 percentage points"
+      },
+      {
+       "m": "RP02",
+       "k": "RP02.1",
+       "v": 78,
+       "prev": 76.3,
+       "n": 191,
+       "med": 85.2,
+       "q": 0,
+       "d": 1.7,
+       "change": "up 1.7 percentage points"
+      },
+      {
+       "m": "TP11",
+       "k": "TP11",
+       "v": 62.9,
+       "prev": 57.6,
+       "n": 191,
+       "med": 69.7,
+       "q": 0,
+       "d": 5.3,
+       "change": "up 5.3 percentage points"
+      }
+     ],
+     "fell": [],
+     "moved": [
+      {
+       "m": "CH01",
+       "k": "CH01.1",
+       "v": 62.2,
+       "prev": 52.7,
+       "n": 191,
+       "med": 61.1,
+       "q": null,
+       "d": 9.5,
+       "change": "up 9.5 per 1,000 homes (18%)"
+      },
+      {
+       "m": "CH01",
+       "k": "CH01.2",
+       "v": 23.8,
+       "prev": 20.4,
+       "n": 191,
+       "med": 12.9,
+       "q": null,
+       "d": 3.4,
+       "change": "up 3.4 per 1,000 homes (17%)"
+      },
+      {
+       "m": "NM01",
+       "k": "NM01.1",
+       "v": 92.1,
+       "prev": 105.1,
+       "n": 196,
+       "med": 34.9,
+       "q": null,
+       "d": -13,
+       "change": "down 13.0 per 1,000 homes (12%)"
+      },
+      {
+       "m": "NM01",
+       "k": "NM01.2",
+       "v": 3.2,
+       "prev": 2.3,
+       "n": 196,
+       "med": 0.8,
+       "q": null,
+       "d": 0.9,
+       "change": "up 0.9 per 1,000 homes (39%)"
+      }
+     ]
+    }
+   },
+   "table": [
+    {
+     "caption": "Clarion Housing Group Limited: CH02 stage one, compared with all landlords",
+     "rows": [
+      {
+       "year": "2024/25",
+       "Result": "30.0%",
+       "Change": "–",
+       "Quarter": "Bottom quarter",
+       "Middle of group": "89.9%",
+       "Landlords": "355",
+       "Sector median": "89.9%"
+      },
+      {
+       "year": "2025/26",
+       "Result": "40.4%",
+       "Change": "▲ up 10.4 points",
+       "Quarter": "Bottom quarter",
+       "Middle of group": "93.8%",
+       "Landlords": "351",
+       "Sector median": "93.8%"
+      }
+     ]
+    },
+    {
+     "caption": "Clarion Housing Group Limited: CH02 stage two, compared with all landlords",
+     "rows": [
+      {
+       "year": "2024/25",
+       "Result": "48.5%",
+       "Change": "–",
+       "Quarter": "Bottom quarter",
+       "Middle of group": "88.9%",
+       "Landlords": "356",
+       "Sector median": "88.9%"
+      },
+      {
+       "year": "2025/26",
+       "Result": "66.4%",
+       "Change": "▲ up 17.9 points",
+       "Quarter": "Bottom quarter",
+       "Middle of group": "93.2%",
+       "Landlords": "351",
+       "Sector median": "93.2%"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "landlord": "L4172",
+   "measure": "CH01",
+   "year": "2025-26",
+   "previous_year": "2024-25",
+   "by_compare": {
+    "all": {
+     "name": "all landlords",
+     "compared": 356,
+     "bottom": [
+      {
+       "m": "BS03",
+       "k": "BS03",
+       "v": 96.5,
+       "prev": 90,
+       "n": 348,
+       "med": 100,
+       "q": 0,
+       "d": 6.5,
+       "change": "up 6.5 percentage points"
+      },
+      {
+       "m": "BS04",
+       "k": "BS04",
+       "v": 95,
+       "prev": 97.5,
+       "n": 353,
+       "med": 100,
+       "q": 0,
+       "d": -2.5,
+       "change": "down 2.5 percentage points"
+      },
+      {
+       "m": "BS02",
+       "k": "BS02",
+       "v": 97.7,
+       "prev": 99.3,
+       "n": 356,
+       "med": 100,
+       "q": 0,
+       "d": -1.6,
+       "change": "down 1.6 percentage points"
+      },
+      {
+       "m": "BS01",
+       "k": "BS01",
+       "v": 99,
+       "prev": 99.9,
+       "n": 355,
+       "med": 99.9,
+       "q": 0,
+       "d": -0.9,
+       "change": "down 0.9 percentage points"
+      },
+      {
+       "m": "BS05",
+       "k": "BS05",
+       "v": 96.9,
+       "prev": 96.7,
+       "n": 349,
+       "med": 100,
+       "q": 0,
+       "d": 0.2,
+       "change": "up 0.2 percentage points"
+      }
+     ],
+     "fell": [
+      {
+       "m": "TP09",
+       "k": "TP09",
+       "v": 36.6,
+       "prev": 41.3,
+       "n": 351,
+       "med": 37.4,
+       "q": 1,
+       "d": -4.7,
+       "change": "down 4.7 percentage points"
+      }
+     ],
+     "moved": [
+      {
+       "m": "CH01",
+       "k": "CH01.1",
+       "v": 90.7,
+       "prev": 69.9,
+       "n": 351,
+       "med": 56.8,
+       "q": null,
+       "d": 20.8,
+       "change": "up 20.8 per 1,000 homes (30%)"
+      },
+      {
+       "m": "CH01",
+       "k": "CH01.2",
+       "v": 32,
+       "prev": 20.4,
+       "n": 351,
+       "med": 12,
+       "q": null,
+       "d": 11.6,
+       "change": "up 11.6 per 1,000 homes (57%)"
+      },
+      {
+       "m": "NM01",
+       "k": "NM01.1",
+       "v": 31.5,
+       "prev": 55.6,
+       "n": 356,
+       "med": 35.7,
+       "q": null,
+       "d": -24.1,
+       "change": "down 24.1 per 1,000 homes (43%)"
+      },
+      {
+       "m": "NM01",
+       "k": "NM01.2",
+       "v": 0.9,
+       "prev": 1.3,
+       "n": 356,
+       "med": 0.7,
+       "q": null,
+       "d": -0.4,
+       "change": "down 0.4 per 1,000 homes (31%)"
+      }
+     ]
+    },
+    "size": {
+     "name": "landlords with >40,000 homes",
+     "compared": 19,
+     "bottom": [
+      {
+       "m": "BS03",
+       "k": "BS03",
+       "v": 96.5,
+       "prev": 90,
+       "n": 19,
+       "med": 99.7,
+       "q": 0,
+       "d": 6.5,
+       "change": "up 6.5 percentage points"
+      },
+      {
+       "m": "BS04",
+       "k": "BS04",
+       "v": 95,
+       "prev": 97.5,
+       "n": 19,
+       "med": 99.9,
+       "q": 0,
+       "d": -2.5,
+       "change": "down 2.5 percentage points"
+      },
+      {
+       "m": "BS01",
+       "k": "BS01",
+       "v": 99,
+       "prev": 99.9,
+       "n": 19,
+       "med": 99.8,
+       "q": 0,
+       "d": -0.9,
+       "change": "down 0.9 percentage points"
+      },
+      {
+       "m": "BS02",
+       "k": "BS02",
+       "v": 97.7,
+       "prev": 99.3,
+       "n": 19,
+       "med": 99.4,
+       "q": 0,
+       "d": -1.6,
+       "change": "down 1.6 percentage points"
+      },
+      {
+       "m": "BS05",
+       "k": "BS05",
+       "v": 96.9,
+       "prev": 96.7,
+       "n": 19,
+       "med": 99.1,
+       "q": 0,
+       "d": 0.2,
+       "change": "up 0.2 percentage points"
+      }
+     ],
+     "fell": [
+      {
+       "m": "TP09",
+       "k": "TP09",
+       "v": 36.6,
+       "prev": 41.3,
+       "n": 19,
+       "med": 30.4,
+       "q": 3,
+       "d": -4.7,
+       "change": "down 4.7 percentage points"
+      }
+     ],
+     "moved": [
+      {
+       "m": "CH01",
+       "k": "CH01.1",
+       "v": 90.7,
+       "prev": 69.9,
+       "n": 19,
+       "med": 79.4,
+       "q": null,
+       "d": 20.8,
+       "change": "up 20.8 per 1,000 homes (30%)"
+      },
+      {
+       "m": "CH01",
+       "k": "CH01.2",
+       "v": 32,
+       "prev": 20.4,
+       "n": 19,
+       "med": 23.7,
+       "q": null,
+       "d": 11.6,
+       "change": "up 11.6 per 1,000 homes (57%)"
+      },
+      {
+       "m": "NM01",
+       "k": "NM01.1",
+       "v": 31.5,
+       "prev": 55.6,
+       "n": 19,
+       "med": 44.7,
+       "q": null,
+       "d": -24.1,
+       "change": "down 24.1 per 1,000 homes (43%)"
+      },
+      {
+       "m": "NM01",
+       "k": "NM01.2",
+       "v": 0.9,
+       "prev": 1.3,
+       "n": 19,
+       "med": 0.9,
+       "q": null,
+       "d": -0.4,
+       "change": "down 0.4 per 1,000 homes (31%)"
+      }
+     ]
+    },
+    "type": {
+     "name": "other housing associations",
+     "compared": 196,
+     "bottom": [
+      {
+       "m": "BS04",
+       "k": "BS04",
+       "v": 95,
+       "prev": 97.5,
+       "n": 193,
+       "med": 100,
+       "q": 0,
+       "d": -2.5,
+       "change": "down 2.5 percentage points"
+      },
+      {
+       "m": "BS02",
+       "k": "BS02",
+       "v": 97.7,
+       "prev": 99.3,
+       "n": 196,
+       "med": 100,
+       "q": 0,
+       "d": -1.6,
+       "change": "down 1.6 percentage points"
+      },
+      {
+       "m": "BS01",
+       "k": "BS01",
+       "v": 99,
+       "prev": 99.9,
+       "n": 195,
+       "med": 100,
+       "q": 0,
+       "d": -0.9,
+       "change": "down 0.9 percentage points"
+      },
+      {
+       "m": "BS03",
+       "k": "BS03",
+       "v": 96.5,
+       "prev": 90,
+       "n": 188,
+       "med": 100,
+       "q": 0,
+       "d": 6.5,
+       "change": "up 6.5 percentage points"
+      },
+      {
+       "m": "BS05",
+       "k": "BS05",
+       "v": 96.9,
+       "prev": 96.7,
+       "n": 191,
+       "med": 100,
+       "q": 0,
+       "d": 0.2,
+       "change": "up 0.2 percentage points"
+      }
+     ],
+     "fell": [
+      {
+       "m": "TP09",
+       "k": "TP09",
+       "v": 36.6,
+       "prev": 41.3,
+       "n": 191,
+       "med": 41.7,
+       "q": 1,
+       "d": -4.7,
+       "change": "down 4.7 percentage points"
+      }
+     ],
+     "moved": [
+      {
+       "m": "CH01",
+       "k": "CH01.1",
+       "v": 90.7,
+       "prev": 69.9,
+       "n": 191,
+       "med": 61.1,
+       "q": null,
+       "d": 20.8,
+       "change": "up 20.8 per 1,000 homes (30%)"
+      },
+      {
+       "m": "CH01",
+       "k": "CH01.2",
+       "v": 32,
+       "prev": 20.4,
+       "n": 191,
+       "med": 12.9,
+       "q": null,
+       "d": 11.6,
+       "change": "up 11.6 per 1,000 homes (57%)"
+      },
+      {
+       "m": "NM01",
+       "k": "NM01.1",
+       "v": 31.5,
+       "prev": 55.6,
+       "n": 196,
+       "med": 34.9,
+       "q": null,
+       "d": -24.1,
+       "change": "down 24.1 per 1,000 homes (43%)"
+      },
+      {
+       "m": "NM01",
+       "k": "NM01.2",
+       "v": 0.9,
+       "prev": 1.3,
+       "n": 196,
+       "med": 0.8,
+       "q": null,
+       "d": -0.4,
+       "change": "down 0.4 per 1,000 homes (31%)"
+      }
+     ]
+    }
+   },
+   "table": [
+    {
+     "caption": "Abri Group Limited: CH01 stage one, compared with all landlords",
+     "rows": [
+      {
+       "year": "2024/25",
+       "Result": "69.9 per 1,000",
+       "Change": "–",
+       "Quarter": "Not rated",
+       "Middle of group": "53.9 per 1,000",
+       "Landlords": "356",
+       "Sector median": "53.9 per 1,000"
+      },
+      {
+       "year": "2025/26",
+       "Result": "90.7 per 1,000",
+       "Change": "▲ up 20.8 per 1,000",
+       "Quarter": "Not rated",
+       "Middle of group": "56.8 per 1,000",
+       "Landlords": "351",
+       "Sector median": "56.8 per 1,000"
+      }
+     ]
+    },
+    {
+     "caption": "Abri Group Limited: CH01 stage two, compared with all landlords",
+     "rows": [
+      {
+       "year": "2024/25",
+       "Result": "20.4 per 1,000",
+       "Change": "–",
+       "Quarter": "Not rated",
+       "Middle of group": "8.4 per 1,000",
+       "Landlords": "356",
+       "Sector median": "8.4 per 1,000"
+      },
+      {
+       "year": "2025/26",
+       "Result": "32.0 per 1,000",
+       "Change": "▲ up 11.6 per 1,000",
+       "Quarter": "Not rated",
+       "Middle of group": "12.0 per 1,000",
+       "Landlords": "351",
+       "Sector median": "12.0 per 1,000"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "landlord": "L3713",
+   "measure": "TP01",
+   "year": "2025-26",
+   "previous_year": "2024-25",
+   "by_compare": {
+    "all": {
+     "name": "all landlords",
+     "compared": 356,
+     "bottom": [
+      {
+       "m": "CH02",
+       "k": "CH02.1",
+       "v": 78.3,
+       "prev": 81.1,
+       "n": 351,
+       "med": 93.8,
+       "q": 0,
+       "d": -2.8,
+       "change": "down 2.8 percentage points"
+      }
+     ],
+     "fell": [
+      {
+       "m": "CH02",
+       "k": "CH02.2",
+       "v": 87.5,
+       "prev": 100,
+       "n": 351,
+       "med": 93.2,
+       "q": 1,
+       "d": -12.5,
+       "change": "down 12.5 percentage points"
+      },
+      {
+       "m": "TP07",
+       "k": "TP07",
+       "v": 84.2,
+       "prev": 94.8,
+       "n": 351,
+       "med": 73.6,
+       "q": 3,
+       "d": -10.6,
+       "change": "down 10.6 percentage points"
+      },
+      {
+       "m": "TP11",
+       "k": "TP11",
+       "v": 74.2,
+       "prev": 84.7,
+       "n": 351,
+       "med": 67,
+       "q": 3,
+       "d": -10.5,
+       "change": "down 10.5 percentage points"
+      },
+      {
+       "m": "TP12",
+       "k": "TP12",
+       "v": 73.3,
+       "prev": 80.1,
+       "n": 351,
+       "med": 60.8,
+       "q": 3,
+       "d": -6.8,
+       "change": "down 6.8 percentage points"
+      },
+      {
+       "m": "TP06",
+       "k": "TP06",
+       "v": 80.1,
+       "prev": 83.5,
+       "n": 351,
+       "med": 63.8,
+       "q": 3,
+       "d": -3.4,
+       "change": "down 3.4 percentage points"
+      }
+     ],
+     "moved": [
+      {
+       "m": "CH01",
+       "k": "CH01.1",
+       "v": 41.7,
+       "prev": 67,
+       "n": 351,
+       "med": 56.8,
+       "q": null,
+       "d": -25.3,
+       "change": "down 25.3 per 1,000 homes (38%)"
+      },
+      {
+       "m": "CH01",
+       "k": "CH01.2",
+       "v": 7.2,
+       "prev": 6.3,
+       "n": 351,
+       "med": 12,
+       "q": null,
+       "d": 0.9,
+       "change": "up 0.9 per 1,000 homes (14%)"
+      },
+      {
+       "m": "NM01",
+       "k": "NM01.2",
+       "v": 0.9,
+       "prev": 1.8,
+       "n": 356,
+       "med": 0.7,
+       "q": null,
+       "d": -0.9,
+       "change": "down 0.9 per 1,000 homes (50%)"
+      }
+     ]
+    },
+    "size": {
+     "name": "landlords with <5,000 homes",
+     "compared": 127,
+     "bottom": [
+      {
+       "m": "CH02",
+       "k": "CH02.1",
+       "v": 78.3,
+       "prev": 81.1,
+       "n": 123,
+       "med": 94.1,
+       "q": 0,
+       "d": -2.8,
+       "change": "down 2.8 percentage points"
+      }
+     ],
+     "fell": [
+      {
+       "m": "CH02",
+       "k": "CH02.2",
+       "v": 87.5,
+       "prev": 100,
+       "n": 123,
+       "med": 96.6,
+       "q": 1,
+       "d": -12.5,
+       "change": "down 12.5 percentage points"
+      },
+      {
+       "m": "TP07",
+       "k": "TP07",
+       "v": 84.2,
+       "prev": 94.8,
+       "n": 123,
+       "med": 75.8,
+       "q": 3,
+       "d": -10.6,
+       "change": "down 10.6 percentage points"
+      },
+      {
+       "m": "TP11",
+       "k": "TP11",
+       "v": 74.2,
+       "prev": 84.7,
+       "n": 123,
+       "med": 67.8,
+       "q": 2,
+       "d": -10.5,
+       "change": "down 10.5 percentage points"
+      },
+      {
+       "m": "TP12",
+       "k": "TP12",
+       "v": 73.3,
+       "prev": 80.1,
+       "n": 123,
+       "med": 61.2,
+       "q": 3,
+       "d": -6.8,
+       "change": "down 6.8 percentage points"
+      },
+      {
+       "m": "TP06",
+       "k": "TP06",
+       "v": 80.1,
+       "prev": 83.5,
+       "n": 123,
+       "med": 66.9,
+       "q": 3,
+       "d": -3.4,
+       "change": "down 3.4 percentage points"
+      }
+     ],
+     "moved": [
+      {
+       "m": "CH01",
+       "k": "CH01.1",
+       "v": 41.7,
+       "prev": 67,
+       "n": 123,
+       "med": 52.6,
+       "q": null,
+       "d": -25.3,
+       "change": "down 25.3 per 1,000 homes (38%)"
+      },
+      {
+       "m": "CH01",
+       "k": "CH01.2",
+       "v": 7.2,
+       "prev": 6.3,
+       "n": 123,
+       "med": 10,
+       "q": null,
+       "d": 0.9,
+       "change": "up 0.9 per 1,000 homes (14%)"
+      },
+      {
+       "m": "NM01",
+       "k": "NM01.2",
+       "v": 0.9,
+       "prev": 1.8,
+       "n": 127,
+       "med": 0.6,
+       "q": null,
+       "d": -0.9,
+       "change": "down 0.9 per 1,000 homes (50%)"
+      }
+     ]
+    },
+    "type": {
+     "name": "other housing associations",
+     "compared": 196,
+     "bottom": [
+      {
+       "m": "CH02",
+       "k": "CH02.1",
+       "v": 78.3,
+       "prev": 81.1,
+       "n": 191,
+       "med": 96.1,
+       "q": 0,
+       "d": -2.8,
+       "change": "down 2.8 percentage points"
+      }
+     ],
+     "fell": [
+      {
+       "m": "CH02",
+       "k": "CH02.2",
+       "v": 87.5,
+       "prev": 100,
+       "n": 191,
+       "med": 96.2,
+       "q": 1,
+       "d": -12.5,
+       "change": "down 12.5 percentage points"
+      },
+      {
+       "m": "TP07",
+       "k": "TP07",
+       "v": 84.2,
+       "prev": 94.8,
+       "n": 191,
+       "med": 77.3,
+       "q": 3,
+       "d": -10.6,
+       "change": "down 10.6 percentage points"
+      },
+      {
+       "m": "TP11",
+       "k": "TP11",
+       "v": 74.2,
+       "prev": 84.7,
+       "n": 191,
+       "med": 69.7,
+       "q": 2,
+       "d": -10.5,
+       "change": "down 10.5 percentage points"
+      },
+      {
+       "m": "TP12",
+       "k": "TP12",
+       "v": 73.3,
+       "prev": 80.1,
+       "n": 191,
+       "med": 64,
+       "q": 3,
+       "d": -6.8,
+       "change": "down 6.8 percentage points"
+      },
+      {
+       "m": "TP06",
+       "k": "TP06",
+       "v": 80.1,
+       "prev": 83.5,
+       "n": 191,
+       "med": 68.8,
+       "q": 3,
+       "d": -3.4,
+       "change": "down 3.4 percentage points"
+      }
+     ],
+     "moved": [
+      {
+       "m": "CH01",
+       "k": "CH01.1",
+       "v": 41.7,
+       "prev": 67,
+       "n": 191,
+       "med": 61.1,
+       "q": null,
+       "d": -25.3,
+       "change": "down 25.3 per 1,000 homes (38%)"
+      },
+      {
+       "m": "CH01",
+       "k": "CH01.2",
+       "v": 7.2,
+       "prev": 6.3,
+       "n": 191,
+       "med": 12.9,
+       "q": null,
+       "d": 0.9,
+       "change": "up 0.9 per 1,000 homes (14%)"
+      },
+      {
+       "m": "NM01",
+       "k": "NM01.2",
+       "v": 0.9,
+       "prev": 1.8,
+       "n": 196,
+       "med": 0.8,
+       "q": null,
+       "d": -0.9,
+       "change": "down 0.9 per 1,000 homes (50%)"
+      }
+     ]
+    }
+   },
+   "table": [
+    {
+     "caption": "Arawak Walton Housing Association Limited: TP01, compared with all landlords",
+     "rows": [
+      {
+       "year": "2024/25",
+       "Result": "84.3%",
+       "Change": "–",
+       "Quarter": "Top quarter",
+       "Middle of group": "71.8%",
+       "Landlords": "355",
+       "Sector median": "71.8%"
+      },
+      {
+       "year": "2025/26",
+       "Result": "87.0%",
+       "Change": "▲ up 2.7 points",
+       "Quarter": "Top quarter",
+       "Middle of group": "74.2%",
+       "Landlords": "351",
+       "Sector median": "74.2%"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "landlord": "4873",
+   "measure": "NM01",
+   "year": "2025-26",
+   "previous_year": "2024-25",
+   "by_compare": {
+    "all": {
+     "name": "all landlords",
+     "compared": 356,
+     "bottom": [],
+     "fell": [],
+     "moved": [
+      {
+       "m": "CH01",
+       "k": "CH01.1",
+       "v": 49.3,
+       "prev": 47.8,
+       "n": 351,
+       "med": 56.8,
+       "q": null,
+       "d": 1.5,
+       "change": "up 1.5 per 1,000 homes (3%)"
+      },
+      {
+       "m": "CH01",
+       "k": "CH01.2",
+       "v": 11.6,
+       "prev": 10.1,
+       "n": 351,
+       "med": 12,
+       "q": null,
+       "d": 1.5,
+       "change": "up 1.5 per 1,000 homes (15%)"
+      },
+      {
+       "m": "NM01",
+       "k": "NM01.1",
+       "v": 28.5,
+       "prev": 25.7,
+       "n": 356,
+       "med": 35.7,
+       "q": null,
+       "d": 2.8,
+       "change": "up 2.8 per 1,000 homes (11%)"
+      },
+      {
+       "m": "NM01",
+       "k": "NM01.2",
+       "v": 0.9,
+       "prev": 0.1,
+       "n": 356,
+       "med": 0.7,
+       "q": null,
+       "d": 0.8,
+       "change": "up 0.8 per 1,000 homes (800%)"
+      }
+     ]
+    },
+    "size": {
+     "name": "landlords with Not applicable homes",
+     "compared": 1,
+     "bottom": [],
+     "fell": [],
+     "moved": [
+      {
+       "m": "CH01",
+       "k": "CH01.1",
+       "v": 49.3,
+       "prev": 47.8,
+       "n": 1,
+       "med": 49.3,
+       "q": null,
+       "d": 1.5,
+       "change": "up 1.5 per 1,000 homes (3%)"
+      },
+      {
+       "m": "CH01",
+       "k": "CH01.2",
+       "v": 11.6,
+       "prev": 10.1,
+       "n": 1,
+       "med": 11.6,
+       "q": null,
+       "d": 1.5,
+       "change": "up 1.5 per 1,000 homes (15%)"
+      },
+      {
+       "m": "NM01",
+       "k": "NM01.1",
+       "v": 28.5,
+       "prev": 25.7,
+       "n": 1,
+       "med": 28.5,
+       "q": null,
+       "d": 2.8,
+       "change": "up 2.8 per 1,000 homes (11%)"
+      },
+      {
+       "m": "NM01",
+       "k": "NM01.2",
+       "v": 0.9,
+       "prev": 0.1,
+       "n": 1,
+       "med": 0.9,
+       "q": null,
+       "d": 0.8,
+       "change": "up 0.8 per 1,000 homes (800%)"
+      }
+     ]
+    },
+    "type": {
+     "name": "other housing associations",
+     "compared": 196,
+     "bottom": [],
+     "fell": [],
+     "moved": [
+      {
+       "m": "CH01",
+       "k": "CH01.1",
+       "v": 49.3,
+       "prev": 47.8,
+       "n": 191,
+       "med": 61.1,
+       "q": null,
+       "d": 1.5,
+       "change": "up 1.5 per 1,000 homes (3%)"
+      },
+      {
+       "m": "CH01",
+       "k": "CH01.2",
+       "v": 11.6,
+       "prev": 10.1,
+       "n": 191,
+       "med": 12.9,
+       "q": null,
+       "d": 1.5,
+       "change": "up 1.5 per 1,000 homes (15%)"
+      },
+      {
+       "m": "NM01",
+       "k": "NM01.1",
+       "v": 28.5,
+       "prev": 25.7,
+       "n": 196,
+       "med": 34.9,
+       "q": null,
+       "d": 2.8,
+       "change": "up 2.8 per 1,000 homes (11%)"
+      },
+      {
+       "m": "NM01",
+       "k": "NM01.2",
+       "v": 0.9,
+       "prev": 0.1,
+       "n": 196,
+       "med": 0.8,
+       "q": null,
+       "d": 0.8,
+       "change": "up 0.8 per 1,000 homes (800%)"
+      }
+     ]
+    }
+   },
+   "table": [
+    {
+     "caption": "LiveWest Homes Limited: NM01 all ASB, compared with all landlords",
+     "rows": [
+      {
+       "year": "2024/25",
+       "Result": "25.7 per 1,000",
+       "Change": "–",
+       "Quarter": "Not rated",
+       "Middle of group": "36.0 per 1,000",
+       "Landlords": "359",
+       "Sector median": "36.0 per 1,000"
+      },
+      {
+       "year": "2025/26",
+       "Result": "28.5 per 1,000",
+       "Change": "▲ up 2.8 per 1,000",
+       "Quarter": "Not rated",
+       "Middle of group": "35.7 per 1,000",
+       "Landlords": "356",
+       "Sector median": "35.7 per 1,000"
+      }
+     ]
+    },
+    {
+     "caption": "LiveWest Homes Limited: NM01 hate incidents, compared with all landlords",
+     "rows": [
+      {
+       "year": "2024/25",
+       "Result": "0.1 per 1,000",
+       "Change": "–",
+       "Quarter": "Not rated",
+       "Middle of group": "0.7 per 1,000",
+       "Landlords": "359",
+       "Sector median": "0.7 per 1,000"
+      },
+      {
+       "year": "2025/26",
+       "Result": "0.9 per 1,000",
+       "Change": "▲ up 0.8 per 1,000",
+       "Quarter": "Not rated",
+       "Middle of group": "0.7 per 1,000",
+       "Landlords": "356",
+       "Sector median": "0.7 per 1,000"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "landlord": "45UB",
+   "measure": "RP02",
+   "year": "2025-26",
+   "previous_year": "2024-25",
+   "by_compare": {
+    "all": {
+     "name": "all landlords",
+     "compared": 356,
+     "bottom": [
+      {
+       "m": "RP02",
+       "k": "RP02.2",
+       "v": 64.0999999999999,
+       "prev": 60.7,
+       "n": 350,
+       "med": 96.15,
+       "q": 0,
+       "d": 3.4,
+       "change": "up 3.4 percentage points"
+      },
+      {
+       "m": "BS05",
+       "k": "BS05",
+       "v": 77.8,
+       "prev": 100,
+       "n": 349,
+       "med": 100,
+       "q": 0,
+       "d": -22.2,
+       "change": "down 22.2 percentage points"
+      },
+      {
+       "m": "BS03",
+       "k": "BS03",
+       "v": 48.9,
+       "prev": 47.6,
+       "n": 348,
+       "med": 100,
+       "q": 0,
+       "d": 1.3,
+       "change": "up 1.3 percentage points"
+      },
+      {
+       "m": "CH02",
+       "k": "CH02.1",
+       "v": 41,
+       "prev": 24.6,
+       "n": 351,
+       "med": 93.8,
+       "q": 0,
+       "d": 16.4,
+       "change": "up 16.4 percentage points"
+      },
+      {
+       "m": "TP11",
+       "k": "TP11",
+       "v": 46.7,
+       "prev": 45.4,
+       "n": 351,
+       "med": 67,
+       "q": 0,
+       "d": 1.3,
+       "change": "up 1.3 percentage points"
+      },
+      {
+       "m": "TP07",
+       "k": "TP07",
+       "v": 56.3,
+       "prev": 44.1,
+       "n": 351,
+       "med": 73.6,
+       "q": 0,
+       "d": 12.2,
+       "change": "up 12.2 percentage points"
+      },
+      {
+       "m": "TP05",
+       "k": "TP05",
+       "v": 63,
+       "prev": 59.5,
+       "n": 351,
+       "med": 79.3,
+       "q": 0,
+       "d": 3.5,
+       "change": "up 3.5 percentage points"
+      },
+      {
+       "m": "TP12",
+       "k": "TP12",
+       "v": 46.6,
+       "prev": 41.8,
+       "n": 351,
+       "med": 60.8,
+       "q": 0,
+       "d": 4.8,
+       "change": "up 4.8 percentage points"
+      },
+      {
+       "m": "TP08",
+       "k": "TP08",
+       "v": 64,
+       "prev": 59.7,
+       "n": 351,
+       "med": 79.3,
+       "q": 0,
+       "d": 4.3,
+       "change": "up 4.3 percentage points"
+      },
+      {
+       "m": "TP10",
+       "k": "TP10",
+       "v": 55.9,
+       "prev": 46.2,
+       "n": 351,
+       "med": 69.5,
+       "q": 0,
+       "d": 9.7,
+       "change": "up 9.7 percentage points"
+      },
+      {
+       "m": "TP06",
+       "k": "TP06",
+       "v": 48.2,
+       "prev": 39.8,
+       "n": 351,
+       "med": 63.8,
+       "q": 0,
+       "d": 8.4,
+       "change": "up 8.4 percentage points"
+      },
+      {
+       "m": "CH02",
+       "k": "CH02.2",
+       "v": 50,
+       "prev": 25.8,
+       "n": 351,
+       "med": 93.2,
+       "q": 0,
+       "d": 24.2,
+       "change": "up 24.2 percentage points"
+      },
+      {
+       "m": "TP04",
+       "k": "TP04",
+       "v": 61.9,
+       "prev": 54.1,
+       "n": 351,
+       "med": 74.4,
+       "q": 0,
+       "d": 7.8,
+       "change": "up 7.8 percentage points"
+      },
+      {
+       "m": "TP01",
+       "k": "TP01",
+       "v": 62.9,
+       "prev": 58.6,
+       "n": 351,
+       "med": 74.2,
+       "q": 0,
+       "d": 4.3,
+       "change": "up 4.3 percentage points"
+      },
+      {
+       "m": "TP09",
+       "k": "TP09",
+       "v": 28.3,
+       "prev": 17.6,
+       "n": 351,
+       "med": 37.4,
+       "q": 0,
+       "d": 10.7,
+       "change": "up 10.7 percentage points"
+      },
+      {
+       "m": "RP02",
+       "k": "RP02.1",
+       "v": 75.4,
+       "prev": null,
+       "n": 350,
+       "med": 85.3,
+       "q": 0,
+       "d": null,
+       "change": ""
+      },
+      {
+       "m": "TP03",
+       "k": "TP03",
+       "v": 66,
+       "prev": 62.9,
+       "n": 350,
+       "med": 72.9,
+       "q": 0,
+       "d": 3.1,
+       "change": "up 3.1 percentage points"
+      }
+     ],
+     "fell": [
+      {
+       "m": "BS05",
+       "k": "BS05",
+       "v": 77.8,
+       "prev": 100,
+       "n": 349,
+       "med": 100,
+       "q": 0,
+       "d": -22.2,
+       "change": "down 22.2 percentage points"
+      }
+     ],
+     "moved": [
+      {
+       "m": "CH01",
+       "k": "CH01.1",
+       "v": 69.2,
+       "prev": 68,
+       "n": 351,
+       "med": 56.8,
+       "q": null,
+       "d": 1.2,
+       "change": "up 1.2 per 1,000 homes (2%)"
+      },
+      {
+       "m": "CH01",
+       "k": "CH01.2",
+       "v": 23.2,
+       "prev": 12.3,
+       "n": 351,
+       "med": 12,
+       "q": null,
+       "d": 10.9,
+       "change": "up 10.9 per 1,000 homes (89%)"
+      },
+      {
+       "m": "NM01",
+       "k": "NM01.1",
+       "v": 16.8,
+       "prev": 18.3,
+       "n": 356,
+       "med": 35.7,
+       "q": null,
+       "d": -1.5,
+       "change": "down 1.5 per 1,000 homes (8%)"
+      },
+      {
+       "m": "NM01",
+       "k": "NM01.2",
+       "v": 1.6,
+       "prev": 0.8,
+       "n": 356,
+       "med": 0.7,
+       "q": null,
+       "d": 0.8,
+       "change": "up 0.8 per 1,000 homes (100%)"
+      }
+     ]
+    },
+    "size": {
+     "name": "landlords with <5,000 homes",
+     "compared": 127,
+     "bottom": [
+      {
+       "m": "RP02",
+       "k": "RP02.2",
+       "v": 64.0999999999999,
+       "prev": 60.7,
+       "n": 124,
+       "med": 95.35,
+       "q": 0,
+       "d": 3.4,
+       "change": "up 3.4 percentage points"
+      },
+      {
+       "m": "BS03",
+       "k": "BS03",
+       "v": 48.9,
+       "prev": 47.6,
+       "n": 121,
+       "med": 100,
+       "q": 0,
+       "d": 1.3,
+       "change": "up 1.3 percentage points"
+      },
+      {
+       "m": "BS05",
+       "k": "BS05",
+       "v": 77.8,
+       "prev": 100,
+       "n": 121,
+       "med": 100,
+       "q": 0,
+       "d": -22.2,
+       "change": "down 22.2 percentage points"
+      },
+      {
+       "m": "CH02",
+       "k": "CH02.1",
+       "v": 41,
+       "prev": 24.6,
+       "n": 123,
+       "med": 94.1,
+       "q": 0,
+       "d": 16.4,
+       "change": "up 16.4 percentage points"
+      },
+      {
+       "m": "TP07",
+       "k": "TP07",
+       "v": 56.3,
+       "prev": 44.1,
+       "n": 123,
+       "med": 75.8,
+       "q": 0,
+       "d": 12.2,
+       "change": "up 12.2 percentage points"
+      },
+      {
+       "m": "TP11",
+       "k": "TP11",
+       "v": 46.7,
+       "prev": 45.4,
+       "n": 123,
+       "med": 67.8,
+       "q": 0,
+       "d": 1.3,
+       "change": "up 1.3 percentage points"
+      },
+      {
+       "m": "CH02",
+       "k": "CH02.2",
+       "v": 50,
+       "prev": 25.8,
+       "n": 123,
+       "med": 96.6,
+       "q": 0,
+       "d": 24.2,
+       "change": "up 24.2 percentage points"
+      },
+      {
+       "m": "TP05",
+       "k": "TP05",
+       "v": 63,
+       "prev": 59.5,
+       "n": 123,
+       "med": 80.7,
+       "q": 0,
+       "d": 3.5,
+       "change": "up 3.5 percentage points"
+      },
+      {
+       "m": "TP08",
+       "k": "TP08",
+       "v": 64,
+       "prev": 59.7,
+       "n": 123,
+       "med": 80.6,
+       "q": 0,
+       "d": 4.3,
+       "change": "up 4.3 percentage points"
+      },
+      {
+       "m": "TP12",
+       "k": "TP12",
+       "v": 46.6,
+       "prev": 41.8,
+       "n": 123,
+       "med": 61.2,
+       "q": 0,
+       "d": 4.8,
+       "change": "up 4.8 percentage points"
+      },
+      {
+       "m": "TP10",
+       "k": "TP10",
+       "v": 55.9,
+       "prev": 46.2,
+       "n": 123,
+       "med": 70.9,
+       "q": 0,
+       "d": 9.7,
+       "change": "up 9.7 percentage points"
+      },
+      {
+       "m": "TP06",
+       "k": "TP06",
+       "v": 48.2,
+       "prev": 39.8,
+       "n": 123,
+       "med": 66.9,
+       "q": 0,
+       "d": 8.4,
+       "change": "up 8.4 percentage points"
+      },
+      {
+       "m": "TP04",
+       "k": "TP04",
+       "v": 61.9,
+       "prev": 54.1,
+       "n": 123,
+       "med": 76.6,
+       "q": 0,
+       "d": 7.8,
+       "change": "up 7.8 percentage points"
+      },
+      {
+       "m": "TP01",
+       "k": "TP01",
+       "v": 62.9,
+       "prev": 58.6,
+       "n": 123,
+       "med": 76.1,
+       "q": 0,
+       "d": 4.3,
+       "change": "up 4.3 percentage points"
+      },
+      {
+       "m": "RP02",
+       "k": "RP02.1",
+       "v": 75.4,
+       "prev": null,
+       "n": 124,
+       "med": 86.45,
+       "q": 0,
+       "d": null,
+       "change": ""
+      },
+      {
+       "m": "TP09",
+       "k": "TP09",
+       "v": 28.3,
+       "prev": 17.6,
+       "n": 123,
+       "med": 41.1,
+       "q": 0,
+       "d": 10.7,
+       "change": "up 10.7 percentage points"
+      },
+      {
+       "m": "TP03",
+       "k": "TP03",
+       "v": 66,
+       "prev": 62.9,
+       "n": 122,
+       "med": 74.14999999999995,
+       "q": 0,
+       "d": 3.1,
+       "change": "up 3.1 percentage points"
+      }
+     ],
+     "fell": [
+      {
+       "m": "BS05",
+       "k": "BS05",
+       "v": 77.8,
+       "prev": 100,
+       "n": 121,
+       "med": 100,
+       "q": 0,
+       "d": -22.2,
+       "change": "down 22.2 percentage points"
+      }
+     ],
+     "moved": [
+      {
+       "m": "CH01",
+       "k": "CH01.1",
+       "v": 69.2,
+       "prev": 68,
+       "n": 123,
+       "med": 52.6,
+       "q": null,
+       "d": 1.2,
+       "change": "up 1.2 per 1,000 homes (2%)"
+      },
+      {
+       "m": "CH01",
+       "k": "CH01.2",
+       "v": 23.2,
+       "prev": 12.3,
+       "n": 123,
+       "med": 10,
+       "q": null,
+       "d": 10.9,
+       "change": "up 10.9 per 1,000 homes (89%)"
+      },
+      {
+       "m": "NM01",
+       "k": "NM01.1",
+       "v": 16.8,
+       "prev": 18.3,
+       "n": 127,
+       "med": 30.6,
+       "q": null,
+       "d": -1.5,
+       "change": "down 1.5 per 1,000 homes (8%)"
+      },
+      {
+       "m": "NM01",
+       "k": "NM01.2",
+       "v": 1.6,
+       "prev": 0.8,
+       "n": 127,
+       "med": 0.6,
+       "q": null,
+       "d": 0.8,
+       "change": "up 0.8 per 1,000 homes (100%)"
+      }
+     ]
+    },
+    "type": {
+     "name": "other councils",
+     "compared": 160,
+     "bottom": [
+      {
+       "m": "BS03",
+       "k": "BS03",
+       "v": 48.9,
+       "prev": 47.6,
+       "n": 160,
+       "med": 100,
+       "q": 0,
+       "d": 1.3,
+       "change": "up 1.3 percentage points"
+      },
+      {
+       "m": "RP02",
+       "k": "RP02.2",
+       "v": 64.0999999999999,
+       "prev": 60.7,
+       "n": 159,
+       "med": 95.2,
+       "q": 0,
+       "d": 3.4,
+       "change": "up 3.4 percentage points"
+      },
+      {
+       "m": "BS05",
+       "k": "BS05",
+       "v": 77.8,
+       "prev": 100,
+       "n": 158,
+       "med": 100,
+       "q": 0,
+       "d": -22.2,
+       "change": "down 22.2 percentage points"
+      },
+      {
+       "m": "CH02",
+       "k": "CH02.1",
+       "v": 41,
+       "prev": 24.6,
+       "n": 160,
+       "med": 88,
+       "q": 0,
+       "d": 16.4,
+       "change": "up 16.4 percentage points"
+      },
+      {
+       "m": "TP11",
+       "k": "TP11",
+       "v": 46.7,
+       "prev": 45.4,
+       "n": 160,
+       "med": 64.19999999999999,
+       "q": 0,
+       "d": 1.3,
+       "change": "up 1.3 percentage points"
+      },
+      {
+       "m": "TP07",
+       "k": "TP07",
+       "v": 56.3,
+       "prev": 44.1,
+       "n": 160,
+       "med": 71.4,
+       "q": 0,
+       "d": 12.2,
+       "change": "up 12.2 percentage points"
+      },
+      {
+       "m": "TP05",
+       "k": "TP05",
+       "v": 63,
+       "prev": 59.5,
+       "n": 160,
+       "med": 76.8,
+       "q": 0,
+       "d": 3.5,
+       "change": "up 3.5 percentage points"
+      },
+      {
+       "m": "TP08",
+       "k": "TP08",
+       "v": 64,
+       "prev": 59.7,
+       "n": 160,
+       "med": 76.95,
+       "q": 0,
+       "d": 4.3,
+       "change": "up 4.3 percentage points"
+      },
+      {
+       "m": "TP12",
+       "k": "TP12",
+       "v": 46.6,
+       "prev": 41.8,
+       "n": 160,
+       "med": 57.6,
+       "q": 0,
+       "d": 4.8,
+       "change": "up 4.8 percentage points"
+      },
+      {
+       "m": "TP10",
+       "k": "TP10",
+       "v": 55.9,
+       "prev": 46.2,
+       "n": 160,
+       "med": 66.2,
+       "q": 0,
+       "d": 9.7,
+       "change": "up 9.7 percentage points"
+      },
+      {
+       "m": "TP06",
+       "k": "TP06",
+       "v": 48.2,
+       "prev": 39.8,
+       "n": 160,
+       "med": 60.150000000000006,
+       "q": 0,
+       "d": 8.4,
+       "change": "up 8.4 percentage points"
+      },
+      {
+       "m": "CH02",
+       "k": "CH02.2",
+       "v": 50,
+       "prev": 25.8,
+       "n": 160,
+       "med": 86.30000000000001,
+       "q": 0,
+       "d": 24.2,
+       "change": "up 24.2 percentage points"
+      },
+      {
+       "m": "TP04",
+       "k": "TP04",
+       "v": 61.9,
+       "prev": 54.1,
+       "n": 160,
+       "med": 71.35,
+       "q": 0,
+       "d": 7.8,
+       "change": "up 7.8 percentage points"
+      },
+      {
+       "m": "TP01",
+       "k": "TP01",
+       "v": 62.9,
+       "prev": 58.6,
+       "n": 160,
+       "med": 70.6,
+       "q": 0,
+       "d": 4.3,
+       "change": "up 4.3 percentage points"
+      },
+      {
+       "m": "RP02",
+       "k": "RP02.1",
+       "v": 75.4,
+       "prev": null,
+       "n": 159,
+       "med": 85.7,
+       "q": 0,
+       "d": null,
+       "change": ""
+      }
+     ],
+     "fell": [
+      {
+       "m": "BS05",
+       "k": "BS05",
+       "v": 77.8,
+       "prev": 100,
+       "n": 158,
+       "med": 100,
+       "q": 0,
+       "d": -22.2,
+       "change": "down 22.2 percentage points"
+      }
+     ],
+     "moved": [
+      {
+       "m": "CH01",
+       "k": "CH01.1",
+       "v": 69.2,
+       "prev": 68,
+       "n": 160,
+       "med": 51.75,
+       "q": null,
+       "d": 1.2,
+       "change": "up 1.2 per 1,000 homes (2%)"
+      },
+      {
+       "m": "CH01",
+       "k": "CH01.2",
+       "v": 23.2,
+       "prev": 12.3,
+       "n": 160,
+       "med": 10.75,
+       "q": null,
+       "d": 10.9,
+       "change": "up 10.9 per 1,000 homes (89%)"
+      },
+      {
+       "m": "NM01",
+       "k": "NM01.1",
+       "v": 16.8,
+       "prev": 18.3,
+       "n": 160,
+       "med": 37.3,
+       "q": null,
+       "d": -1.5,
+       "change": "down 1.5 per 1,000 homes (8%)"
+      },
+      {
+       "m": "NM01",
+       "k": "NM01.2",
+       "v": 1.6,
+       "prev": 0.8,
+       "n": 160,
+       "med": 0.6,
+       "q": null,
+       "d": 0.8,
+       "change": "up 0.8 per 1,000 homes (100%)"
+      }
+     ]
+    }
+   },
+   "table": [
+    {
+     "caption": "Adur District Council: RP02 non-emergency, compared with all landlords",
+     "rows": [
+      {
+       "year": "2025/26",
+       "Result": "75.4%",
+       "Change": "–",
+       "Quarter": "Bottom quarter",
+       "Middle of group": "85.3%",
+       "Landlords": "350",
+       "Sector median": "85.3%"
+      }
+     ]
+    },
+    {
+     "caption": "Adur District Council: RP02 emergency, compared with all landlords",
+     "rows": [
+      {
+       "year": "2024/25",
+       "Result": "60.7%",
+       "Change": "–",
+       "Quarter": "Bottom quarter",
+       "Middle of group": "94.9%",
+       "Landlords": "355",
+       "Sector median": "94.9%"
+      },
+      {
+       "year": "2025/26",
+       "Result": "64.1%",
+       "Change": "▲ up 3.4 points",
+       "Quarter": "Bottom quarter",
+       "Middle of group": "96.2%",
+       "Landlords": "350",
+       "Sector median": "96.2%"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "landlord": "37UB",
+   "measure": "RP01",
+   "year": "2025-26",
+   "previous_year": "2024-25",
+   "by_compare": {
+    "all": {
+     "name": "all landlords",
+     "compared": 356,
+     "bottom": [
+      {
+       "m": "BS04",
+       "k": "BS04",
+       "v": 98.3,
+       "prev": 94.9,
+       "n": 353,
+       "med": 100,
+       "q": 0,
+       "d": 3.4,
+       "change": "up 3.4 percentage points"
+      }
+     ],
+     "fell": [
+      {
+       "m": "TP06",
+       "k": "TP06",
+       "v": 66.6,
+       "prev": 70.7,
+       "n": 351,
+       "med": 63.8,
+       "q": 2,
+       "d": -4.1,
+       "change": "down 4.1 percentage points"
+      }
+     ],
+     "moved": [
+      {
+       "m": "CH01",
+       "k": "CH01.1",
+       "v": 21.2,
+       "prev": 14.4,
+       "n": 351,
+       "med": 56.8,
+       "q": null,
+       "d": 6.8,
+       "change": "up 6.8 per 1,000 homes (47%)"
+      },
+      {
+       "m": "CH01",
+       "k": "CH01.2",
+       "v": 4.7,
+       "prev": 2.9,
+       "n": 351,
+       "med": 12,
+       "q": null,
+       "d": 1.8,
+       "change": "up 1.8 per 1,000 homes (62%)"
+      },
+      {
+       "m": "NM01",
+       "k": "NM01.1",
+       "v": 45,
+       "prev": 43.4,
+       "n": 356,
+       "med": 35.7,
+       "q": null,
+       "d": 1.6,
+       "change": "up 1.6 per 1,000 homes (4%)"
+      },
+      {
+       "m": "NM01",
+       "k": "NM01.2",
+       "v": 1.1,
+       "prev": 0.8,
+       "n": 356,
+       "med": 0.7,
+       "q": null,
+       "d": 0.3,
+       "change": "up 0.3 per 1,000 homes (38%)"
+      }
+     ]
+    },
+    "size": {
+     "name": "landlords with 5,000-40,000 homes",
+     "compared": 209,
+     "bottom": [
+      {
+       "m": "BS04",
+       "k": "BS04",
+       "v": 98.3,
+       "prev": 94.9,
+       "n": 208,
+       "med": 100,
+       "q": 0,
+       "d": 3.4,
+       "change": "up 3.4 percentage points"
+      }
+     ],
+     "fell": [
+      {
+       "m": "TP06",
+       "k": "TP06",
+       "v": 66.6,
+       "prev": 70.7,
+       "n": 208,
+       "med": 63.1,
+       "q": 2,
+       "d": -4.1,
+       "change": "down 4.1 percentage points"
+      }
+     ],
+     "moved": [
+      {
+       "m": "CH01",
+       "k": "CH01.1",
+       "v": 21.2,
+       "prev": 14.4,
+       "n": 208,
+       "med": 57.05,
+       "q": null,
+       "d": 6.8,
+       "change": "up 6.8 per 1,000 homes (47%)"
+      },
+      {
+       "m": "CH01",
+       "k": "CH01.2",
+       "v": 4.7,
+       "prev": 2.9,
+       "n": 208,
+       "med": 12.25,
+       "q": null,
+       "d": 1.8,
+       "change": "up 1.8 per 1,000 homes (62%)"
+      },
+      {
+       "m": "NM01",
+       "k": "NM01.1",
+       "v": 45,
+       "prev": 43.4,
+       "n": 209,
+       "med": 38.9,
+       "q": null,
+       "d": 1.6,
+       "change": "up 1.6 per 1,000 homes (4%)"
+      },
+      {
+       "m": "NM01",
+       "k": "NM01.2",
+       "v": 1.1,
+       "prev": 0.8,
+       "n": 209,
+       "med": 0.7,
+       "q": null,
+       "d": 0.3,
+       "change": "up 0.3 per 1,000 homes (38%)"
+      }
+     ]
+    },
+    "type": {
+     "name": "other councils",
+     "compared": 160,
+     "bottom": [
+      {
+       "m": "BS04",
+       "k": "BS04",
+       "v": 98.3,
+       "prev": 94.9,
+       "n": 160,
+       "med": 100,
+       "q": 0,
+       "d": 3.4,
+       "change": "up 3.4 percentage points"
+      }
+     ],
+     "fell": [
+      {
+       "m": "TP06",
+       "k": "TP06",
+       "v": 66.6,
+       "prev": 70.7,
+       "n": 160,
+       "med": 60.150000000000006,
+       "q": 3,
+       "d": -4.1,
+       "change": "down 4.1 percentage points"
+      }
+     ],
+     "moved": [
+      {
+       "m": "CH01",
+       "k": "CH01.1",
+       "v": 21.2,
+       "prev": 14.4,
+       "n": 160,
+       "med": 51.75,
+       "q": null,
+       "d": 6.8,
+       "change": "up 6.8 per 1,000 homes (47%)"
+      },
+      {
+       "m": "CH01",
+       "k": "CH01.2",
+       "v": 4.7,
+       "prev": 2.9,
+       "n": 160,
+       "med": 10.75,
+       "q": null,
+       "d": 1.8,
+       "change": "up 1.8 per 1,000 homes (62%)"
+      },
+      {
+       "m": "NM01",
+       "k": "NM01.1",
+       "v": 45,
+       "prev": 43.4,
+       "n": 160,
+       "med": 37.3,
+       "q": null,
+       "d": 1.6,
+       "change": "up 1.6 per 1,000 homes (4%)"
+      },
+      {
+       "m": "NM01",
+       "k": "NM01.2",
+       "v": 1.1,
+       "prev": 0.8,
+       "n": 160,
+       "med": 0.6,
+       "q": null,
+       "d": 0.3,
+       "change": "up 0.3 per 1,000 homes (38%)"
+      }
+     ]
+    }
+   },
+   "table": [
+    {
+     "caption": "Ashfield District Council: RP01, compared with all landlords",
+     "rows": [
+      {
+       "year": "2024/25",
+       "Result": "2.3%",
+       "Change": "–",
+       "Quarter": "Lower middle",
+       "Middle of group": "0.5%",
+       "Landlords": "355",
+       "Sector median": "0.5%"
+      },
+      {
+       "year": "2025/26",
+       "Result": "0.2%",
+       "Change": "▼ down 2.1 points",
+       "Quarter": "Upper middle",
+       "Middle of group": "0.6%",
+       "Landlords": "350",
+       "Sector median": "0.6%"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "landlord": "00CN",
+   "measure": "BS01",
+   "year": "2025-26",
+   "previous_year": "2024-25",
+   "by_compare": {
+    "all": {
+     "name": "all landlords",
+     "compared": 356,
+     "bottom": [
+      {
+       "m": "RP01",
+       "k": "RP01",
+       "v": 61.7,
+       "prev": 71.8,
+       "n": 350,
+       "med": 0.55,
+       "q": 0,
+       "d": -10.1,
+       "change": "down 10.1 percentage points"
+      },
+      {
+       "m": "BS05",
+       "k": "BS05",
+       "v": 86.1,
+       "prev": 100,
+       "n": 349,
+       "med": 100,
+       "q": 0,
+       "d": -13.9,
+       "change": "down 13.9 percentage points"
+      },
+      {
+       "m": "BS02",
+       "k": "BS02",
+       "v": 97.3,
+       "prev": 99.7,
+       "n": 356,
+       "med": 100,
+       "q": 0,
+       "d": -2.4,
+       "change": "down 2.4 percentage points"
+      },
+      {
+       "m": "TP04",
+       "k": "TP04",
+       "v": 59.6,
+       "prev": 54.7,
+       "n": 351,
+       "med": 74.4,
+       "q": 0,
+       "d": 4.9,
+       "change": "up 4.9 percentage points"
+      },
+      {
+       "m": "TP07",
+       "k": "TP07",
+       "v": 60.1,
+       "prev": 59.7,
+       "n": 351,
+       "med": 73.6,
+       "q": 0,
+       "d": 0.4,
+       "change": "up 0.4 percentage points"
+      },
+      {
+       "m": "TP01",
+       "k": "TP01",
+       "v": 58.1,
+       "prev": 58.5,
+       "n": 351,
+       "med": 74.2,
+       "q": 0,
+       "d": -0.4,
+       "change": "down 0.4 percentage points"
+      },
+      {
+       "m": "TP05",
+       "k": "TP05",
+       "v": 66.2,
+       "prev": 64.1,
+       "n": 351,
+       "med": 79.3,
+       "q": 0,
+       "d": 2.1,
+       "change": "up 2.1 percentage points"
+      },
+      {
+       "m": "TP10",
+       "k": "TP10",
+       "v": 56.4,
+       "prev": 53.8,
+       "n": 351,
+       "med": 69.5,
+       "q": 0,
+       "d": 2.6,
+       "change": "up 2.6 percentage points"
+      },
+      {
+       "m": "TP08",
+       "k": "TP08",
+       "v": 68.7,
+       "prev": 69.1,
+       "n": 351,
+       "med": 79.3,
+       "q": 0,
+       "d": -0.4,
+       "change": "down 0.4 percentage points"
+      },
+      {
+       "m": "TP06",
+       "k": "TP06",
+       "v": 51.5,
+       "prev": 49.9,
+       "n": 351,
+       "med": 63.8,
+       "q": 0,
+       "d": 1.6,
+       "change": "up 1.6 percentage points"
+      },
+      {
+       "m": "TP11",
+       "k": "TP11",
+       "v": 55.7,
+       "prev": 57.1,
+       "n": 351,
+       "med": 67,
+       "q": 0,
+       "d": -1.4,
+       "change": "down 1.4 percentage points"
+      },
+      {
+       "m": "TP12",
+       "k": "TP12",
+       "v": 51.2,
+       "prev": 52.4,
+       "n": 351,
+       "med": 60.8,
+       "q": 0,
+       "d": -1.2,
+       "change": "down 1.2 percentage points"
+      },
+      {
+       "m": "TP09",
+       "k": "TP09",
+       "v": 26.9,
+       "prev": 24.6,
+       "n": 351,
+       "med": 37.4,
+       "q": 0,
+       "d": 2.3,
+       "change": "up 2.3 percentage points"
+      },
+      {
+       "m": "BS03",
+       "k": "BS03",
+       "v": 99.5,
+       "prev": 97.7,
+       "n": 348,
+       "med": 100,
+       "q": 0,
+       "d": 1.8,
+       "change": "up 1.8 percentage points"
+      },
+      {
+       "m": "TP02",
+       "k": "TP02",
+       "v": 68.3,
+       "prev": 63.9,
+       "n": 351,
+       "med": 76,
+       "q": 0,
+       "d": 4.4,
+       "change": "up 4.4 percentage points"
+      },
+      {
+       "m": "CH02",
+       "k": "CH02.2",
+       "v": 74.6,
+       "prev": 70.9,
+       "n": 351,
+       "med": 93.2,
+       "q": 0,
+       "d": 3.7,
+       "change": "up 3.7 percentage points"
+      },
+      {
+       "m": "CH02",
+       "k": "CH02.1",
+       "v": 79.7,
+       "prev": 82.5,
+       "n": 351,
+       "med": 93.8,
+       "q": 0,
+       "d": -2.8,
+       "change": "down 2.8 percentage points"
+      },
+      {
+       "m": "RP02",
+       "k": "RP02.2",
+       "v": 90.7,
+       "prev": 90,
+       "n": 350,
+       "med": 96.15,
+       "q": 0,
+       "d": 0.7,
+       "change": "up 0.7 percentage points"
+      }
+     ],
+     "fell": [
+      {
+       "m": "BS05",
+       "k": "BS05",
+       "v": 86.1,
+       "prev": 100,
+       "n": 349,
+       "med": 100,
+       "q": 0,
+       "d": -13.9,
+       "change": "down 13.9 percentage points"
+      }
+     ],
+     "moved": [
+      {
+       "m": "CH01",
+       "k": "CH01.1",
+       "v": 61.9,
+       "prev": 93.7,
+       "n": 351,
+       "med": 56.8,
+       "q": null,
+       "d": -31.8,
+       "change": "down 31.8 per 1,000 homes (34%)"
+      },
+      {
+       "m": "CH01",
+       "k": "CH01.2",
+       "v": 16.4,
+       "prev": 14.8,
+       "n": 351,
+       "med": 12,
+       "q": null,
+       "d": 1.6,
+       "change": "up 1.6 per 1,000 homes (11%)"
+      },
+      {
+       "m": "NM01",
+       "k": "NM01.1",
+       "v": 49.7,
+       "prev": 65.3,
+       "n": 356,
+       "med": 35.7,
+       "q": null,
+       "d": -15.6,
+       "change": "down 15.6 per 1,000 homes (24%)"
+      },
+      {
+       "m": "NM01",
+       "k": "NM01.2",
+       "v": 1.8,
+       "prev": 2.2,
+       "n": 356,
+       "med": 0.7,
+       "q": null,
+       "d": -0.4,
+       "change": "down 0.4 per 1,000 homes (18%)"
+      }
+     ]
+    },
+    "size": {
+     "name": "landlords with >40,000 homes",
+     "compared": 19,
+     "bottom": [
+      {
+       "m": "RP01",
+       "k": "RP01",
+       "v": 61.7,
+       "prev": 71.8,
+       "n": 19,
+       "med": 0.6,
+       "q": 0,
+       "d": -10.1,
+       "change": "down 10.1 percentage points"
+      },
+      {
+       "m": "BS02",
+       "k": "BS02",
+       "v": 97.3,
+       "prev": 99.7,
+       "n": 19,
+       "med": 99.4,
+       "q": 0,
+       "d": -2.4,
+       "change": "down 2.4 percentage points"
+      },
+      {
+       "m": "BS05",
+       "k": "BS05",
+       "v": 86.1,
+       "prev": 100,
+       "n": 19,
+       "med": 99.1,
+       "q": 0,
+       "d": -13.9,
+       "change": "down 13.9 percentage points"
+      },
+      {
+       "m": "TP12",
+       "k": "TP12",
+       "v": 51.2,
+       "prev": 52.4,
+       "n": 19,
+       "med": 57.9,
+       "q": 0,
+       "d": -1.2,
+       "change": "down 1.2 percentage points"
+      },
+      {
+       "m": "TP10",
+       "k": "TP10",
+       "v": 56.4,
+       "prev": 53.8,
+       "n": 19,
+       "med": 64.9,
+       "q": 0,
+       "d": 2.6,
+       "change": "up 2.6 percentage points"
+      },
+      {
+       "m": "TP04",
+       "k": "TP04",
+       "v": 59.6,
+       "prev": 54.7,
+       "n": 19,
+       "med": 70.6,
+       "q": 0,
+       "d": 4.9,
+       "change": "up 4.9 percentage points"
+      },
+      {
+       "m": "TP05",
+       "k": "TP05",
+       "v": 66.2,
+       "prev": 64.1,
+       "n": 19,
+       "med": 76.1,
+       "q": 0,
+       "d": 2.1,
+       "change": "up 2.1 percentage points"
+      },
+      {
+       "m": "TP07",
+       "k": "TP07",
+       "v": 60.1,
+       "prev": 59.7,
+       "n": 19,
+       "med": 69.4,
+       "q": 0,
+       "d": 0.4,
+       "change": "up 0.4 percentage points"
+      },
+      {
+       "m": "TP01",
+       "k": "TP01",
+       "v": 58.1,
+       "prev": 58.5,
+       "n": 19,
+       "med": 67.7,
+       "q": 0,
+       "d": -0.4,
+       "change": "down 0.4 percentage points"
+      },
+      {
+       "m": "TP08",
+       "k": "TP08",
+       "v": 68.7,
+       "prev": 69.1,
+       "n": 19,
+       "med": 75.2,
+       "q": 0,
+       "d": -0.4,
+       "change": "down 0.4 percentage points"
+      },
+      {
+       "m": "TP11",
+       "k": "TP11",
+       "v": 55.7,
+       "prev": 57.1,
+       "n": 19,
+       "med": 62.9,
+       "q": 0,
+       "d": -1.4,
+       "change": "down 1.4 percentage points"
+      },
+      {
+       "m": "TP06",
+       "k": "TP06",
+       "v": 51.5,
+       "prev": 49.9,
+       "n": 19,
+       "med": 59.4,
+       "q": 0,
+       "d": 1.6,
+       "change": "up 1.6 percentage points"
+      },
+      {
+       "m": "CH02",
+       "k": "CH02.1",
+       "v": 79.7,
+       "prev": 82.5,
+       "n": 19,
+       "med": 90.8,
+       "q": 0,
+       "d": -2.8,
+       "change": "down 2.8 percentage points"
+      },
+      {
+       "m": "CH02",
+       "k": "CH02.2",
+       "v": 74.6,
+       "prev": 70.9,
+       "n": 19,
+       "med": 86.3,
+       "q": 0,
+       "d": 3.7,
+       "change": "up 3.7 percentage points"
+      }
+     ],
+     "fell": [
+      {
+       "m": "BS05",
+       "k": "BS05",
+       "v": 86.1,
+       "prev": 100,
+       "n": 19,
+       "med": 99.1,
+       "q": 0,
+       "d": -13.9,
+       "change": "down 13.9 percentage points"
+      }
+     ],
+     "moved": [
+      {
+       "m": "CH01",
+       "k": "CH01.1",
+       "v": 61.9,
+       "prev": 93.7,
+       "n": 19,
+       "med": 79.4,
+       "q": null,
+       "d": -31.8,
+       "change": "down 31.8 per 1,000 homes (34%)"
+      },
+      {
+       "m": "CH01",
+       "k": "CH01.2",
+       "v": 16.4,
+       "prev": 14.8,
+       "n": 19,
+       "med": 23.7,
+       "q": null,
+       "d": 1.6,
+       "change": "up 1.6 per 1,000 homes (11%)"
+      },
+      {
+       "m": "NM01",
+       "k": "NM01.1",
+       "v": 49.7,
+       "prev": 65.3,
+       "n": 19,
+       "med": 44.7,
+       "q": null,
+       "d": -15.6,
+       "change": "down 15.6 per 1,000 homes (24%)"
+      },
+      {
+       "m": "NM01",
+       "k": "NM01.2",
+       "v": 1.8,
+       "prev": 2.2,
+       "n": 19,
+       "med": 0.9,
+       "q": null,
+       "d": -0.4,
+       "change": "down 0.4 per 1,000 homes (18%)"
+      }
+     ]
+    },
+    "type": {
+     "name": "other councils",
+     "compared": 160,
+     "bottom": [
+      {
+       "m": "RP01",
+       "k": "RP01",
+       "v": 61.7,
+       "prev": 71.8,
+       "n": 157,
+       "med": 3.6,
+       "q": 0,
+       "d": -10.1,
+       "change": "down 10.1 percentage points"
+      },
+      {
+       "m": "BS05",
+       "k": "BS05",
+       "v": 86.1,
+       "prev": 100,
+       "n": 158,
+       "med": 100,
+       "q": 0,
+       "d": -13.9,
+       "change": "down 13.9 percentage points"
+      },
+      {
+       "m": "BS02",
+       "k": "BS02",
+       "v": 97.3,
+       "prev": 99.7,
+       "n": 160,
+       "med": 100,
+       "q": 0,
+       "d": -2.4,
+       "change": "down 2.4 percentage points"
+      },
+      {
+       "m": "TP01",
+       "k": "TP01",
+       "v": 58.1,
+       "prev": 58.5,
+       "n": 160,
+       "med": 70.6,
+       "q": 0,
+       "d": -0.4,
+       "change": "down 0.4 percentage points"
+      },
+      {
+       "m": "TP04",
+       "k": "TP04",
+       "v": 59.6,
+       "prev": 54.7,
+       "n": 160,
+       "med": 71.35,
+       "q": 0,
+       "d": 4.9,
+       "change": "up 4.9 percentage points"
+      },
+      {
+       "m": "TP05",
+       "k": "TP05",
+       "v": 66.2,
+       "prev": 64.1,
+       "n": 160,
+       "med": 76.8,
+       "q": 0,
+       "d": 2.1,
+       "change": "up 2.1 percentage points"
+      },
+      {
+       "m": "TP07",
+       "k": "TP07",
+       "v": 60.1,
+       "prev": 59.7,
+       "n": 160,
+       "med": 71.4,
+       "q": 0,
+       "d": 0.4,
+       "change": "up 0.4 percentage points"
+      },
+      {
+       "m": "TP10",
+       "k": "TP10",
+       "v": 56.4,
+       "prev": 53.8,
+       "n": 160,
+       "med": 66.2,
+       "q": 0,
+       "d": 2.6,
+       "change": "up 2.6 percentage points"
+      },
+      {
+       "m": "BS03",
+       "k": "BS03",
+       "v": 99.5,
+       "prev": 97.7,
+       "n": 160,
+       "med": 100,
+       "q": 0,
+       "d": 1.8,
+       "change": "up 1.8 percentage points"
+      },
+      {
+       "m": "TP11",
+       "k": "TP11",
+       "v": 55.7,
+       "prev": 57.1,
+       "n": 160,
+       "med": 64.19999999999999,
+       "q": 0,
+       "d": -1.4,
+       "change": "down 1.4 percentage points"
+      },
+      {
+       "m": "TP06",
+       "k": "TP06",
+       "v": 51.5,
+       "prev": 49.9,
+       "n": 160,
+       "med": 60.150000000000006,
+       "q": 0,
+       "d": 1.6,
+       "change": "up 1.6 percentage points"
+      },
+      {
+       "m": "TP08",
+       "k": "TP08",
+       "v": 68.7,
+       "prev": 69.1,
+       "n": 160,
+       "med": 76.95,
+       "q": 0,
+       "d": -0.4,
+       "change": "down 0.4 percentage points"
+      },
+      {
+       "m": "TP09",
+       "k": "TP09",
+       "v": 26.9,
+       "prev": 24.6,
+       "n": 160,
+       "med": 32.25,
+       "q": 0,
+       "d": 2.3,
+       "change": "up 2.3 percentage points"
+      },
+      {
+       "m": "TP12",
+       "k": "TP12",
+       "v": 51.2,
+       "prev": 52.4,
+       "n": 160,
+       "med": 57.6,
+       "q": 0,
+       "d": -1.2,
+       "change": "down 1.2 percentage points"
+      },
+      {
+       "m": "RP02",
+       "k": "RP02.2",
+       "v": 90.7,
+       "prev": 90,
+       "n": 159,
+       "med": 95.2,
+       "q": 0,
+       "d": 0.7,
+       "change": "up 0.7 percentage points"
+      }
+     ],
+     "fell": [
+      {
+       "m": "BS05",
+       "k": "BS05",
+       "v": 86.1,
+       "prev": 100,
+       "n": 158,
+       "med": 100,
+       "q": 0,
+       "d": -13.9,
+       "change": "down 13.9 percentage points"
+      }
+     ],
+     "moved": [
+      {
+       "m": "CH01",
+       "k": "CH01.1",
+       "v": 61.9,
+       "prev": 93.7,
+       "n": 160,
+       "med": 51.75,
+       "q": null,
+       "d": -31.8,
+       "change": "down 31.8 per 1,000 homes (34%)"
+      },
+      {
+       "m": "CH01",
+       "k": "CH01.2",
+       "v": 16.4,
+       "prev": 14.8,
+       "n": 160,
+       "med": 10.75,
+       "q": null,
+       "d": 1.6,
+       "change": "up 1.6 per 1,000 homes (11%)"
+      },
+      {
+       "m": "NM01",
+       "k": "NM01.1",
+       "v": 49.7,
+       "prev": 65.3,
+       "n": 160,
+       "med": 37.3,
+       "q": null,
+       "d": -15.6,
+       "change": "down 15.6 per 1,000 homes (24%)"
+      },
+      {
+       "m": "NM01",
+       "k": "NM01.2",
+       "v": 1.8,
+       "prev": 2.2,
+       "n": 160,
+       "med": 0.6,
+       "q": null,
+       "d": -0.4,
+       "change": "down 0.4 per 1,000 homes (18%)"
+      }
+     ]
+    }
+   },
+   "table": [
+    {
+     "caption": "Birmingham City Council: BS01, compared with all landlords",
+     "rows": [
+      {
+       "year": "2024/25",
+       "Result": "100.0%",
+       "Change": "–",
+       "Quarter": "Upper middle",
+       "Middle of group": "100.0%",
+       "Landlords": "359",
+       "Sector median": "100.0%"
+      },
+      {
+       "year": "2025/26",
+       "Result": "99.9%",
+       "Change": "▼ down 0.1 points",
+       "Quarter": "Lower middle",
+       "Middle of group": "99.9%",
+       "Landlords": "355",
+       "Sector median": "99.9%"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

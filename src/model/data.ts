@@ -9,6 +9,7 @@ import standardsJson from "../../data/operating-model/layers--data-standards.jso
 import regulationJson from "../../data/operating-model/layers--regulation.json" with { type: "json" };
 import tsmJson from "../../data/operating-model/layers--tsm.json" with { type: "json" };
 import tsmResultsJson from "../../data/operating-model/layers--tsm-results.json" with { type: "json" };
+import tsmCorrJson from "../../data/operating-model/layers--tsm-correlations.json" with { type: "json" };
 import infoJson from "../../data/operating-model/information--information-model.json" with { type: "json" };
 import forAiJson from "../../data/operating-model/model-for-ai.md.json" with { type: "json" };
 import versionsJson from "../../data/versions.json" with { type: "json" };
@@ -55,8 +56,32 @@ export type RegisterEntry = {
 };
 export type RegulationLayer = Layer & { as_of: string; register: RegisterEntry[] };
 
-export type Measure = { id: string; name: string; kind: string; theme: string; unit: string; note?: string };
-export type TsmLayer = Layer & { measures: Measure[] };
+export type Measure = {
+  id: string; name: string; kind: string; theme: string; unit: string; note?: string;
+  /** Which direction is worse: lower, higher, or unclear (never rated or called a fall) */
+  worse: "lower" | "higher" | "unclear";
+  /** Why, when it's unclear */
+  worse_note?: string;
+};
+export type TsmLayer = Layer & {
+  measures: Measure[];
+  /** What counts as a fall: percentage points for a percentage, a share of last year's figure for a rate */
+  falls: { percent: number; rate: number };
+  /** Each function or activity linked to a measure */
+  links: { code: string; measure: string; rel: "drives" | "influences" }[];
+  /** Questions to ask your own data, with whether a specialist has reviewed them */
+  questions: { status: "draft" | "reviewed"; reviewed_by: string; reviewed_on: string; measures: Record<string, { question: string; needs: string }[]> };
+};
+export type TsmCorrelations = {
+  year: string;
+  method: string;
+  caveat: string;
+  minimum_landlords: number;
+  tenure: string;
+  /** The result each measure is represented by, such as "CH01.1 Stage one" */
+  series: Record<string, string>;
+  pairs: { a: string; b: string; r: number; n: number }[];
+};
 
 export type TsmResults = {
   years: string[];
@@ -102,6 +127,7 @@ export const DATA_STANDARDS = standardsJson as Layer;
 export const REGULATION = regulationJson as RegulationLayer;
 export const TSM = tsmJson as TsmLayer;
 export const TSM_RESULTS = tsmResultsJson as unknown as TsmResults;
+export const TSM_CORRELATIONS = tsmCorrJson as unknown as TsmCorrelations;
 export const INFORMATION = infoJson as InformationModel;
 export const MODEL_FOR_AI = (forAiJson as { text: string }).text;
 export const DATA_VERSIONS = versionsJson as DataVersions;

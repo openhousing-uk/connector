@@ -15,6 +15,7 @@ It never stores, sends or asks for personal data. It reads only Open Housing's o
 - **`search_model`** and **`get_model_item`**: the services, functions and activities of a housing association, with their codes, from the [Open Housing Operating Model](https://operating-model.openhousing.org.uk/), and what each of its layers says about them.
 - **`what_drives_tsm`**: the work that drives and influences a Tenant Satisfaction Measure.
 - **`tsm_results`**: a landlord's published Tenant Satisfaction Measures results, by year, with landlords like it.
+- **`where_to_look`**: where to look when a Tenant Satisfaction Measures result isn't where you want it: the work that drives and influences a measure, questions to ask your own data, the measures that move with it, and which of a landlord's results need attention and why. The same answer as the operating model's [Where to look](https://operating-model.openhousing.org.uk/where-to-look.html) page.
 - **`regulation`**: laws and regulation, what's changing, and the work they touch.
 - **`information_flow`**: how records pass between teams, such as from a void to a re-let.
 

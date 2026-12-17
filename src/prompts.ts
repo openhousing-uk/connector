@@ -28,11 +28,14 @@ export const PROMPTS: Prompt[] = [
     text: (a) => [
       `Help me work out where to look for improvements. Our ${a.measure}${a.change ? ` has changed ${a.change}` : " has fallen"}.`,
       "",
-      `1. Use what_drives_tsm for ${a.measure}: list the functions and activities the Open Housing Operating Model says drive and influence it, with their codes.`,
-      a.landlord ? `2. Use tsm_results for ${a.landlord} to show our published results for this measure by year, and the median for landlords like us. If more than one landlord matches, ask me which.` : "2. If I tell you my organisation, use tsm_results to show our published results and the median for similar landlords.",
-      "3. For the main functions, use get_model_item to see what else they touch, and say what typically goes wrong and what I should check in our own data.",
-      "4. Point out other measures or information flows (information_flow) that often affect this one.",
-      "5. Finish with the five questions I should ask our teams first.",
+      a.landlord
+        ? `1. Use where_to_look with measure ${a.measure} and landlord ${a.landlord}. If more than one landlord matches, ask me which. Show our figures for this measure by year, with the middle of the landlords we're compared with, and list any of our other results the tool says need attention, with its numbers and reasons. Use only its rule for what counts as a fall.`
+        : `1. Use where_to_look for ${a.measure}. If I tell you my organisation, call it again with the landlord too, to show our figures and any other results that need attention, with the tool's numbers and reasons.`,
+      "2. List the functions it says drive and influence the measure, drives first, with their codes, and say these are the model's judgement, not a formula.",
+      "3. For the main functions, use get_model_item to see what else they touch, and information_flow for where records change hands, and say what typically goes wrong.",
+      "4. Give the measures it says move with this one, and say this shows results that tend to go together across landlords, not cause and effect.",
+      "5. Give its questions to ask our own data, with the data each needs, and say whether they've been reviewed, as the tool does. Then pick the five to ask our teams first, and say which are your own choice.",
+      "6. Finish with its link to the Where to look page, so I can check it.",
       "",
       CODES,
     ].join("\n"),

@@ -1,21 +1,22 @@
 {
   "operating_model": {
-    "version": "0.4.0",
-    "released": "2026-12-15",
-    "tag": "v0.4.0",
-    "source": "https://github.com/openhousing-uk/open-housing-operating-model/releases/download/v0.4.0/open-housing-operating-model-dist.zip",
+    "version": "0.5.1",
+    "released": "2026-12-17",
+    "tag": "v0.5.1",
+    "source": "https://github.com/openhousing-uk/open-housing-operating-model/releases/download/v0.5.1/open-housing-operating-model-dist.zip",
     "licence": "CC-BY-4.0",
     "files": {
-      "open-housing-operating-model.json": "75e738ca86f36a86d1887072447108c643b6c6559e3147766f2835d71394bb9b",
+      "open-housing-operating-model.json": "dff150b2c20f5ef0b6a7b1aab6e0816a59ce799f4e4a3ccda78df3217e989d8d",
       "open-housing-components.csv.json": "b5104c6b4e07c44d7525c9fe567ef77ca5a4cc41e8d0033b653ab4d6b74eb6d7",
       "layers--ai-impact.json": "0ebcb7e36d36c2504c9bd7054ce303ba664c605cbaadaaf370cd888717125c82",
       "layers--communications.json": "9e364d457804c38b8507e70d4894e407f960d0329e4264e9c540ae74b55ce65c",
       "layers--data-standards.json": "6c8a1e072b82ccf8a1806e028540f9bd795cd9903bd5920b88dd2b6ce632f1c3",
-      "layers--regulation.json": "5107a02c3623489f14d286f24904870f0af99d536ae6defd5d728d9fc4fe1afc",
-      "layers--tsm.json": "4c76d6a2a98f00fd173fd3085c82c62d73c07cbe6d68f6d5b5d439655fe6af2d",
+      "layers--regulation.json": "642019b4120a053094809b5321b62adb8ea7efffa24e94e9a7e27b4f22ea68e9",
+      "layers--tsm.json": "ad878a0441d6e55b6ea7a8e6af37e9475a2439f3b0cbd6e70642c8fa9fd8b11c",
       "layers--tsm-results.json": "3fb59fe7e9646a586a550b3ff23965c6e187ad24745e89eb918aef84b5181469",
+      "layers--tsm-correlations.json": "dd61509c43737062a268e741b232989f5c045cbfb6096b5199d26edecde07b0e",
       "information--information-model.json": "5c43ee6b6f427cde00840c74ad3ed180d9097f73937eaaa50080371270e3bc9b",
-      "model-for-ai.md.json": "9941c2f43a202ec964efb959ed33f285e886c04a0c359a72712c7925a358e774"
+      "model-for-ai.md.json": "b4cba13dadf61e0b9f9c90ee30491761acc2b63fb6e4859c325b7534feef4a0e"
     }
   }
 }

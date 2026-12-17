@@ -27,6 +27,14 @@ The six decisions in `SPEC.md`:
 And, from milestone 1:
 - **Housing updates' "not legal advice" note:** Housing updates 0.1.2 exports it, as Housing clocks does. The connector uses 0.1.2: `what_to_tell_residents` gives the answer's own notes, and `get_update_wording` the exported ones, so they can't drift from the page. The golden test cases are unchanged from 0.1.1.
 
+## Version 0.2.0: where_to_look
+
+- **The same answer as the page, from the same data.** `where_to_look` gives the operating model's [Where to look](https://operating-model.openhousing.org.uk/where-to-look.html) page as a tool. Its rules are a line-for-line port of the page's code (`src/model/tsm-rules.ts`): who a landlord is compared with, its quarter, the middle of the group, what counts as a fall, and the order of its lists. The settings come from the published TSM layer: which direction is worse for each measure, the fall thresholds (3 percentage points, or 10% for a rate), the links, the questions and their review status, and the correlations (`layers/tsm-correlations.json`, now bundled).
+- **The model publishes the questions from 0.5.1.** In 0.5.0, `layers/tsm.json` gave only the names of the questions and links files, so the questions reached the page but nothing else. A pull request there (openhousing-uk/open-housing-operating-model#48) publishes both, as agreed (SPEC.md, decision 5), and Richard chose to release it as 0.5.1 on 17 December 2026 rather than read the file from the repository.
+- **Checked against the page itself.** `pnpm golden:page` opens the page in a browser, calls its own functions for every measure and for eight landlords (housing associations and councils of each size, the one with no size band, and some with shared owners), compared with all landlords, the same size band and the same type, and saves what it showed to `tests/golden/where-to-look.json`. The golden tests check the tool gives the same links, questions, correlations, lists, numbers, wording and table by year. `pnpm check` fails if the recording is from a different version of the model than the bundled data. Recording them found that the page called councils housing associations; that's fixed in 0.5.1, and here.
+- **Compared with all landlords by default, as the page is.** `tsm_results`' peer median compares with landlords of the same type and size, as agreed. `where_to_look` gives the page's answer, so it compares with all landlords unless asked for the same size band or type (`compare_with`), and uses the latest year unless given another. It uses the tenants' figures, as the page does by default; the page's shared owners view isn't in the tool.
+- **The "TSM result is falling" prompt** now starts with `where_to_look`, uses only its rule for a fall, and asks the assistant to repeat that the questions are a draft and that measures moving together isn't cause and effect.
+
 ## Milestone 3 decisions
 
 ### The hosted server
