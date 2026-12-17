@@ -10,7 +10,8 @@
    "name": "Overall satisfaction",
    "kind": "perception",
    "theme": "overall",
-   "unit": "% satisfied"
+   "unit": "% satisfied",
+   "worse": "lower"
   },
   {
    "id": "TP02",
@@ -18,7 +19,8 @@
    "kind": "perception",
    "theme": "repairs",
    "unit": "% satisfied",
-   "note": "Asked of tenants who had a repair in the last 12 months"
+   "note": "Asked of tenants who had a repair in the last 12 months",
+   "worse": "lower"
   },
   {
    "id": "TP03",
@@ -26,7 +28,8 @@
    "kind": "perception",
    "theme": "repairs",
    "unit": "% satisfied",
-   "note": "Asked of tenants who had a repair in the last 12 months"
+   "note": "Asked of tenants who had a repair in the last 12 months",
+   "worse": "lower"
   },
   {
    "id": "TP04",
@@ -34,35 +37,40 @@
    "kind": "perception",
    "theme": "repairs",
    "unit": "% satisfied",
-   "note": "Not asked of shared owners"
+   "note": "Not asked of shared owners",
+   "worse": "lower"
   },
   {
    "id": "TP05",
    "name": "Satisfaction that the home is safe",
    "kind": "perception",
    "theme": "safety",
-   "unit": "% satisfied"
+   "unit": "% satisfied",
+   "worse": "lower"
   },
   {
    "id": "TP06",
    "name": "Satisfaction that the landlord listens to tenant views and acts upon them",
    "kind": "perception",
    "theme": "engagement",
-   "unit": "% satisfied"
+   "unit": "% satisfied",
+   "worse": "lower"
   },
   {
    "id": "TP07",
    "name": "Satisfaction that the landlord keeps tenants informed about things that matter to them",
    "kind": "perception",
    "theme": "engagement",
-   "unit": "% satisfied"
+   "unit": "% satisfied",
+   "worse": "lower"
   },
   {
    "id": "TP08",
    "name": "Agreement that the landlord treats tenants fairly and with respect",
    "kind": "perception",
    "theme": "engagement",
-   "unit": "% agree"
+   "unit": "% agree",
+   "worse": "lower"
   },
   {
    "id": "TP09",
@@ -70,7 +78,8 @@
    "kind": "perception",
    "theme": "complaints",
    "unit": "% satisfied",
-   "note": "Asked of tenants who made a complaint in the last 12 months"
+   "note": "Asked of tenants who made a complaint in the last 12 months",
+   "worse": "lower"
   },
   {
    "id": "TP10",
@@ -78,21 +87,24 @@
    "kind": "perception",
    "theme": "neighbourhood",
    "unit": "% satisfied",
-   "note": "Asked of tenants who live in a building with communal areas"
+   "note": "Asked of tenants who live in a building with communal areas",
+   "worse": "lower"
   },
   {
    "id": "TP11",
    "name": "Satisfaction that the landlord makes a positive contribution to neighbourhoods",
    "kind": "perception",
    "theme": "neighbourhood",
-   "unit": "% satisfied"
+   "unit": "% satisfied",
+   "worse": "lower"
   },
   {
    "id": "TP12",
    "name": "Satisfaction with the landlord's approach to handling anti-social behaviour",
    "kind": "perception",
    "theme": "neighbourhood",
-   "unit": "% satisfied"
+   "unit": "% satisfied",
+   "worse": "lower"
   },
   {
    "id": "CH01",
@@ -100,73 +112,1089 @@
    "kind": "management",
    "theme": "complaints",
    "unit": "per 1,000 homes",
-   "note": "Stage one and stage two reported separately"
+   "note": "Stage one and stage two reported separately",
+   "worse": "unclear",
+   "worse_note": "More complaints can mean residents find it easier to complain, so a rise isn't clearly worse and a fall isn't clearly better"
   },
   {
    "id": "CH02",
    "name": "Complaints responded to within Complaint Handling Code timescales",
    "kind": "management",
    "theme": "complaints",
-   "unit": "%"
+   "unit": "%",
+   "worse": "lower"
   },
   {
    "id": "NM01",
    "name": "Anti-social behaviour cases relative to the size of the landlord",
    "kind": "management",
    "theme": "neighbourhood",
-   "unit": "per 1,000 homes"
+   "unit": "per 1,000 homes",
+   "worse": "unclear",
+   "worse_note": "More cases can mean residents find it easier to report anti-social behaviour, so a rise isn't clearly worse and a fall isn't clearly better"
   },
   {
    "id": "RP01",
    "name": "Homes that do not meet the Decent Homes Standard",
    "kind": "management",
    "theme": "repairs",
-   "unit": "% of homes"
+   "unit": "% of homes",
+   "worse": "higher"
   },
   {
    "id": "RP02",
    "name": "Repairs completed within target timescale",
    "kind": "management",
    "theme": "repairs",
-   "unit": "%"
+   "unit": "%",
+   "worse": "lower"
   },
   {
    "id": "BS01",
    "name": "Gas safety checks",
    "kind": "management",
    "theme": "safety",
-   "unit": "% of homes"
+   "unit": "% of homes",
+   "worse": "lower"
   },
   {
    "id": "BS02",
    "name": "Fire safety checks",
    "kind": "management",
    "theme": "safety",
-   "unit": "% of homes"
+   "unit": "% of homes",
+   "worse": "lower"
   },
   {
    "id": "BS03",
    "name": "Asbestos safety checks",
    "kind": "management",
    "theme": "safety",
-   "unit": "% of homes"
+   "unit": "% of homes",
+   "worse": "lower"
   },
   {
    "id": "BS04",
    "name": "Water safety checks",
    "kind": "management",
    "theme": "safety",
-   "unit": "% of homes"
+   "unit": "% of homes",
+   "worse": "lower"
   },
   {
    "id": "BS05",
    "name": "Lift safety checks",
    "kind": "management",
    "theme": "safety",
-   "unit": "% of homes"
+   "unit": "% of homes",
+   "worse": "lower"
   }
  ],
- "links": "links.csv",
+ "links": [
+  {
+   "code": "11.1",
+   "measure": "TP02",
+   "rel": "drives"
+  },
+  {
+   "code": "11.2",
+   "measure": "TP02",
+   "rel": "drives"
+  },
+  {
+   "code": "11.3",
+   "measure": "TP02",
+   "rel": "drives"
+  },
+  {
+   "code": "11.4",
+   "measure": "TP02",
+   "rel": "drives"
+  },
+  {
+   "code": "11.8",
+   "measure": "TP02",
+   "rel": "drives"
+  },
+  {
+   "code": "11.5",
+   "measure": "TP02",
+   "rel": "influences"
+  },
+  {
+   "code": "11.7",
+   "measure": "TP02",
+   "rel": "influences"
+  },
+  {
+   "code": "01.1",
+   "measure": "TP02",
+   "rel": "influences"
+  },
+  {
+   "code": "11.2",
+   "measure": "TP03",
+   "rel": "drives"
+  },
+  {
+   "code": "11.3",
+   "measure": "TP03",
+   "rel": "drives"
+  },
+  {
+   "code": "11.4",
+   "measure": "TP03",
+   "rel": "influences"
+  },
+  {
+   "code": "11.7",
+   "measure": "TP03",
+   "rel": "influences"
+  },
+  {
+   "code": "13.4",
+   "measure": "TP04",
+   "rel": "drives"
+  },
+  {
+   "code": "13.5",
+   "measure": "TP04",
+   "rel": "drives"
+  },
+  {
+   "code": "11.5",
+   "measure": "TP04",
+   "rel": "drives"
+  },
+  {
+   "code": "13.1",
+   "measure": "TP04",
+   "rel": "influences"
+  },
+  {
+   "code": "13.3",
+   "measure": "TP04",
+   "rel": "influences"
+  },
+  {
+   "code": "03.3",
+   "measure": "TP04",
+   "rel": "influences"
+  },
+  {
+   "code": "11.3",
+   "measure": "TP04",
+   "rel": "influences"
+  },
+  {
+   "code": "12.1",
+   "measure": "TP05",
+   "rel": "drives"
+  },
+  {
+   "code": "12.2",
+   "measure": "TP05",
+   "rel": "drives"
+  },
+  {
+   "code": "12.3",
+   "measure": "TP05",
+   "rel": "drives"
+  },
+  {
+   "code": "12.8",
+   "measure": "TP05",
+   "rel": "drives"
+  },
+  {
+   "code": "12.9",
+   "measure": "TP05",
+   "rel": "drives"
+  },
+  {
+   "code": "11.5",
+   "measure": "TP05",
+   "rel": "drives"
+  },
+  {
+   "code": "12.7",
+   "measure": "TP05",
+   "rel": "influences"
+  },
+  {
+   "code": "12.10",
+   "measure": "TP05",
+   "rel": "influences"
+  },
+  {
+   "code": "14.6",
+   "measure": "TP06",
+   "rel": "drives"
+  },
+  {
+   "code": "14.5",
+   "measure": "TP06",
+   "rel": "drives"
+  },
+  {
+   "code": "01.8",
+   "measure": "TP06",
+   "rel": "influences"
+  },
+  {
+   "code": "14.7",
+   "measure": "TP06",
+   "rel": "influences"
+  },
+  {
+   "code": "01.3",
+   "measure": "TP07",
+   "rel": "drives"
+  },
+  {
+   "code": "17.6",
+   "measure": "TP07",
+   "rel": "drives"
+  },
+  {
+   "code": "01.2",
+   "measure": "TP07",
+   "rel": "influences"
+  },
+  {
+   "code": "11.2",
+   "measure": "TP07",
+   "rel": "influences"
+  },
+  {
+   "code": "13.4",
+   "measure": "TP07",
+   "rel": "influences"
+  },
+  {
+   "code": "01.1",
+   "measure": "TP08",
+   "rel": "drives"
+  },
+  {
+   "code": "01.5",
+   "measure": "TP08",
+   "rel": "drives"
+  },
+  {
+   "code": "04.7",
+   "measure": "TP08",
+   "rel": "drives"
+  },
+  {
+   "code": "01.7",
+   "measure": "TP08",
+   "rel": "influences"
+  },
+  {
+   "code": "14.1",
+   "measure": "TP08",
+   "rel": "influences"
+  },
+  {
+   "code": "06.3",
+   "measure": "TP08",
+   "rel": "influences"
+  },
+  {
+   "code": "14.1",
+   "measure": "TP09",
+   "rel": "drives"
+  },
+  {
+   "code": "14.2",
+   "measure": "TP09",
+   "rel": "drives"
+  },
+  {
+   "code": "14.4",
+   "measure": "TP09",
+   "rel": "drives"
+  },
+  {
+   "code": "14.3",
+   "measure": "TP09",
+   "rel": "influences"
+  },
+  {
+   "code": "14.5",
+   "measure": "TP09",
+   "rel": "influences"
+  },
+  {
+   "code": "11.1",
+   "measure": "TP09",
+   "rel": "influences"
+  },
+  {
+   "code": "11.3",
+   "measure": "TP09",
+   "rel": "influences"
+  },
+  {
+   "code": "05.2",
+   "measure": "TP10",
+   "rel": "drives"
+  },
+  {
+   "code": "05.3",
+   "measure": "TP10",
+   "rel": "drives"
+  },
+  {
+   "code": "05.5",
+   "measure": "TP10",
+   "rel": "drives"
+  },
+  {
+   "code": "05.1",
+   "measure": "TP10",
+   "rel": "influences"
+  },
+  {
+   "code": "05.4",
+   "measure": "TP10",
+   "rel": "influences"
+  },
+  {
+   "code": "05.8",
+   "measure": "TP11",
+   "rel": "drives"
+  },
+  {
+   "code": "05.1",
+   "measure": "TP11",
+   "rel": "influences"
+  },
+  {
+   "code": "05.4",
+   "measure": "TP11",
+   "rel": "influences"
+  },
+  {
+   "code": "13.8",
+   "measure": "TP11",
+   "rel": "influences"
+  },
+  {
+   "code": "06.1",
+   "measure": "TP12",
+   "rel": "drives"
+  },
+  {
+   "code": "06.2",
+   "measure": "TP12",
+   "rel": "drives"
+  },
+  {
+   "code": "06.3",
+   "measure": "TP12",
+   "rel": "drives"
+  },
+  {
+   "code": "06.4",
+   "measure": "TP12",
+   "rel": "drives"
+  },
+  {
+   "code": "06.5",
+   "measure": "TP12",
+   "rel": "influences"
+  },
+  {
+   "code": "06.6",
+   "measure": "TP12",
+   "rel": "influences"
+  },
+  {
+   "code": "06.7",
+   "measure": "TP12",
+   "rel": "influences"
+  },
+  {
+   "code": "14.1",
+   "measure": "CH01",
+   "rel": "drives"
+  },
+  {
+   "code": "14.2",
+   "measure": "CH01",
+   "rel": "drives"
+  },
+  {
+   "code": "14.5",
+   "measure": "CH01",
+   "rel": "influences"
+  },
+  {
+   "code": "11.3",
+   "measure": "CH01",
+   "rel": "influences"
+  },
+  {
+   "code": "14.1",
+   "measure": "CH02",
+   "rel": "drives"
+  },
+  {
+   "code": "14.2",
+   "measure": "CH02",
+   "rel": "drives"
+  },
+  {
+   "code": "11.7",
+   "measure": "CH02",
+   "rel": "influences"
+  },
+  {
+   "code": "06.1",
+   "measure": "NM01",
+   "rel": "drives"
+  },
+  {
+   "code": "06.7",
+   "measure": "NM01",
+   "rel": "drives"
+  },
+  {
+   "code": "01.1",
+   "measure": "NM01",
+   "rel": "influences"
+  },
+  {
+   "code": "13.1",
+   "measure": "RP01",
+   "rel": "drives"
+  },
+  {
+   "code": "13.3",
+   "measure": "RP01",
+   "rel": "drives"
+  },
+  {
+   "code": "13.4",
+   "measure": "RP01",
+   "rel": "drives"
+  },
+  {
+   "code": "13.2",
+   "measure": "RP01",
+   "rel": "influences"
+  },
+  {
+   "code": "03.3",
+   "measure": "RP01",
+   "rel": "influences"
+  },
+  {
+   "code": "11.2",
+   "measure": "RP02",
+   "rel": "drives"
+  },
+  {
+   "code": "11.3",
+   "measure": "RP02",
+   "rel": "drives"
+  },
+  {
+   "code": "11.4",
+   "measure": "RP02",
+   "rel": "drives"
+  },
+  {
+   "code": "11.1",
+   "measure": "RP02",
+   "rel": "influences"
+  },
+  {
+   "code": "11.7",
+   "measure": "RP02",
+   "rel": "influences"
+  },
+  {
+   "code": "12.1",
+   "measure": "BS01",
+   "rel": "drives"
+  },
+  {
+   "code": "12.10",
+   "measure": "BS01",
+   "rel": "influences"
+  },
+  {
+   "code": "13.2",
+   "measure": "BS01",
+   "rel": "influences"
+  },
+  {
+   "code": "12.3",
+   "measure": "BS02",
+   "rel": "drives"
+  },
+  {
+   "code": "12.10",
+   "measure": "BS02",
+   "rel": "influences"
+  },
+  {
+   "code": "13.2",
+   "measure": "BS02",
+   "rel": "influences"
+  },
+  {
+   "code": "12.4",
+   "measure": "BS03",
+   "rel": "drives"
+  },
+  {
+   "code": "12.10",
+   "measure": "BS03",
+   "rel": "influences"
+  },
+  {
+   "code": "13.2",
+   "measure": "BS03",
+   "rel": "influences"
+  },
+  {
+   "code": "12.5",
+   "measure": "BS04",
+   "rel": "drives"
+  },
+  {
+   "code": "12.10",
+   "measure": "BS04",
+   "rel": "influences"
+  },
+  {
+   "code": "13.2",
+   "measure": "BS04",
+   "rel": "influences"
+  },
+  {
+   "code": "12.6",
+   "measure": "BS05",
+   "rel": "drives"
+  },
+  {
+   "code": "12.10",
+   "measure": "BS05",
+   "rel": "influences"
+  },
+  {
+   "code": "13.2",
+   "measure": "BS05",
+   "rel": "influences"
+  }
+ ],
+ "questions": {
+  "status": "draft",
+  "reviewed_by": "",
+  "reviewed_on": "",
+  "measures": {
+   "TP01": [
+    {
+     "question": "Which other measures moved with overall satisfaction this year, and which didn't?",
+     "needs": "Your TSM results for this year and last, for all 22 measures"
+    },
+    {
+     "question": "How does overall satisfaction differ between tenants who had a repair, made a complaint or reported anti-social behaviour in the last year, and those who didn't?",
+     "needs": "Survey responses linked to repairs, complaints and ASB case records for each respondent"
+    },
+    {
+     "question": "Does satisfaction differ by area, type of home, age of tenant or length of tenancy?",
+     "needs": "Survey responses with property, area and household details"
+    },
+    {
+     "question": "What do the free-text comments of dissatisfied tenants talk about most?",
+     "needs": "Free-text survey comments, coded by theme"
+    },
+    {
+     "question": "Did anything change in how the survey was carried out, such as the method, timing, contractor or response rate?",
+     "needs": "Survey method statements for both years, and response rates"
+    },
+    {
+     "question": "Which groups of tenants are under-represented among the people who answered?",
+     "needs": "The profile of respondents compared with the profile of all tenants"
+    }
+   ],
+   "TP02": [
+    {
+     "question": "How does satisfaction differ between tenants whose last repair was fixed first time and those who needed more than one visit?",
+     "needs": "Survey responses linked to each respondent's repairs history, with first-time fix and repeat visit flags"
+    },
+    {
+     "question": "Which trades, contractors or areas have the lowest repairs satisfaction?",
+     "needs": "Transactional repairs satisfaction by trade, contractor and patch"
+    },
+    {
+     "question": "How many repairs had a missed or rearranged appointment, and did satisfaction differ for those?",
+     "needs": "Appointment records with missed and rearranged flags, linked to satisfaction"
+    },
+    {
+     "question": "Do satisfied and dissatisfied tenants differ in how often they had to chase their repair?",
+     "needs": "Contact records for repairs (calls, emails, portal messages) linked to each job"
+    },
+    {
+     "question": "Has the mix of repairs changed, such as more damp and mould or more major works?",
+     "needs": "Repairs volumes by type and priority for this year and last"
+    }
+   ],
+   "TP03": [
+    {
+     "question": "How long did repairs take from report to completion, by priority, compared with last year?",
+     "needs": "Repairs log with report and completion dates and priority"
+    },
+    {
+     "question": "How many repairs waited for materials, a second trade or a follow-on job?",
+     "needs": "Job records with follow-on and materials-delay reasons"
+    },
+    {
+     "question": "Do tenants who were told a realistic date up front rate the time taken better?",
+     "needs": "Appointment and target dates given to tenants, linked to satisfaction"
+    },
+    {
+     "question": "Which kinds of repair take longest, and are they the same ones tenants are least satisfied with?",
+     "needs": "Completion times by repair type, linked to transactional satisfaction"
+    },
+    {
+     "question": "Do your repairs timescale figures (RP02) and tenants' views of time taken tell the same story?",
+     "needs": "RP02 by month alongside transactional satisfaction with time taken"
+    }
+   ],
+   "TP04": [
+    {
+     "question": "How does satisfaction differ between homes that have and haven't had planned works recently?",
+     "needs": "Planned works history by home, linked to survey responses"
+    },
+    {
+     "question": "Are tenants in homes with old or failing components (kitchens, bathrooms, windows, roofs) less satisfied?",
+     "needs": "Stock condition data on component age and condition, linked to survey responses"
+    },
+    {
+     "question": "How many homes have open damp and mould cases or category 1 hazards, and how satisfied are those tenants?",
+     "needs": "Damp and mould case log and HHSRS records, linked to survey responses"
+    },
+    {
+     "question": "How up to date is your stock condition data, and which homes haven't been surveyed for five years or more?",
+     "needs": "Stock condition survey dates by home"
+    },
+    {
+     "question": "Were planned programmes delayed or cut back this year?",
+     "needs": "Planned works programme, planned against delivered"
+    }
+   ],
+   "TP05": [
+    {
+     "question": "How many homes had an overdue gas, electrical, fire, water or lift check at any point in the year?",
+     "needs": "Compliance records with due and completed dates for each check"
+    },
+    {
+     "question": "How does satisfaction with safety differ for tenants with open damp and mould cases or outstanding safety actions?",
+     "needs": "Damp and mould cases and outstanding remedial actions, linked to survey responses"
+    },
+    {
+     "question": "Do tenants in blocks with fire safety works, cladding issues or building safety cases feel less safe?",
+     "needs": "Building safety and fire risk assessment actions by block, linked to survey responses"
+    },
+    {
+     "question": "How many no-access cases for safety checks went on for longer than your process allows?",
+     "needs": "No-access logs for safety checks, with dates and outcomes"
+    },
+    {
+     "question": "Do tenants know what safety checks you've done in their home and when?",
+     "needs": "Survey comments, or a follow-up question about safety information"
+    }
+   ],
+   "TP06": [
+    {
+     "question": "How many tenants took part in consultation, scrutiny or panels, and how many were told what changed as a result?",
+     "needs": "Engagement records, and records of feedback to participants"
+    },
+    {
+     "question": "Which recommendations from scrutiny or resident panels were agreed, and how many were carried out?",
+     "needs": "Scrutiny recommendations log with decisions and completion"
+    },
+    {
+     "question": "Does satisfaction differ between tenants who made a complaint and those who didn't?",
+     "needs": "Survey responses linked to complaint records"
+    },
+    {
+     "question": "What did you change because of complaints this year, and did you tell tenants?",
+     "needs": "Learning from complaints log, and published \"you said, we did\" updates"
+    },
+    {
+     "question": "Do tenants who've had a recent visit from a housing officer feel more listened to?",
+     "needs": "Patch visit records linked to survey responses"
+    }
+   ],
+   "TP07": [
+    {
+     "question": "Which kinds of news did tenants hear about late or not at all, such as rent changes, works or service changes?",
+     "needs": "Survey free-text comments, and your communications plan for the year"
+    },
+    {
+     "question": "How many tenants have up-to-date contact details and communication preferences on record?",
+     "needs": "Customer records with contact details, consent and preferences"
+    },
+    {
+     "question": "Do tenants who mostly use the portal, phone or post differ in how informed they feel?",
+     "needs": "Contact channel use by tenant, linked to survey responses"
+    },
+    {
+     "question": "Were residents kept updated on their repairs, damp and mould cases and complaints?",
+     "needs": "Update messages sent per case, against your service standards"
+    },
+    {
+     "question": "How many letters and notices were checked for plain English and accessibility before they went out?",
+     "needs": "Communications review records and accessible format requests"
+    }
+   ],
+   "TP08": [
+    {
+     "question": "Does agreement differ by ethnicity, age, disability or other protected characteristics?",
+     "needs": "Survey responses with equality data, where tenants chose to give it"
+    },
+    {
+     "question": "How many tenants have a vulnerability or reasonable adjustment recorded, and was it followed?",
+     "needs": "Vulnerability and reasonable adjustment records, and case notes"
+    },
+    {
+     "question": "What share of complaints mention staff attitude, being ignored or not being believed?",
+     "needs": "Complaints coded by theme"
+    },
+    {
+     "question": "Do tenants in arrears, enforcement or ASB cases feel they're treated less fairly?",
+     "needs": "Survey responses linked to arrears, enforcement and ASB case records"
+    },
+    {
+     "question": "Has turnover or vacancy in front-line roles changed in the areas with the lowest agreement?",
+     "needs": "Staffing and turnover by team and patch"
+    }
+   ],
+   "TP09": [
+    {
+     "question": "What share of complaints are about repairs? Has it changed?",
+     "needs": "Complaints log coded by service area, for this year and last"
+    },
+    {
+     "question": "How many stage 1 responses met the Complaint Handling Code timescales? Did satisfaction differ for those that didn't?",
+     "needs": "Complaint log with dates and outcomes, linked to survey responses"
+    },
+    {
+     "question": "Did the complainant get what was promised in the remedy?",
+     "needs": "Remedy tracking, with promised and completed actions"
+    },
+    {
+     "question": "How many complaints were escalated to stage 2 or the Housing Ombudsman, and why?",
+     "needs": "Escalation records with reasons, and Ombudsman cases and determinations"
+    },
+    {
+     "question": "Were complaints recognised and logged the first time the resident expressed dissatisfaction?",
+     "needs": "Contact records and the complaint log, to compare when dissatisfaction was first raised with when a complaint was opened"
+    },
+    {
+     "question": "How many tenants who answered this question made more than one complaint in the year?",
+     "needs": "Complaint log linked to survey responses"
+    }
+   ],
+   "TP10": [
+    {
+     "question": "Which blocks or estates have the lowest satisfaction, and what did their last estate inspections find?",
+     "needs": "Survey responses by block or estate, and estate inspection results"
+    },
+    {
+     "question": "Were cleaning and grounds visits carried out as scheduled?",
+     "needs": "Cleaning and grounds maintenance schedules against visits completed"
+    },
+    {
+     "question": "How quickly were communal repairs, fly-tipping and graffiti dealt with?",
+     "needs": "Communal repairs and estate job logs with report and completion dates"
+    },
+    {
+     "question": "Are your contractor quality scores consistent with what tenants say?",
+     "needs": "Contractor quality monitoring results by block, alongside survey responses"
+    },
+    {
+     "question": "Do tenants know what service they pay for through their service charge, and when it happens?",
+     "needs": "Service charge schedules and published service standards"
+    }
+   ],
+   "TP11": [
+    {
+     "question": "Which neighbourhoods have the lowest satisfaction, and how much did you invest in each?",
+     "needs": "Survey responses by neighbourhood, and community investment spend by area"
+    },
+    {
+     "question": "Do tenants in areas with high ASB or poor estate conditions rate your contribution lower?",
+     "needs": "ASB case rates and estate inspection results by area, linked to survey responses"
+    },
+    {
+     "question": "How many community projects, partnerships or grants did you deliver, and did tenants hear about them?",
+     "needs": "Community investment records, and the communications that went with them"
+    },
+    {
+     "question": "Have regeneration, decanting or disposals affected some neighbourhoods this year?",
+     "needs": "Regeneration and asset programmes by area"
+    },
+    {
+     "question": "Do tenants in shared estates with other landlords know which landlord is responsible for what?",
+     "needs": "Estate ownership and management agreements, and survey free-text comments"
+    }
+   ],
+   "TP12": [
+    {
+     "question": "How long did ASB cases take from report to first contact, and to closure?",
+     "needs": "ASB case log with dates for report, first contact and closure"
+    },
+    {
+     "question": "How many reporters were kept updated as agreed in their action plan?",
+     "needs": "ASB case notes and contact records against action plans"
+    },
+    {
+     "question": "How many cases were closed without the reporter agreeing they were resolved?",
+     "needs": "Case closure records with the reporter's view"
+    },
+    {
+     "question": "Does satisfaction differ for cases with a risk assessment or a support referral?",
+     "needs": "Risk assessments and victim support referrals, linked to satisfaction"
+    },
+    {
+     "question": "Are tenants who live near open or long-running cases less satisfied, even if they didn't report anything?",
+     "needs": "ASB cases by location, linked to survey responses"
+    }
+   ],
+   "CH01": [
+    {
+     "question": "How has the number of complaints at each stage changed, month by month?",
+     "needs": "Complaint log with stage and date"
+    },
+    {
+     "question": "What share of complaints are about repairs, damp and mould, or communication?",
+     "needs": "Complaints coded by service area and theme"
+    },
+    {
+     "question": "Is dissatisfaction being logged as a complaint consistently across teams and channels?",
+     "needs": "Contact records and the complaint log, by team and channel"
+    },
+    {
+     "question": "How many complaints are repeat complaints from the same household?",
+     "needs": "Complaint log linked to household records"
+    },
+    {
+     "question": "How do your complaint numbers compare with landlords of similar size and type, and why might they differ?",
+     "needs": "Your CH01 results with the published results for comparable landlords"
+    }
+   ],
+   "CH02": [
+    {
+     "question": "Which stage, team or service area misses the Complaint Handling Code timescales most often?",
+     "needs": "Complaint log with stage, team, service area and dates"
+    },
+    {
+     "question": "How many responses were late because the investigation was waiting for another team or a contractor?",
+     "needs": "Complaint case notes with reasons for delay"
+    },
+    {
+     "question": "How many extensions were agreed with the resident, and were they within the Code's limits?",
+     "needs": "Extension records with dates and the resident's agreement"
+    },
+    {
+     "question": "Is the complaint clock started when the complaint is first made, or when it's logged?",
+     "needs": "Contact records and the complaint log, comparing first contact with the logged date"
+    },
+    {
+     "question": "Do complaint handlers have the time they need, compared with the number of open cases?",
+     "needs": "Open cases per complaint handler, by month"
+    }
+   ],
+   "NM01": [
+    {
+     "question": "How has the number of new ASB cases and hate incidents changed, month by month and by area?",
+     "needs": "ASB case log with category, date and area"
+    },
+    {
+     "question": "Are reports of ASB being logged as cases consistently across teams and channels?",
+     "needs": "Contact records and the ASB case log, by team and channel"
+    },
+    {
+     "question": "Has the way you categorise ASB or count cases changed since last year?",
+     "needs": "Your ASB policy and recording guidance for both years"
+    },
+    {
+     "question": "Which areas have the most cases, and do they match what police and the council see?",
+     "needs": "ASB cases by area, and partners' data shared through community safety partnerships"
+    },
+    {
+     "question": "How many cases involve repeat reporters or the same alleged perpetrators?",
+     "needs": "ASB case log linked to household records"
+    }
+   ],
+   "RP01": [
+    {
+     "question": "Why does each home fail the Decent Homes Standard? Is it a category 1 hazard, disrepair, old components or thermal comfort?",
+     "needs": "Stock condition data with the reason for each failure"
+    },
+    {
+     "question": "How many failing homes are already in this year's or next year's planned works programme?",
+     "needs": "Planned works programme, linked to failing homes"
+    },
+    {
+     "question": "How many homes haven't had a stock condition survey for five years or more?",
+     "needs": "Stock condition survey dates by home"
+    },
+    {
+     "question": "How many homes have tenants refused works, and how are those recorded?",
+     "needs": "Refusal records and how they're treated in your Decent Homes reporting"
+    },
+    {
+     "question": "Has the result changed because homes got worse, or because your data got better?",
+     "needs": "Stock condition survey volumes and data changes for this year and last"
+    }
+   ],
+   "RP02": [
+    {
+     "question": "Which trades, contractors or areas miss the target timescale most often?",
+     "needs": "Repairs log with completion against target, by trade, contractor and area"
+    },
+    {
+     "question": "How many repairs were late because of no access, materials or a follow-on job?",
+     "needs": "Job records with reasons for delay"
+    },
+    {
+     "question": "Are priorities set consistently when repairs are reported?",
+     "needs": "Repairs log with priority set at report and at completion"
+    },
+    {
+     "question": "How many emergency repairs were made safe in time, but needed a follow-on job that was late?",
+     "needs": "Emergency and follow-on job records"
+    },
+    {
+     "question": "How has the number of repairs on order changed, month by month?",
+     "needs": "Open repairs by month and priority"
+    }
+   ],
+   "BS01": [
+    {
+     "question": "How many homes had an overdue gas safety check during the year, not just at year end?",
+     "needs": "Gas safety records with due and completed dates for each home"
+    },
+    {
+     "question": "How many of those were no-access cases, and how long did each one take to resolve?",
+     "needs": "No-access logs with dates, actions taken and outcomes"
+    },
+    {
+     "question": "Is every home with a gas supply on your gas safety programme?",
+     "needs": "Asset register of gas appliances and supplies, reconciled with the servicing programme"
+    },
+    {
+     "question": "Are certificates checked and loaded quickly, and how many were missing or wrong?",
+     "needs": "Certificate records with dates loaded and audit results"
+    },
+    {
+     "question": "How does your contractor perform against its targets?",
+     "needs": "Gas servicing contractor KPIs"
+    }
+   ],
+   "BS02": [
+    {
+     "question": "Does every building that needs a fire risk assessment have an in-date one?",
+     "needs": "Asset register of buildings needing an assessment, with assessment dates"
+    },
+    {
+     "question": "How many high-risk actions from fire risk assessments are overdue?",
+     "needs": "Fire risk assessment action log with risk rating and due dates"
+    },
+    {
+     "question": "Are fire door inspections in higher-risk and other multi-occupied buildings done on time?",
+     "needs": "Fire door inspection records against the required frequency"
+    },
+    {
+     "question": "Has the number of buildings needing an assessment changed, for example through new homes or better data?",
+     "needs": "Asset register changes for this year and last"
+    },
+    {
+     "question": "How quickly are new assessments loaded and actions raised?",
+     "needs": "Dates of assessments, loading and action creation"
+    }
+   ],
+   "BS03": [
+    {
+     "question": "Does every communal area that needs an asbestos management survey have one?",
+     "needs": "Asset register of communal areas, reconciled with asbestos surveys"
+    },
+    {
+     "question": "Are re-inspections of asbestos-containing materials on time?",
+     "needs": "Asbestos register with re-inspection due and completed dates"
+    },
+    {
+     "question": "Are refurbishment and demolition surveys done before works in homes?",
+     "needs": "Works orders linked to asbestos survey records"
+    },
+    {
+     "question": "How many asbestos removal actions are overdue?",
+     "needs": "Asbestos action log with due dates"
+    },
+    {
+     "question": "Has the number of buildings in scope changed, through new homes or better data?",
+     "needs": "Asset register changes for this year and last"
+    }
+   ],
+   "BS04": [
+    {
+     "question": "Does every building that needs a legionella risk assessment have an in-date one?",
+     "needs": "Asset register of buildings with water systems, with assessment dates"
+    },
+    {
+     "question": "Is water temperature monitoring done and recorded as often as the assessment says?",
+     "needs": "Water monitoring logs against the required frequency"
+    },
+    {
+     "question": "How many remedial actions from water risk assessments are overdue?",
+     "needs": "Water hygiene action log with due dates"
+    },
+    {
+     "question": "Are empty homes flushed and checked before they're let?",
+     "needs": "Void works records with water hygiene checks"
+    },
+    {
+     "question": "Has the number of buildings in scope changed, through new homes or better data?",
+     "needs": "Asset register changes for this year and last"
+    }
+   ],
+   "BS05": [
+    {
+     "question": "Does every passenger lift and lifting device have an in-date thorough examination (LOLER)?",
+     "needs": "Asset register of lifts and lifting equipment, with examination dates"
+    },
+    {
+     "question": "How many lift breakdowns were there, and how long did residents wait for each to be fixed?",
+     "needs": "Lift breakdown and repair logs"
+    },
+    {
+     "question": "How many actions from lift examinations are overdue?",
+     "needs": "Lift examination action log with due dates"
+    },
+    {
+     "question": "Are stairlifts and hoists in tenants' homes on the programme?",
+     "needs": "Aids and adaptations records reconciled with the lift servicing programme"
+    },
+    {
+     "question": "How does your lift contractor perform against its targets?",
+     "needs": "Lift contractor KPIs"
+    }
+   ]
+  }
+ },
+ "falls": {
+  "percent": 3,
+  "rate": 10
+ },
  "results": "data/tsm",
  "summary": "Which work drives or influences each of the 22 Tenant Satisfaction Measures that landlords in England report every year. Overall satisfaction (TP01) reflects everything, so it isn't linked to particular work.",
  "caveat": "A judgement about which work most affects each measure, not a formula. Results are shaped by many things, including tenant mix and how the survey was carried out, so a measure is never a score for one team. Links are mostly at function level.",
@@ -277,11 +1305,12 @@
    "activity": "Answer and triage inbound calls",
    "theme": "engagement",
    "strength": "drives",
-   "source": "perception",
+   "source": "both",
    "drives": [
     "TP08"
    ],
    "influences": [
+    "NM01",
     "TP02"
    ]
   },
@@ -290,11 +1319,12 @@
    "activity": "Log and route service requests",
    "theme": "engagement",
    "strength": "drives",
-   "source": "perception",
+   "source": "both",
    "drives": [
     "TP08"
    ],
    "influences": [
+    "NM01",
     "TP02"
    ]
   },
@@ -303,11 +1333,12 @@
    "activity": "Resolve enquiries at first point of contact",
    "theme": "engagement",
    "strength": "drives",
-   "source": "perception",
+   "source": "both",
    "drives": [
     "TP08"
    ],
    "influences": [
+    "NM01",
     "TP02"
    ]
   },
@@ -316,11 +1347,12 @@
    "activity": "Manage call-back and missed contact queues",
    "theme": "engagement",
    "strength": "drives",
-   "source": "perception",
+   "source": "both",
    "drives": [
     "TP08"
    ],
    "influences": [
+    "NM01",
     "TP02"
    ]
   },
@@ -329,11 +1361,12 @@
    "activity": "Forecast call volumes and staffing",
    "theme": "engagement",
    "strength": "drives",
-   "source": "perception",
+   "source": "both",
    "drives": [
     "TP08"
    ],
    "influences": [
+    "NM01",
     "TP02"
    ]
   },
@@ -3297,7 +4330,8 @@
     "TP02"
    ],
    "influences": [
-    "RP02"
+    "RP02",
+    "TP09"
    ]
   },
   {
@@ -3310,7 +4344,8 @@
     "TP02"
    ],
    "influences": [
-    "RP02"
+    "RP02",
+    "TP09"
    ]
   },
   {
@@ -3323,7 +4358,8 @@
     "TP02"
    ],
    "influences": [
-    "RP02"
+    "RP02",
+    "TP09"
    ]
   },
   {
@@ -3336,7 +4372,8 @@
     "TP02"
    ],
    "influences": [
-    "RP02"
+    "RP02",
+    "TP09"
    ]
   },
   {
@@ -3349,7 +4386,8 @@
     "TP02"
    ],
    "influences": [
-    "RP02"
+    "RP02",
+    "TP09"
    ]
   },
   {
@@ -3424,7 +4462,9 @@
     "TP03"
    ],
    "influences": [
-    "TP04"
+    "CH01",
+    "TP04",
+    "TP09"
    ]
   },
   {
@@ -3439,7 +4479,9 @@
     "TP03"
    ],
    "influences": [
-    "TP04"
+    "CH01",
+    "TP04",
+    "TP09"
    ]
   },
   {
@@ -3454,7 +4496,9 @@
     "TP03"
    ],
    "influences": [
-    "TP04"
+    "CH01",
+    "TP04",
+    "TP09"
    ]
   },
   {
@@ -3469,7 +4513,9 @@
     "TP03"
    ],
    "influences": [
-    "TP04"
+    "CH01",
+    "TP04",
+    "TP09"
    ]
   },
   {
@@ -3484,7 +4530,9 @@
     "TP03"
    ],
    "influences": [
-    "TP04"
+    "CH01",
+    "TP04",
+    "TP09"
    ]
   },
   {
@@ -3671,6 +4719,7 @@
    "source": "both",
    "drives": [],
    "influences": [
+    "CH02",
     "RP02",
     "TP02",
     "TP03"
@@ -3684,6 +4733,7 @@
    "source": "both",
    "drives": [],
    "influences": [
+    "CH02",
     "RP02",
     "TP02",
     "TP03"
@@ -3697,6 +4747,7 @@
    "source": "both",
    "drives": [],
    "influences": [
+    "CH02",
     "RP02",
     "TP02",
     "TP03"
@@ -3710,6 +4761,7 @@
    "source": "both",
    "drives": [],
    "influences": [
+    "CH02",
     "RP02",
     "TP02",
     "TP03"

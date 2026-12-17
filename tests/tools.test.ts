@@ -15,11 +15,11 @@ type S = Record<string, unknown>;
 const structured = (r: { structuredContent?: S }) => r.structuredContent as Record<string, any>;
 
 describe("the tool list", () => {
-  it("has the ten tools, all read-only, each with an output schema", async () => {
+  it("has the eleven tools, all read-only, each with an output schema", async () => {
     const { tools: list } = await tools.client.listTools();
     expect(list.map((t) => t.name)).toEqual([
       "list_situations", "when_is_it_due", "what_to_tell_residents", "get_update_wording",
-      "search_model", "get_model_item", "what_drives_tsm", "regulation", "information_flow", "tsm_results",
+      "search_model", "get_model_item", "what_drives_tsm", "regulation", "information_flow", "tsm_results", "where_to_look",
     ]);
     for (const t of list) {
       expect(t.annotations, t.name).toMatchObject({ readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: false });
@@ -30,7 +30,7 @@ describe("the tool list", () => {
 
   it("tells the assistant not to pass personal data, wherever a tool takes free text or times", async () => {
     const { tools: list } = await tools.client.listTools();
-    for (const name of ["when_is_it_due", "what_to_tell_residents", "get_update_wording", "search_model", "tsm_results"]) {
+    for (const name of ["when_is_it_due", "what_to_tell_residents", "get_update_wording", "search_model", "tsm_results", "where_to_look"]) {
       expect(list.find((t) => t.name === name)!.description, name).toMatch(/personal data/);
     }
   });

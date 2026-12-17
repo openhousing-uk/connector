@@ -6,6 +6,7 @@ import { readFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { afterAll, beforeAll, describe, expect, it } from "vitest";
+import { fall } from "../src/model/tsm-rules.js";
 import { stillToCome } from "../src/tools/regulation.js";
 import { connect, text } from "./helpers.js";
 
@@ -191,6 +192,58 @@ describe("tsm_results", () => {
   });
 });
 
+describe("where_to_look", () => {
+  // Whether it matches the page is checked in tests/golden/where-to-look.test.ts. These check what the page's cases don't reach.
+  it("calls a fall by the published layer's rule, exactly at the threshold", () => {
+    const falls = file<{ falls: { percent: number; rate: number } }>("layers--tsm.json").falls;
+    expect(falls).toEqual({ percent: 3, rate: 10 });
+    expect(fall("TP09", 30, 33)!.fell).toBe(true); // down 3 points
+    expect(fall("TP09", 30.1, 33)!.fell).toBe(false); // down 2.9
+    expect(fall("TP09", 36, 33)!.fell).toBe(false); // up is better
+    expect(fall("RP01", 5, 2)!.fell).toBe(true); // homes failing the Decent Homes Standard: higher is worse
+    expect(fall("RP01", 2, 5)!.fell).toBe(false);
+    const ch01 = fall("CH01", 150, 100)!; // complaints per 1,000 homes: never a fall
+    expect(ch01.fell).toBe(false);
+    expect(ch01.unclear).toBe(true);
+    expect(fall("TP09", 30, null)).toBeNull();
+  });
+
+  it("asks for a measure or a landlord, and lists the measures or years when one isn't right", async () => {
+    expect((await tools.call("where_to_look", {})).isError).toBe(true);
+    const bad = await tools.call("where_to_look", { measure: "TP99" });
+    expect(bad.isError).toBe(true);
+    expect(text(bad)).toMatch(/TP09/);
+    const year = await tools.call("where_to_look", { landlord: "L4240", year: "2019-20" });
+    expect(year.isError).toBe(true);
+    expect(text(year)).toMatch(/2025-26/);
+    expect(structured(await tools.call("where_to_look", { measure: "tp9", landlord: "L4240", year: "2024/25" })).results.year).toBe("2024-25");
+  });
+
+  it("gives close matches for a landlord's name instead of guessing, as tsm_results does", async () => {
+    const r = await tools.call("where_to_look", { landlord: "Dominion Housing" });
+    expect(r.isError).toBe(true);
+    expect(text(r)).toMatch(/L4240/);
+    const words = await tools.call("where_to_look", { landlord: "A2Dominion" });
+    expect(structured(words).landlord.matched_by).toBe("words");
+    expect(text(words)).toMatch(/matched only one landlord/);
+  });
+
+  it("gives each result that needs attention with its numbers and reason, and the rule", async () => {
+    const r = await tools.call("where_to_look", { landlord: "L4240" });
+    const s = structured(r);
+    expect(s.results.needs_attention.bottom_quarter.length).toBeGreaterThan(0);
+    expect(s.results.needs_attention.bottom_quarter[0].reason).toMatch(/bottom quarter of all landlords in 2025\/26: .*middle is/);
+    expect(s.results.fall_rule).toMatch(/3 percentage points or more/);
+    expect(text(r)).toMatch(/In the bottom quarter \(\d+\):/);
+    expect(text(r)).toMatch(/who answered the survey/);
+    expect(s.link).toBe("https://operating-model.openhousing.org.uk/where-to-look.html?landlord=L4240");
+  });
+
+  it("calls a council a council when comparing with the same type", async () => {
+    expect(structured(await tools.call("where_to_look", { landlord: "00CN", compare_with: "type" })).results.compared_with).toBe("other councils");
+  });
+});
+
 describe("regulation", () => {
   it("counts a change dated only to a month or year until it's over", () => {
     expect(stillToCome("2027-04-01", "2026-12-15")).toBe(true);
@@ -255,7 +308,12 @@ describe("resources and prompts", () => {
     ]);
     const p = await tools.client.getPrompt({ name: "tsm-result-falling", arguments: { measure: "TP09" } });
     const body = (p.messages[0]!.content as { text: string }).text;
-    expect(body).toMatch(/what_drives_tsm for TP09/);
+    expect(body).toMatch(/where_to_look for TP09/);
+    expect(body).toMatch(/not cause and effect/);
+    expect(body).toMatch(/whether they've been reviewed/);
+    const withLandlord = (await tools.client.getPrompt({ name: "tsm-result-falling", arguments: { measure: "TP09", landlord: "A2Dominion" } })).messages[0]!.content as { text: string };
+    expect(withLandlord.text).toMatch(/where_to_look with measure TP09 and landlord A2Dominion/);
+    expect(withLandlord.text).toMatch(/Use only its rule for what counts as a fall/);
     expect(body).toMatch(/Quote the model's codes exactly/);
   });
 });

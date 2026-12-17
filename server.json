@@ -3,7 +3,7 @@
   "name": "io.github.openhousing-uk/connector",
   "title": "Open Housing connector",
   "description": "Deadlines, resident updates and the Open Housing Operating Model, for social landlords in England",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "websiteUrl": "https://mcp.openhousing.org.uk/",
   "repository": { "url": "https://github.com/openhousing-uk/connector", "source": "github" },
   "icons": [
@@ -12,6 +12,6 @@
   ],
   "remotes": [{ "type": "streamable-http", "url": "https://mcp.openhousing.org.uk/mcp" }],
   "packages": [
-    { "registryType": "npm", "identifier": "@openhousing/mcp", "version": "0.1.0", "runtimeHint": "npx", "transport": { "type": "stdio" } }
+    { "registryType": "npm", "identifier": "@openhousing/mcp", "version": "0.2.0", "runtimeHint": "npx", "transport": { "type": "stdio" } }
   ]
 }

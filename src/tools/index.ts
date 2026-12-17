@@ -8,9 +8,10 @@ import { searchModelTool } from "./search-model.js";
 import { tsmResultsTool } from "./tsm-results.js";
 import { whatDrivesTsmTool } from "./what-drives-tsm.js";
 import { whatToTellResidentsTool } from "./what-to-tell-residents.js";
+import { whereToLookTool } from "./where-to-look.js";
 import { whenIsItDueTool } from "./when-is-it-due.js";
 
 export const TOOLS = [
   listSituationsTool, whenIsItDueTool, whatToTellResidentsTool, getUpdateWordingTool,
-  searchModelTool, getModelItemTool, whatDrivesTsmTool, regulationTool, informationFlowTool, tsmResultsTool,
+  searchModelTool, getModelItemTool, whatDrivesTsmTool, regulationTool, informationFlowTool, tsmResultsTool, whereToLookTool,
 ] as const;

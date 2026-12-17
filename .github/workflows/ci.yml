@@ -33,6 +33,8 @@ jobs:
         run: pnpm exec tsx scripts/tools-doc.ts --check
       - name: The golden test cases match the installed packages
         run: pnpm exec tsx scripts/fetch-golden.ts --check
+      - name: The recorded Where to look answers match the bundled model
+        run: pnpm exec tsx scripts/fetch-page-golden.ts --check
       - name: The bundled operating model data came from a release, unchanged
         run: pnpm exec tsx scripts/fetch-data.ts --check
       - name: Builds

@@ -33,6 +33,7 @@ const FILES = [
   "layers/regulation.json",
   "layers/tsm.json",
   "layers/tsm-results.json",
+  "layers/tsm-correlations.json",
   "information/information-model.json",
   "model-for-ai.md",
 ] as const;

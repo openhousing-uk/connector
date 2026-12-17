@@ -1,8 +1,8 @@
 {
  "meta": {
   "name": "Open Housing Operating Model",
-  "version": "0.4.0",
-  "released": "2026-12-15",
+  "version": "0.5.1",
+  "released": "2026-12-17",
   "licence": "CC-BY-4.0",
   "scope": "A generic housing association in England",
   "repo_url": "https://github.com/openhousing-uk/open-housing-operating-model",

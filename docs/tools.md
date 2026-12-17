@@ -4,7 +4,7 @@
 
 The Open Housing connector's MCP server is called `openhousing`. It tells assistants:
 
-> The Open Housing connector looks up shared, public knowledge for social landlords in England. Use when_is_it_due for any legal deadline (Awaab's Law, the Complaint Handling Code, STAIRs) instead of working out dates yourself, and what_to_tell_residents and get_update_wording for what to tell a resident and when. For how a housing association works, use the Open Housing Operating Model tools: search_model and get_model_item for services, functions and activities, with their codes; what_drives_tsm and tsm_results for Tenant Satisfaction Measures; regulation for laws and what's changing; information_flow for handoffs between teams. Quote codes exactly, and never make one up. Never pass personal data to these tools. Repeat each answer's not_legal_advice note, and give its link so a person can check it.
+> The Open Housing connector looks up shared, public knowledge for social landlords in England. Use when_is_it_due for any legal deadline (Awaab's Law, the Complaint Handling Code, STAIRs) instead of working out dates yourself, and what_to_tell_residents and get_update_wording for what to tell a resident and when. For how a housing association works, use the Open Housing Operating Model tools: search_model and get_model_item for services, functions and activities, with their codes; what_drives_tsm, tsm_results and where_to_look for Tenant Satisfaction Measures (where_to_look when a result isn't where a landlord wants it); regulation for laws and what's changing; information_flow for handoffs between teams. Quote codes exactly, and never make one up. Never pass personal data to these tools. Repeat each answer's not_legal_advice note, and give its link so a person can check it.
 
 Every tool only looks things up. Each is marked read-only (`readOnlyHint: true`, `destructiveHint: false`, `idempotentHint: true`, `openWorldHint: false`). Each returns structured JSON, matching its output schema, and a short plain-English summary. A problem comes back as a result marked `isError`, saying what's wrong and listing the valid choices.
 
@@ -403,6 +403,40 @@ A social landlord's Tenant Satisfaction Measures results, as published by the Re
 | `data_source.years[].updated` | string | yes |  |
 | `caveat` | string | yes |  |
 | `link` | string | yes |  |
+| `source` | object | yes |  |
+| `source.name` | string | yes |  |
+| `source.version` | string | yes |  |
+| `source.released` | string | yes |  |
+| `source.release` | string or null | yes | The GitHub release the bundled data came from |
+| `source.licence` | string | yes |  |
+| `source.url` | string | yes |  |
+| `source.note` | string | yes |  |
+
+## `where_to_look`: Where to look when a TSM result isn't where you want it
+
+The Open Housing Operating Model's Where to look page as a tool. Give a Tenant Satisfaction Measure (such as TP09), a landlord, or both. For a measure: the functions and activities that drive and influence it, the questions to ask your own data with the data each needs (and whether they've been reviewed: say so when they're a draft), and the measures whose results move with it across landlords (which isn't cause and effect: say so). For a landlord (its registration number, such as L4240, or its name): which of its published results need attention, each with the numbers and the reason: in the bottom quarter of the landlords it's compared with, or fell since the year before by the model's rule (3 percentage points for a percentage, 10% for a rate; complaints and anti-social behaviour cases per 1,000 homes are never called a fall). If the name doesn't match one landlord, it returns the closest names to choose from: never guess which one. Every answer has a link to the page, to check it. Organisation names and measure codes only: never pass personal data.
+
+**Inputs**
+
+| Name | Type | Required | Description |
+|---|---|---|---|
+| `measure` | string | no | The measure's code, such as TP09, CH01 or RP02. |
+| `landlord` | string | no | The landlord's registration number, such as L4240, or its name. |
+| `compare_with` | `all` or `size` or `type` | no | Who the landlord is compared with, as on the page: all landlords (the page's default), the same size band, or the same type of landlord. Default: `"all"`. |
+| `year` | string | no | The year of results, such as 2025-26. Leave out for the latest, as the page does. |
+
+**Returns** (the fields every result has; answers from Housing clocks and Housing updates carry all their own fields as well)
+
+| Name | Type | Always there | Description |
+|---|---|---|---|
+| `measure` | object or null | yes |  |
+| `where_to_look` | object or null | yes |  |
+| `questions` | object or null | yes |  |
+| `moves_with` | object or null | yes |  |
+| `landlord` | object or null | yes |  |
+| `results` | object or null | yes |  |
+| `caveat` | string | yes |  |
+| `link` | string | yes | The Where to look page for this measure and landlord |
 | `source` | object | yes |  |
 | `source.name` | string | yes |  |
 | `source.version` | string | yes |  |
