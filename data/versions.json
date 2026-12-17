@@ -2,8 +2,8 @@
   "operating_model": {
     "version": "0.5.1",
     "released": "2026-12-17",
-    "tag": null,
-    "source": "a local build, not a release",
+    "tag": "v0.5.1",
+    "source": "https://github.com/openhousing-uk/open-housing-operating-model/releases/download/v0.5.1/open-housing-operating-model-dist.zip",
     "licence": "CC-BY-4.0",
     "files": {
       "open-housing-operating-model.json": "dff150b2c20f5ef0b6a7b1aab6e0816a59ce799f4e4a3ccda78df3217e989d8d",
